@@ -7,7 +7,7 @@
   "normalizedKey": "deus_vayanne",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Asphalt Fandom Wiki", "Browser AI overview", "My own in-game research"],
+  "sources": ["MEI", "Asphalt Fandom Wiki", "A9 Garage", "Browser AI overview", "My own in-game research"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
@@ -16,14 +16,32 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Deus Vayanne (New Tech and Black Friday Update - 18 stages, key)", "start": "2023-09-27", "end": "2023-10-18" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Deus Vayanne (New Tech and Black Friday Update - 18 stages, key)",
+          "start": "2023-09-27",
+          "end": "2023-10-18"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Burst of Speed", "name": "2024 Black Friday III and IV (Festive Fury Update)", "start": "2024-11-20", "end": "2024-12-02" },
-        { "area": "Special Events", "section": "Seasonal Revving", "name": "Deus Vayanne Seasonal Revving (Legacy of Speed Update - main car)", "start": "2025-07-24", "end": "2025-08-20" },
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "2024 Black Friday III and IV (Festive Fury Update)",
+          "start": "2024-11-20",
+          "end": "2024-12-02"
+        },
+        {
+          "area": "Special Events",
+          "section": "Seasonal Revving",
+          "name": "Deus Vayanne Seasonal Revving (Legacy of Speed Update - main car)",
+          "start": "2025-07-24",
+          "end": "2025-08-20"
+        },
         { "area": "Special Events", "section": "Spotlight", "name": "20 Years Spotlight (featured car)", "start": "2025-07-24", "end": "2025-08-20" },
         { "area": "Multiplayer", "section": "League Card Packs", "name": "Platinum and Legend packs (Carnival Rush Update; dates pending)" }
       ]
@@ -31,8 +49,21 @@
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Burst of Speed", "name": "2026 Black Friday II and IV (Brawl of the Deep Update)", "start": "2026-11-26", "end": "2026-12-10" },
-        { "area": "Shop", "section": "Limited Time Packs", "currency": "Tokens", "name": "Zenvo Aurora Tur Multi-Card Pack (Bugatti Bolide Special Event - 75 Tokens, 750 for 10; 15 or 4 blueprints per drop)", "start": "2026-11-26", "end": "2026-12-17" }
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "2026 Black Friday II and IV (Brawl of the Deep Update)",
+          "start": "2026-11-26",
+          "end": "2026-12-10"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "currency": "Tokens",
+          "name": "Zenvo Aurora Tur Multi-Card Pack (Bugatti Bolide Special Event - 75 Tokens, 750 for 10; 15 or 4 blueprints per drop)",
+          "start": "2026-11-26",
+          "end": "2026-12-17"
+        }
       ]
     }
   ],
