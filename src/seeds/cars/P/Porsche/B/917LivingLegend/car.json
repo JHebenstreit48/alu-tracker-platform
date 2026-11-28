@@ -7,22 +7,26 @@
   "normalizedKey": "porsche_917_living_legend",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["My own in-game research", "Asphalt Fandom Wiki"],
+  "sources": ["Asphalt Fandom Wiki", "A9 Garage", "My own in-game research"],
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Germany",
+  "country": ["Germany"],
   "obtainableVia": [
     {
       "status": "original",
-      "methods": ["Grand Prix (Porsche of Legends Update - Apr 17 - May 3, 2026)"]
+      "methods": [
+        { "area": "Special Events", "section": "Grand Prix", "name": "Porsche 917 Living Legend Grand Prix (Porsche of Legends Update - key from the final leaderboard; 12 blueprints)", "start": "2026-04-17", "end": "2026-05-03" }
+      ]
     },
     {
       "status": "inactive",
-      "methods": ["Team Pursuit (Apr 16-20, 2026)", "Grand Prix"]
+      "methods": [
+        { "area": "Multiplayer", "section": "Team Pursuit", "name": "Security vs. Syndicate (Porsche of Legends Update)", "start": "2026-04-16", "end": "2026-04-20" }
+      ]
     }
   ],
-  "addedDate": "30/03/2026",
+  "addedDate": "29/03/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 35,
   "blueprints3Star": 40,

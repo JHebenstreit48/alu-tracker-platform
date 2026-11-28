@@ -1,0 +1,61 @@
+{
+  "id": 2,
+  "image": "/images/cars/Z/Zenvo/ts1gtanniversaryedition.webp",
+  "class": "S",
+  "brand": "Zenvo",
+  "model": "TS1 GT Anniversary Edition",
+  "normalizedKey": "zenvo_ts1_gt_anniversary_edition",
+  "status": "in progress",
+  "message": "Still adding data",
+  "sources": ["MEI", "Asphalt Fandom Wiki", "A9 Garage"],
+  "rarity": "Epic",
+  "stars": 6,
+  "country": ["Denmark"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "League packs (Road Kings Update - replaced by the W Motors Fenyr SuperSport, except Classic Multiplayer Season)",
+          "end": "2021-04-23"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Zenvo TS1 GT 10th Anniversary Edition (24 stages)",
+          "start": "2019-10-04",
+          "end": "2019-11-01"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Star Hunt",
+          "name": "Zenvo TS1 GT Anniversary Edition (Legacy of Speed Update)",
+          "start": "2025-07-31",
+          "end": "2025-08-10"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Epic Hunt",
+          "name": "Zenvo TS1 GT Anniversary Edition (Legacy of Speed Update - Epic Import Parts)",
+          "start": "2025-08-10",
+          "end": "2025-08-20"
+        },
+        { "area": "Daily Events", "section": "TLE", "name": "TS1 GT Anniversary (Touge Masters Update)", "start": "2026-10-12", "end": "2026-10-18" }
+      ]
+    }
+  ],
+  "addedDate": "30/01/2019",
+  "blueprints1Star": 60,
+  "blueprints2Star": 13,
+  "blueprints3Star": 16,
+  "blueprints4Star": 25,
+  "blueprints5Star": 38,
+  "blueprints6Star": 48
+}
