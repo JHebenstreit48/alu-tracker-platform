@@ -7,21 +7,48 @@
   "normalizedKey": "jaguar_xj220s_twr",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": [],
+  "sources": ["Asphalt Fandom Wiki", "Official patch notes", "Official website news", "Browser AI overview"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "United Kingdom",
-  "epics": 16,
-  "obtainableVia": [],
-  "added": "British Tour",
-  "addedWith": "Tour",
+  "country": ["United Kingdom"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        { "area": "Special Events", "section": "Grand Prix", "name": "Jaguar XJ220S TWR Grand Prix (British Tour Stop 3 - key)", "start": "2022-03-11", "end": "2022-03-22" },
+        { "area": "Daily Events", "section": "Star Hunt", "name": "Jaguar XJ220S TWR (British Tour Stop 3 - 8 blueprints)", "start": "2022-03-11", "end": "2022-03-21" },
+        { "area": "Special Events", "section": "Passport Events", "name": "Jaguar XJ220S TWR Passport Event (British Tour Stop 3 - 21 blueprints)", "start": "2022-03-16", "end": "2022-03-26" },
+        { "area": "Daily Events", "section": "Epic Hunt", "name": "Jaguar XJ220S TWR (British Tour Stop 3 - Epic Import Parts)", "start": "2022-03-18", "end": "2022-03-28" },
+        { "area": "Passes", "section": "Season Pass", "name": "British Tour Season Free Pass (1 blueprint)", "start": "2022-02-10", "end": "2022-04-07" },
+        { "area": "Passes", "section": "Legend Pass", "name": "British Tour Season (5 blueprints, in-app purchase)", "start": "2022-02-10", "end": "2022-04-07" },
+        { "area": "Login Rewards", "name": "British Tour login gift (1 blueprint and 2 packs)", "start": "2022-02-12", "end": "2022-02-12" }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        { "area": "Special Events", "section": "Special Event", "name": "Jaguar XJ220S TWR (Festive Sparks and Dragon Race Update - 8 stages, up to 40 blueprints, key for completing all conditions)", "start": "2024-02-07", "end": "2024-02-22" },
+        { "area": "Special Events", "section": "Special Event", "name": "Torino Design Super Sport (support car - key at stage 17)", "start": "2023-03-09", "end": "2023-04-06" },
+        { "area": "Special Events", "section": "Special Event", "name": "SSC Tuatara 3rd rerun (support car - key; dates pending)" },
+        { "area": "Special Events", "section": "Special Event", "name": "Czinger 21C (support car, stages 4 and 12 - key)", "start": "2024-10-10", "end": "2024-11-08" },
+        { "area": "Special Events", "section": "Grand Prix", "name": "Jaguar XJ220S TWR Grand Prix rerun #1 (Speed Parade Update - key; around Oct 10 - 22, 2024, est. Rounds 1 - 5)" },
+        { "area": "Gameloft Shop", "section": "Free Daily Gift", "name": "1 blueprint daily (Porsche of Legends Update)", "start": "2026-03-30", "end": "2026-04-05" },
+        { "area": "Daily Events", "section": "TLE", "name": "April Fools' (key and 10 blueprints for Top 2,026; key and 5 for Top 6,202; up to 6 more from conditions)", "start": "2026-03-31", "end": "2026-04-05" }
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        { "area": "Shop", "section": "Legend Store", "currency": "Trade Coins", "name": "Unlocks in the Legend Store at Garage Level 60 (Collector Stage II) - 4,000 Trade Coins per blueprint" }
+      ]
+    }
+  ],
   "addedDate": "07/02/2022",
   "blueprints1Star": 0,
   "blueprints2Star": 40,
   "blueprints3Star": 45,
   "blueprints4Star": 60,
   "blueprints5Star": 70,
-  "blueprints6Star": 85,
-  "Tags": "Europe"
+  "blueprints6Star": 85
 }
