@@ -2,22 +2,47 @@
   "id": 5,
   "image": "/images/cars/L/Lamborghini/asterion.webp",
   "class": "B",
+  "garageOrder": 119,
   "brand": "Lamborghini",
   "model": "Asterion",
   "normalizedKey": "lamborghini_asterion",
   "status": "in progress",
   "message": "Still adding data",
+  "sources": ["Asphalt Fandom Wiki", "My own in-game research", "A9 Garage", "ASEC"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "Italy",
-  "epics": 8,
-  "obtainableVia": ["Daily Missions"],
-  "added": "Soft Launch",
-  "addedWith": null,
+  "country": ["Italy"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [{ "name": "Soft Launch" }]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "20 Years (Legacy of Speed Update - up to 10 blueprints in Stage 3, 40 in the free 20th Pass at Tier 4, plus the 20th Market for Anniversary Tokens)",
+          "start": "2025-07-24",
+          "end": "2025-08-20"
+        }
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Daily Goals",
+          "section": "Goal Combo",
+          "name": "Complete 6 Daily Goals (5 blueprints until unlocked, then 1 until fully starred; since the Community Update)"
+        }
+      ]
+    }
+  ],
   "addedDate": "26/02/2018",
   "blueprints1Star": 40,
   "blueprints2Star": 12,
   "blueprints3Star": 24,
-  "blueprints4Star": 36,
-  "Tags": "Europe; Super Car; Hybrid"
+  "blueprints4Star": 36
 }

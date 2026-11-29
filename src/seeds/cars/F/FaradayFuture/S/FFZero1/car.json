@@ -2,18 +2,47 @@
   "id": 1,
   "image": "/images/cars/F/FaradayFuture/ffzero1.webp",
   "class": "S",
+  "garageOrder": 307,
   "brand": "Faraday Future",
   "model": "FFZERO1",
   "normalizedKey": "faraday_future_ffzero1",
   "status": "in progress",
   "message": "Still adding data",
+  "sources": ["Asphalt Fandom Wiki", "A9 Garage", "ASEC"],
   "rarity": "Epic",
   "stars": 6,
   "country": ["United States of America"],
-  "epics": 16,
-  "obtainableVia": ["Road Test"],
-  "added": "WInterfest",
-  "addedWith": "Road Test",
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Road Test",
+          "name": "Faraday Future FFZERO1 Road Test (2023 European Season Update - from May 16, 2023, end date pending)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Tour",
+          "name": "Faraday Future FFZERO1: Tour I, II & III (Supercharged Summer Update; Nintendo Switch Jun 7 - 14, 2024)",
+          "start": "2024-05-31",
+          "end": "2024-06-10"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Faraday Future FFZERO1: Trial, Unleashed & Contest (Carnival Rush Update - up to 30 blueprints)",
+          "start": "2025-03-25",
+          "end": "2025-04-01"
+        }
+      ]
+    }
+  ],
   "addedDate": "12/12/2022",
   "blueprints1Star": 85,
   "blueprints2Star": 25,
