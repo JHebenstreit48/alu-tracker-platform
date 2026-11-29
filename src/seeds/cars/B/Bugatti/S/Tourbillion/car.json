@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/B/Bugatti/tourbillon.webp",
   "class": "S",
+  "garageOrder": 367,
   "brand": "Bugatti",
   "model": "Tourbillon",
   "normalizedKey": "bugatti_tourbillon",

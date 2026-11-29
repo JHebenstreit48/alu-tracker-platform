@@ -2,17 +2,33 @@
   "id": 3,
   "image": "/images/cars/L/Lotus/emeya.webp",
   "class": "D",
+  "garageOrder": 18,
   "brand": "Lotus",
   "model": "Emeya",
   "normalizedKey": "lotus_emeya",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Asphalt Fandom Wiki", "My own in-game research"],
+  "sources": ["Asphalt Fandom Wiki", "Official patch notes", "A9 Garage", "ASEC", "My own in-game research"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "United Kingdom",
-  "epics": 8,
-  "obtainableVia": ["Legend Pass"],
+  "country": ["United Kingdom"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        { "area": "Passes", "section": "Legend Pass", "name": "Phantom Riders Season (main car)", "start": "2025-10-16", "end": "2025-11-13" },
+        { "area": "Passes", "section": "Legend Pass", "name": "2025 Black Friday Season (main car)", "start": "2025-11-13", "end": "2025-12-11" }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        { "area": "Daily Events", "section": "Legendary Hunt", "name": "Lotus Emeya Legendary Hunt (Porsche of Legends Update; dates pending)" },
+        { "area": "Special Events", "section": "Special Event", "name": "McLaren Solus GT (support car)", "start": "2026-10-19", "end": "2026-11-03" }
+      ]
+    }
+  ],
+  "addedDate": "14/10/2025",
   "blueprints1Star": 15,
   "blueprints2Star": 30,
   "blueprints3Star": 35,
