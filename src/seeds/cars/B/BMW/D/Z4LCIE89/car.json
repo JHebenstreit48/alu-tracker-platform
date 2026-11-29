@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/B/BMW/z4lcie89.webp",
   "class": "D",
+  "garageOrder": 2,
   "brand": "BMW",
   "model": "Z4 LCI E89",
   "normalizedKey": "bmw_z4_lci_e89",
