@@ -334,7 +334,7 @@ Toyota GT-One Road Version (TS020) | toyota_gt_one_road_version_ts020 | Class A
 Toyota Supra RZ Mark IV | toyota_supra_rz_mark_iv | Class B
 Trion Nemesis | trion_nemesis | Class S
 Tushek Aeon E | tushek_aeon_e | Class S
-Tushek Aeon R | tushek_aeon_r | Class A
+Tushek Aeon R | tushek_aeon_r | Class S
 Tushek TS 900 Racer Pro | tushek_ts_900_racer_pro | Class S
 TVR Cerbera Speed 12 | tvr_cerbera_speed_12 | Class S
 TVR Griffith | tvr_griffith | Class D
