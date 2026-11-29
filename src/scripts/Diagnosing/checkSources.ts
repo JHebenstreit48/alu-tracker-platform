@@ -8,12 +8,16 @@ const knownExact = [
   "Community research posts",
   "Discord",
   "Official patch notes",
+  "Official website news",
   "Patch Notes video",
   "My own in-game research",
   "Asphalt Fandom Wiki",
   "asphalt9.info",
   "A9 Garage",
+  "ASEC",
   "Gameloft newsroom",
+  "Reddit community",
+  "Browser AI overview",
 ];
 
 const knownPrefixes = ["Nox Fury", "GamingWithAwesome", "Tune, Race, Repeat!"];
