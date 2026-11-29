@@ -2,27 +2,45 @@
   "id": 1,
   "image": "/images/cars/L/Lamborghini/huracansterrato.webp",
   "class": "D",
+  "garageOrder": 45,
   "brand": "Lamborghini",
   "model": "Huracán Sterrato",
   "normalizedKey": "lamborghini_huracan_sterrato",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["My own in-game research", "Asphalt Fandom Wiki"],
+  "sources": ["Asphalt Fandom Wiki", "A9 Garage", "My own in-game research"],
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Italy",
+  "country": ["Italy"],
   "obtainableVia": [
     {
       "status": "original",
-      "methods": ["Team Pursuit (Road to Glory Update - Apr 2-5, 2026)"]
+      "methods": [
+        {
+          "area": "Multiplayer",
+          "section": "Team Pursuit",
+          "name": "Security vs. Syndicate round (Porsche of Legends Update - blueprints only, no key)",
+          "start": "2026-04-02",
+          "end": "2026-04-05"
+        }
+      ]
     },
     {
       "status": "inactive",
-      "methods": ["Team Pursuit", "Grand Prix (May 11-27, 2026)"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Lamborghini Huracán Sterrato (Road to Glory Update - key for Champions)",
+          "start": "2026-05-11",
+          "end": "2026-05-27"
+        },
+        { "area": "Multiplayer", "section": "Team Pursuit", "name": "Later Security vs. Syndicate rounds (dates pending)" }
+      ]
     }
   ],
-  "addedDate": "30/03/2026",
+  "addedDate": "29/03/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 20,
   "blueprints3Star": 30,

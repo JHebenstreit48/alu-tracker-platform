@@ -1,9 +1,9 @@
 {
   "gold": {
     "rank": 4602,
-    "topSpeed": 423,
+    "topSpeed": 423.00,
     "acceleration": 86.06,
     "handling": 42.83,
-    "nitro": 51.7
+    "nitro": 51.70
   }
 }
