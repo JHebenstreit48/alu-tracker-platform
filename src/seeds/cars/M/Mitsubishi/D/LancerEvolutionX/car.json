@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/M/Mitsubishi/lancerevolutionx.webp",
   "class": "D",
+  "garageOrder": 1,
   "brand": "Mitsubishi",
   "model": "Lancer Evolution X",
   "normalizedKey": "mitsubishi_lancer_evolution_x",
@@ -14,9 +15,7 @@
   "obtainableVia": [
     {
       "status": "original",
-      "methods": [
-        { "name": "Soft Launch" }
-      ]
+      "methods": [{ "name": "Soft Launch" }]
     },
     {
       "status": "current",
