@@ -2,23 +2,31 @@
   "id": 1,
   "image": "/images/cars/M/Mazda/rx7spiritr.webp",
   "class": "D",
+  "garageOrder": 30,
   "brand": "Mazda",
   "model": "RX-7 Spirit R",
   "normalizedKey": "mazda_rx_7_spirit_r",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Nox Fury Patch Notes Video"],
+  "sources": ["Asphalt Fandom Wiki", "Official patch notes", "Nox Fury Patch Notes Video", "A9 Garage"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "Japan",
+  "country": ["Japan"],
   "obtainableVia": [
     {
-      "status": "upcoming",
-      "methods": ["JDM Turbofest Spotlight (Jul 21 - Aug 19)"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "JDM Turbofest (Touge Masters Update - up to 40 blueprints from stages, progression and free JDM Pass; 15 more with premium; plus JDM Turbofest Market)",
+          "start": "2026-07-21",
+          "end": "2026-08-18"
+        }
+      ]
     }
   ],
-  "added": "Touge Masters Update",
-  "addedDate": "",
+  "addedDate": "19/07/2026",
   "blueprints1Star": 15,
   "blueprints2Star": 30,
   "blueprints3Star": 35,

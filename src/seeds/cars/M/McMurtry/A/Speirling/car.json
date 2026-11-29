@@ -2,20 +2,37 @@
   "id": 253,
   "image": "/images/cars/M/McMurtry/speirling.webp",
   "class": "A",
+  "garageOrder": 211,
   "brand": "McMurtry",
   "model": "Spéirling",
   "normalizedKey": "mcmurtry_speirling",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Asphalt Fandom Wiki"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "Ireland",
-  "epics": 12,
-  "obtainableVia": [],
-  "added": "Supercharged Summer",
-  "addedWith": "Unleashed",
-  "addedDate": "27/5/2024",
+  "country": ["United Kingdom"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        { "area": "Daily Events", "section": "Unleashed", "name": "McMurtry Spéirling: Trial, Unleashed & Contest (Supercharged Summer Update - up to 30 blueprints)", "start": "2024-07-10", "end": "2024-07-24" }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        { "area": "Special Events", "section": "Special Event", "name": "McMurtry Spéirling (Festive Fury Update - up to 73 blueprints)", "start": "2025-01-05", "end": "2025-01-17" }
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        { "area": "Daily Events", "section": "Cups", "pack": "A", "from": ["Class A Cup", "Open Class Cup"] }
+      ]
+    }
+  ],
+  "addedDate": "27/05/2024",
   "blueprints1Star": 50,
   "blueprints2Star": 23,
   "blueprints3Star": 27,

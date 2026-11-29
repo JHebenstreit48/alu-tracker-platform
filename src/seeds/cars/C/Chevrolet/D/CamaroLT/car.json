@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/C/Chevrolet/camarolt.webp",
   "class": "D",
+  "garageOrder": 3,
   "brand": "Chevrolet",
   "model": "Camaro LT",
   "normalizedKey": "chevrolet_camaro_lt",
