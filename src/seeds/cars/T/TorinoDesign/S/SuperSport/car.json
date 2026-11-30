@@ -2,20 +2,57 @@
   "id": 1,
   "image": "/images/cars/T/TorinoDesign/supersport.webp",
   "class": "S",
+  "garageOrder": 317,
   "brand": "Torino Design",
   "model": "Super Sport",
   "normalizedKey": "torino_design_super_sport",
   "status": "in progress",
   "message": "Still adding data",
+  "sources": ["Asphalt Fandom Wiki", "My own in-game research"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Italy",
-  "epics": 16,
-  "obtainableVia": [],
-  "added": "City of Lights",
-  "addedWith": "SE",
-  "addedDate": "06/02/2023",
+  "country": ["Italy"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "TORINO DESIGN Super Sport (City of Lights Update - up to 84 blueprints, key at 500 conditions; Stage 2 needs the Legend Pass)",
+          "start": "2023-03-09",
+          "end": "2023-04-06"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        { "area": "Daily Events", "section": "Burst of Speed", "name": "Burst of Speed II and Car Keys (June 2023, dates unknown)" },
+        { "area": "Special Events", "section": "Special Event", "name": "Special Event rerun (2024, dates unknown)" },
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "2024 Black Friday Burst of Speed II and IV (Mid-Season Update)",
+          "start": "2024-11-20",
+          "end": "2024-12-02"
+        }
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Gauntlet Market",
+          "currency": "Gauntlet Tokens",
+          "name": "Blueprints at 2,000 each, key at 80,000 (since the Korean Spring Update)"
+        }
+      ]
+    }
+  ],
+  "addedDate": "05/02/2023",
   "blueprints1Star": 0,
   "blueprints2Star": 40,
   "blueprints3Star": 45,

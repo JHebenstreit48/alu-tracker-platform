@@ -19,13 +19,20 @@
         {
           "area": "Special Events",
           "section": "Road Test",
-          "name": "Faraday Future FFZERO1 Road Test (2023 European Season Update - from May 16, 2023, end date pending)"
+          "name": "Faraday Future FFZERO1 Road Test (City of Lights Update - first edition)",
+          "start": "2023-02-23",
+          "end": "2023-03-08"
         }
       ]
     },
     {
       "status": "inactive",
       "methods": [
+        {
+          "area": "Special Events",
+          "section": "Road Test",
+          "name": "Faraday Future FFZERO1 Road Test (2023 European Season Update - from May 16, 2023, end date pending)"
+        },
         {
           "area": "Special Events",
           "section": "Tour",
