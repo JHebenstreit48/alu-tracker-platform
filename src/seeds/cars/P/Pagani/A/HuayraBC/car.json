@@ -2,23 +2,81 @@
   "id": 1,
   "image": "/images/cars/P/Pagani/huayrabc.webp",
   "class": "A",
+  "garageOrder": 240,
   "brand": "Pagani",
   "model": "Huayra BC",
   "normalizedKey": "pagani_huayra_bc",
   "status": "complete",
   "message": "Completed until I add stages",
+  "sources": ["MEI", "Asphalt Fandom Wiki", "A9 Garage"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Italy",
-  "epics": 16,
-  "obtainableVia": ["Garage Level 19", "Legend Store", "Car Hunts"],
-  "added": "Soft Launch",
+  "country": ["Italy"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [{ "name": "Soft Launch" }]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        { "area": "Daily Events", "section": "Unleashed", "name": "Unleashed (November 2018)" },
+        { "area": "Daily Events", "section": "TLE", "name": "Encore event with the Porsche 918 Spyder (Road Kings Update, 2019)" },
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Burst of Speed with the Porsche 918 Spyder (before the King of the Fall Update)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Unleashed (after the King of the Fall Update; rerun in the Porsche Season Update, 2020)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Burst of Speed with the McLaren 570S Spider and LaFerrari Aperta (November 2019)"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "King of the Fall II, Black Friday: BXR Bailey Blade GT1, British Tour Season (2022), Ride the Lightning and Heatwave Season I packs"
+        },
+        { "area": "Special Events", "section": "Special Event", "name": "Special Event Car Hunt (dates pending)" },
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Platinum & Legend packs (Festive Fury Update)",
+          "start": "2024-12-11",
+          "end": "2025-02-05"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Car Hunt with the Aston Martin Victor and VLF Force 1 V10 (Phantom Riders Update - Start and Riot)",
+          "start": "2025-11-13",
+          "end": "2025-11-25"
+        }
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 19, since the Asphalt Legends Unite Expansion Update (see Legend Store page: Credits dropdown)"
+        },
+        { "area": "Shop", "section": "VIP Market", "name": "2 blueprints from VIP Level 8, since the Korean Spring Update (currency pending)" }
+      ]
+    }
+  ],
   "addedDate": "26/02/2018",
   "blueprints1Star": 50,
   "blueprints2Star": 12,
   "blueprints3Star": 15,
   "blueprints4Star": 24,
   "blueprints5Star": 37,
-  "blueprints6Star": 45,
-  "Tags": "Europe; Hybrid"
+  "blueprints6Star": 45
 }

@@ -2,20 +2,45 @@
   "id": 1,
   "image": "/images/cars/P/Praga/bohema.webp",
   "class": "C",
+  "garageOrder": 79,
   "brand": "Praga",
   "model": "Bohema",
   "normalizedKey": "praga_bohema",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": [],
+  "sources": ["Asphalt Fandom Wiki", "A9 Garage"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "Czech Republic",
-  "epics": 4,
-  "obtainableVia": ["Multiplayer"],
-  "added": "Winterfest",
-  "addedWith": "DS",
-  "addedDate": "12/12/2022",
+  "country": ["Czech Republic"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        { "area": "Passes", "section": "Legend Pass", "name": "Carnival Rush Season (Unite Pass)", "start": "2025-02-05", "end": "2025-03-06" },
+        { "area": "Passes", "section": "Legend Pass", "name": "Gold Pursuit Season (Unite Pass)", "start": "2025-03-06", "end": "2025-04-03" }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Legendary Hunt",
+          "name": "Legendary Hunt with the Lamborghini Miura Concept and Rezvani Beast X (Phantom Riders Update - Start and Riot, Legend Pass owners only)",
+          "start": "2025-10-16",
+          "end": "2025-10-28"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Tides of Madness rerun (Brawl of the Deep Update - up to 35 blueprints from races, plus the Market for Eldritch Tokens)",
+          "start": "2026-10-23",
+          "end": "2026-11-11"
+        }
+      ]
+    }
+  ],
+  "addedDate": "03/02/2025",
   "blueprints1Star": 35,
   "blueprints2Star": 15,
   "blueprints3Star": 21,

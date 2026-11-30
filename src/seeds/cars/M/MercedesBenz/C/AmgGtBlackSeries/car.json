@@ -2,19 +2,38 @@
   "id": 4,
   "image": "/images/cars/M/MercedesBenz/mercedesamggtblackseries.webp",
   "class": "C",
+  "garageOrder": 108,
   "brand": "Mercedes-Benz",
   "model": "AMG GT Black Series",
   "normalizedKey": "mercedes_benz_amg_gt_black_series",
   "status": "in progress",
   "message": "Still adding data",
+  "sources": ["Asphalt Fandom Wiki", "Official patch notes"],
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Germany",
-  "epics": 8,
-  "obtainableVia": null,
-  "added": "City of Lights",
-  "addedWith": "GP",
+  "country": ["Germany"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        { "area": "Special Events", "section": "Grand Prix", "name": "Mercedes-AMG GT Black Series (City of Lights Update - blueprints and key)", "start": "2023-03-13", "end": "2023-03-29" }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        { "area": "Special Events", "section": "Special Event", "name": "FV Frangivento Asfanè (West to East & Eurobloom Update - key in Stage 8 once fully starred)", "start": "2024-04-10", "end": "2024-04-23" },
+        { "area": "Special Events", "section": "Grand Prix", "name": "Grand Prix rerun (Asphalt Legends Unite Expansion Update)", "start": "2024-09-14", "end": "2024-09-30" },
+        { "area": "Special Events", "section": "Mayhem", "name": "Ferrari 499P Modificata Mayhem Event (Carnival Rush Update - up to 60 blueprints, key in Stage 10 once fully starred)", "start": "2025-03-06", "end": "2025-03-26" },
+        { "area": "Special Events", "section": "Mayhem", "name": "Ferrari 499P Modificata Mayhem Event rerun (Flames of Fortune Update - rewards to confirm)", "start": "2026-03-25", "end": "2026-04-07" },
+        { "area": "Special Events", "section": "Special Event", "name": "Linked Special Event, linked with the Lamborghini SC63", "start": "2025-05-29", "end": "2025-06-04" },
+        { "area": "Daily Events", "section": "Unleashed", "name": "Mercedes-AMG GT Black Series: Trial, Unleashed & Contest (Phantom Riders Update)", "start": "2025-12-04", "end": "2025-12-18" },
+        { "area": "Gameloft Shop", "section": "Free Daily Gift", "name": "2 blueprints daily (from Dec 8, 2025, end date pending)" },
+        { "area": "Special Events", "section": "Grand Prix", "name": "Grand Prix rerun (Touge Masters Update)", "start": "2026-07-28", "end": "2026-08-14" }
+      ]
+    }
+  ],
   "addedDate": "06/02/2023",
   "blueprints1Star": 0,
   "blueprints2Star": 25,
