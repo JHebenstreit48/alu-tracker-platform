@@ -2,16 +2,60 @@
   "id": 3,
   "image": "/images/cars/R/Rimac/neveratimeattack.webp",
   "class": "S",
+  "garageOrder": 330,
   "brand": "Rimac",
   "model": "Nevera Time Attack",
   "normalizedKey": "rimac_nevera_time_attack",
   "status": "in progress",
-  "message": "still adding data",
+  "message": "Still adding data",
+  "sources": ["Asphalt Fandom Wiki"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Croatia",
-  "epics": 16,
+  "country": ["Croatia"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "2024 Black Friday Season Unite Pass (Mid-Season Update - key at Tier 1, 40 blueprints and an Epic Import Part across all tiers)",
+          "start": "2024-11-20",
+          "end": "2024-12-11"
+        },
+        { "area": "Daily Events", "section": "TLE", "name": "Nevera Time Attack TLE (10 blueprints)", "start": "2024-11-23", "end": "2024-11-24" },
+        {
+          "area": "Special Events",
+          "section": "Tour",
+          "name": "Rimac Nevera Time Attack Tour I, II & III (up to 24 blueprints)",
+          "start": "2024-12-06",
+          "end": "2024-12-13"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        { "area": "Special Events", "section": "Special Hunt", "name": "Pinnacle of Speed Update", "start": "2025-06-23", "end": "2025-07-07" },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Black Friday (Phantom Riders Update - Black Friday Market, key in Stage 4 once fully starred)",
+          "start": "2025-11-28",
+          "end": "2025-12-11"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Hunt",
+          "name": "Special Hunt rerun (Porsche of Legends Update)",
+          "start": "2026-04-20",
+          "end": "2026-05-05"
+        }
+      ]
+    }
+  ],
+  "addedDate": "03/11/2024",
   "blueprints1Star": 0,
   "blueprints2Star": 40,
   "blueprints3Star": 45,
