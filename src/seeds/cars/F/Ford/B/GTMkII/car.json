@@ -7,7 +7,7 @@
   "normalizedKey": "ford_gt_mk_ii",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
   "keyCar": true,

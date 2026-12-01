@@ -7,7 +7,7 @@
   "normalizedKey": "renault_dezir",
   "status": "in progress",
   "message": "still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
   "country": "France",

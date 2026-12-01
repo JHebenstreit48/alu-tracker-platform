@@ -7,7 +7,7 @@
   "normalizedKey": "porsche_911_gt1_evolution",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
   "country": "Germany",

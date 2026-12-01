@@ -7,7 +7,7 @@
   "normalizedKey": "porsche_mission_r",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Asphalt Fandom Wiki"],
+  "sources": ["MEI", "Asphalt Fandom Wiki", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
   "country": "Germany",

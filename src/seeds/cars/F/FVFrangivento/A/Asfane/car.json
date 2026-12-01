@@ -7,7 +7,7 @@
   "normalizedKey": "fv_frangivento_asfane",
   "status": "in progress",
   "message": "Still adding data including stages",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,

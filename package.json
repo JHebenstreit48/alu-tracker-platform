@@ -53,6 +53,7 @@
     "scaffold:car:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts --dry",
     "scaffold:car:fix": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts --fix",
     "scaffold:car:fix:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts --fix --dry",
+    "add:spreadsheet-source": "ts-node -r tsconfig-paths/register src/scripts/maintenance/addSpreadsheetSource.ts",
 
     "repair:car": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts",
     "repair:car:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --dry",

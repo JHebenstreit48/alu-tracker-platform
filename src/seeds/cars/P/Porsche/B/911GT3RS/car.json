@@ -7,7 +7,7 @@
   "normalizedKey": "porsche_911_gt3_rs",
   "status": "in progress",
   "message": "still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "country": "Germany",

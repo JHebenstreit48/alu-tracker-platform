@@ -7,7 +7,7 @@
   "normalizedKey": "devel_sixteen",
   "status": "complete",
   "message": "Completed until I add stages",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,

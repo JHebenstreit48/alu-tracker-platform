@@ -7,7 +7,7 @@
   "normalizedKey": "ford_mustang_mach_e1400",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,

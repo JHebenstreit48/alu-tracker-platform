@@ -7,7 +7,7 @@
   "normalizedKey": "saleen_s1",
   "status": "in progress",
   "message": "still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
   "country": ["United States of America"],

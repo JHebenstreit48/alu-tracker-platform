@@ -7,7 +7,7 @@
   "normalizedKey": "techrules_at96_track_version",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,

@@ -7,7 +7,7 @@
   "normalizedKey": "porsche_919_street",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["My own in-game research", "Asphalt Fandom Wiki", "Official patch notes"],
+  "sources": ["My own in-game research", "Asphalt Fandom Wiki", "Official patch notes", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,

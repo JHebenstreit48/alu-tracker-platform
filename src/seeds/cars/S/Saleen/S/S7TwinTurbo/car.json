@@ -7,7 +7,7 @@
   "normalizedKey": "saleen_s7_twin_turbo",
   "status": "in progress",
   "message": "still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,

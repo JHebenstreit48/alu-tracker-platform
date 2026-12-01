@@ -7,7 +7,7 @@
   "normalizedKey": "porsche_panamera_turbo_s",
   "status": "in progress",
   "messages": "Still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
