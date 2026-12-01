@@ -7,7 +7,7 @@
   "normalizedKey": "spania_gta_2015_gta_spano",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "country": "Spain",

@@ -7,7 +7,7 @@
   "normalizedKey": "porsche_911_turbo_50_years",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
   "country": "Germany",

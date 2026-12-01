@@ -7,7 +7,7 @@
   "normalizedKey": "ssc_tuatara",
   "status": "complete",
   "message": "Complete until I add stages",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,

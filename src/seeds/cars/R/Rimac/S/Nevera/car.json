@@ -7,7 +7,7 @@
   "normalizedKey": "rimac_nevera",
   "status": "in progress",
   "message": "still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,

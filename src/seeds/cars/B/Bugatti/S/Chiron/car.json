@@ -7,7 +7,7 @@
   "normalizedKey": "bugatti_chiron",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "country": "France",

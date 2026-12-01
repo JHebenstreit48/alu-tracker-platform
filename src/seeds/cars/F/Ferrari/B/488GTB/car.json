@@ -7,7 +7,7 @@
   "normalizedKey": "ferrari_488_gtb",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI"],
+  "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
   "country": "Italy",
