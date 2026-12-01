@@ -33,6 +33,7 @@
     "check:obtainable": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkObtainableVia.ts",
     "check:main-stats": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkMainStats.ts",
     "check:blueprints": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkBlueprints.ts",
+    "check:added-date": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkAddedDate.ts",
 
     "convert:car:all": "ts-node -r tsconfig-paths/register src/scripts/maintenance/convertToNewFormat.ts --all",
     "convert:car:all:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/convertToNewFormat.ts --all --dry",
@@ -54,6 +55,7 @@
     "scaffold:car:fix": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts --fix",
     "scaffold:car:fix:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts --fix --dry",
     "add:spreadsheet-source": "ts-node -r tsconfig-paths/register src/scripts/maintenance/addSpreadsheetSource.ts",
+    "remove:mei-new": "ts-node -r tsconfig-paths/register src/scripts/maintenance/removeMei/removeMeiFromNewCars.ts",
 
     "repair:car": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts",
     "repair:car:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --dry",
