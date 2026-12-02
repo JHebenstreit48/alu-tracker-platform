@@ -18,9 +18,14 @@ function inferPriorityFromFile(file: string): number {
   return 0;
 }
 
+function shortPath(file: string): string {
+  return file.split(/seeds[\\/]cars[\\/]/).pop() ?? file;
+}
+
 export async function buildBuckets(files: string[], opts: BuildOptions = {}): Promise<BuildResult> {
   const brandBuckets = new Map<string, BrandBucket>();
   const allSeedKeys = new Set<string>();
+  const verbose = process.env.SEED_VERBOSE === '1';
   let expectedFromSeeds = 0;
 
   for (const file of files) {
@@ -28,9 +33,9 @@ export async function buildBuckets(files: string[], opts: BuildOptions = {}): Pr
 
     try {
       const docs = await loadCarsFromFile(file);
-      const quiet = process.env.SEED_QUIET === '1';
-      if (!quiet) console.log(`📦 ${file} → docs: ${docs.length}`);
+      if (verbose) console.log(`📦 ${shortPath(file)} → docs: ${docs.length}`);
       if (!docs.length) continue;
+      let matched = 0;
 
       for (const carAny of docs as SeedCarWithMeta[]) {
         const car = carAny as SeedCar;
@@ -43,13 +48,14 @@ export async function buildBuckets(files: string[], opts: BuildOptions = {}): Pr
           (brand && model ? generateCarKey(brand, model) : '');
 
         if (!brand || !normalizedKey) {
-          console.warn(`⚠️ Missing brand/normalizedKey in ${file}; skipping one entry.`);
+          console.warn(`⚠️ Missing brand/normalizedKey in ${shortPath(file)}; skipping one entry.`);
           continue;
         }
 
         allSeedKeys.add(normalizedKey);
 
         if (opts.onlyKeys && !opts.onlyKeys.has(normalizedKey)) continue;
+        matched++;
 
         const bucket =
           brandBuckets.get(brand) ??
@@ -91,9 +97,9 @@ export async function buildBuckets(files: string[], opts: BuildOptions = {}): Pr
             bucket._bestPrioByKey.set(normalizedKey, filePriority);
             bucket._overwriteByKey.set(normalizedKey, wasNewFormat);
             bucket._dupReplaced++;
-            console.log(`🔁 Override ${normalizedKey}: replaced lower-priority seed with higher-priority (${prevPrio}→${filePriority}) from ${file}`);
+            console.log(`🔁 Override ${normalizedKey}: replaced lower-priority seed with higher-priority (${prevPrio}→${filePriority}) from ${shortPath(file)}`);
           } else {
-            console.log(`⏭️  Duplicate ${normalizedKey}: kept higher-priority seed (${prevPrio}>=${filePriority}), ignored ${file}`);
+            console.log(`⏭️  Duplicate ${normalizedKey}: kept higher-priority seed (${prevPrio}>=${filePriority}), ignored ${shortPath(file)}`);
           }
         }
 
@@ -117,8 +123,13 @@ export async function buildBuckets(files: string[], opts: BuildOptions = {}): Pr
 
         brandBuckets.set(brand, bucket);
       }
+
+      // Selected runs: only show files that held a requested key
+      if (!verbose && opts.onlyKeys && matched > 0) {
+        console.log(`📦 ${shortPath(file)} → matched: ${matched}`);
+      }
     } catch (e) {
-      console.warn(`⚠️ Failed ${file}: ${e instanceof Error ? e.message : String(e)}`);
+      console.warn(`⚠️ Failed ${shortPath(file)}: ${e instanceof Error ? e.message : String(e)}`);
     }
   }
 
