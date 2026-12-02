@@ -2,22 +2,32 @@
   "id": 1,
   "image": "/images/cars/A/Audi/r18etronquattro2012.webp",
   "class": "S",
+  "garageOrder": 295,
   "brand": "Audi",
   "model": "R18 e-tron quattro 2012",
   "normalizedKey": "audi_r18_e_tron_quattro_2012",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Patch Notes video", "Community spreadsheet"],
+  "sources": ["Patch Notes video", "Official patch notes", "Asphalt Fandom Wiki", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Germany",
+  "country": ["Germany"],
   "obtainableVia": [
     {
-      "status": "current",
-      "methods": ["Prototype Racing Spotlight - Special Event (Audi Season)"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Prototype Racing Spotlight (Audi Season Update - main car, 44 blueprints from stages and progression, 75 more from the Premium Spotlight Pass, plus Prototype Market)",
+          "currency": "Prototype Tokens",
+          "start": "2026-05-27",
+          "end": "2026-06-23"
+        }
+      ]
     }
   ],
-  "addedDate": "26/05/2026",
+  "addedDate": "24/05/2026",
   "blueprints1Star": 35,
   "blueprints2Star": 40,
   "blueprints3Star": 45,
