@@ -2,12 +2,13 @@
   "id": 1,
   "image": "/images/cars/B/Bentley/speed8.webp",
   "class": "A",
+  "garageOrder": 236,
   "brand": "Bentley",
   "model": "Speed 8",
   "normalizedKey": "bentley_speed_8",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Patch Notes video", "Asphalt Fandom Wiki", "Community spreadsheet"],
+  "sources": ["Patch Notes video", "Asphalt Fandom Wiki", "A9 Garage", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
@@ -15,18 +16,22 @@
   "obtainableVia": [
     {
       "status": "original",
-      "methods": ["Grand Prix (Raw Circuit Season - Jul 6-23, 2026)"]
-    },
-    {
-      "status": "inactive",
-      "methods": ["Grand Prix"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Bentley Speed 8 Grand Prix (Audi Season Update, Raw Circuit Season - key)",
+          "start": "2026-07-06",
+          "end": "2026-07-23"
+        }
+      ]
     }
   ],
-  "addedDate": "25/05/2026",
+  "addedDate": "24/05/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 40,
   "blueprints3Star": 45,
   "blueprints4Star": 50,
   "blueprints5Star": 60,
-  "blueprints6Star": 70
+  "blueprints6Star": 75
 }
