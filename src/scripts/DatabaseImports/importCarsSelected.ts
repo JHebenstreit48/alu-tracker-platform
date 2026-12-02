@@ -30,6 +30,7 @@ function readKeysFile(filePath: string): string[] {
 }
 
 (async function main(): Promise<void> {
+  if (process.argv.includes("--verbose")) process.env.SEED_VERBOSE = "1";
   const quiet = process.env.SEED_QUIET === "1";
 
   const keysArg = getArg("keys") || process.env.SEED_KEYS;

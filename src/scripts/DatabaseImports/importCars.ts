@@ -14,6 +14,7 @@ import { buildBuckets, applyBuckets } from "@/utils/scripts/carData/seedBuckets"
 import { detectRenames, printRenameReport, applyRenames } from "@/utils/scripts/carData/seedRenames";
 
 (async function main(): Promise<void> {
+  if (process.argv.includes("--verbose")) process.env.SEED_VERBOSE = "1";
   const quiet = process.env.SEED_QUIET === "1";
 
   if (!quiet) console.log("🌱 Seeding cars into Firebase");
@@ -56,10 +57,12 @@ import { detectRenames, printRenameReport, applyRenames } from "@/utils/scripts/
 
   const { brandBuckets, expectedFromSeeds, allSeedKeys } = await buildBuckets(files);
 
-  if (!quiet) {
+  if (process.env.SEED_VERBOSE === "1") {
     for (const [brand, bucket] of brandBuckets.entries()) {
       console.log(`📚 Brand ${brand}: ${bucket.docs.length} cars`);
     }
+  } else if (!quiet) {
+    console.log(`📚 Brands: ${brandBuckets.size}`);
   }
 
   const renameReport = await detectRenames(brandBuckets, allSeedKeys);

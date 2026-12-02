@@ -7,16 +7,63 @@
   "normalizedKey": "mercedes_benz_vision_one_eleven",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": ["MEI", "Asphalt Fandom Wiki", "A9 Garage", "Official patch notes", "Community spreadsheet", "ASEC"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Germany",
-  "epics": 16,
-  "obtainableVia": ["Special Events"],
-  "added": "Speed Parade/Haunted Wheels",
-  "addedWith": "SE",
-  "addedDate": "23/9/2024",
+  "country": ["Germany"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "name": "Mercedes-Benz Vision One-Eleven Special Event",
+          "start": "2024-10-23",
+          "end": "2024-11-20",
+          "objective": "Key at 404 conditions"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Limited-time Events",
+          "name": "Nitro Summer Fest Burst of Speed",
+          "start": "2025-07-10",
+          "end": "2025-07-24",
+          "objective": "Blueprints from card packs; key from a 24s race time in Nitro Summer Fest IV"
+        },
+        {
+          "area": "Special Events",
+          "name": "Black Friday Spotlight",
+          "currency": "Black Friday Tokens",
+          "start": "2025-11-28",
+          "end": "2025-12-11",
+          "objective": "Blueprints from the Spotlight Pass and Black Friday Market; key from its stage at 6 stars"
+        }
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Special Events",
+          "name": "Bugatti Bolide Burst of Speed",
+          "start": "2026-11-26",
+          "end": "2026-12-17"
+        },
+        {
+          "area": "Limited-time Events",
+          "name": "Burst of Speed TLEs",
+          "start": "2026-11-26",
+          "end": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "addedDate": "22/09/2024",
   "blueprints1Star": 0,
   "blueprints2Star": 30,
   "blueprints3Star": 40,
