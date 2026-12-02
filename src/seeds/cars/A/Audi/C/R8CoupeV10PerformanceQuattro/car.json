@@ -2,22 +2,48 @@
   "id": 1,
   "image": "/images/cars/A/Audi/r8coupev10performancequattro.webp",
   "class": "C",
+  "garageOrder": 84,
   "brand": "Audi",
   "model": "R8 Coupé V10 Performance Quattro",
   "normalizedKey": "audi_r8_coupe_v10_performance_quattro",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Patch Notes video", "Community spreadsheet"],
+  "sources": ["Patch Notes video", "Official patch notes", "Asphalt Fandom Wiki", "Community spreadsheet", "A9 Garage"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "Germany",
+  "country": ["Germany"],
   "obtainableVia": [
     {
-      "status": "current",
-      "methods": ["Drive Syndicate: Operation Cerberus (Support Car)", "Legend Pass (Audi Season)"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Legend Pass",
+          "section": "Legend Pass",
+          "name": "Audi Season Legend Pass (Audi Season Update - featured car)",
+          "start": "2026-05-27"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate: Operation Cerberus (Drive Syndicate 16 - support car, 20 blueprints at 15,000 and 15 at 73,000 Syndicate Points, plus Syndicate Store)",
+          "currency": "Syndicate Coins",
+          "start": "2026-06-02",
+          "end": "2026-07-08"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Legend Pass",
+          "section": "Legend Pass",
+          "name": "Raw Circuit Season Legend Pass (Audi Season Update - featured car, dates unknown)"
+        }
+      ]
     }
   ],
-  "addedDate": "26/05/2026",
+  "addedDate": "24/05/2026",
   "blueprints1Star": 20,
   "blueprints2Star": 25,
   "blueprints3Star": 30,
