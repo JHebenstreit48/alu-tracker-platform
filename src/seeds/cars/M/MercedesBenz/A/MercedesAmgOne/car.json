@@ -2,17 +2,65 @@
   "id": 2,
   "image": "/images/cars/M/MercedesBenz/mercedesamgone.webp",
   "class": "A",
+  "garageOrder": 244,
   "brand": "Mercedes-Benz",
   "model": "Mercedes-AMG One",
   "normalizedKey": "mercedes_benz_mercedes_amg_one",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Asphalt Fandom Wiki", "Community spreadsheet"],
+  "sources": ["Asphalt Fandom Wiki", "A9 Garage", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Germany",
-  "obtainableVia": ["Special Events"],
+  "country": ["Germany"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Mercedes-AMG ONE Grand Prix (Pinnacle of Speed Update - key)",
+          "start": "2025-05-30",
+          "end": "2025-06-16"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Mercedes-AMG ONE Grand Prix Rerun (Holiday Overdrive Update - key)",
+          "start": "2025-12-15",
+          "end": "2025-12-31"
+        },
+        {
+          "area": "Special Events",
+          "section": "Seasonal Revving",
+          "name": "Mercedes-AMG ONE Seasonal Revving (Porsche of Legends Update - main car)",
+          "start": "2026-03-31",
+          "end": "2026-04-28"
+        },
+        {
+          "area": "Special Events",
+          "section": "Mayhem",
+          "name": "Ares Panther Mayhem Event (Road to Glory Update - support car, 95 blueprints, key at Stage 16)",
+          "start": "2026-05-05",
+          "end": "2026-05-28"
+        },
+        {
+          "area": "Special Events",
+          "section": "Mayhem",
+          "name": "Mini-Mayhem Event: Cerbera Speed 12 (Brawl of the Deep Update - support car, 73 blueprints, key at Stage 6)",
+          "start": "2026-11-17",
+          "end": "2026-11-26"
+        }
+      ]
+    }
+  ],
+  "addedDate": "26/05/2025",
   "blueprints1Star": 0,
   "blueprints2Star": 40,
   "blueprints3Star": 45,
