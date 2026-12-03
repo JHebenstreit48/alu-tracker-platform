@@ -2,21 +2,31 @@
   "id": 1,
   "image": "/images/cars/T/Toyota/gtoneroadversionts020.webp",
   "class": "A",
+  "garageOrder": 254,
   "brand": "Toyota",
   "model": "GT-One Road Version (TS020)",
   "normalizedKey": "toyota_gt_one_road_version_ts020",
   "status": "in progress",
-  "message": "still adding data",
-  "sources": ["Nox Fury Patch Notes Video", "Community spreadsheet"],
+  "message": "Still adding data",
+  "sources": ["Nox Fury Patch Notes Video", "Asphalt Fandom Wiki", "A9 Garage", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Japan",
+  "country": ["Japan"],
   "obtainableVia": [
     {
-      "status": "upcoming",
-      "methods": ["Touge Masters Update"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Toyota GT-One Road Version (TS020) Special Event (Touge Masters Update - main car, 80 blueprints)",
+          "start": "2026-09-15",
+          "end": "2026-09-30"
+        }
+      ]
     }
   ],
+  "addedDate": "19/07/2026",
   "blueprints1Star": 30,
   "blueprints2Star": 35,
   "blueprints3Star": 40,
