@@ -2,22 +2,29 @@
   "id": 4,
   "image": "/images/cars/P/Porsche/911gt3rs2023.webp",
   "class": "B",
+  "garageOrder": 130,
   "brand": "Porsche",
   "model": "911 GT3 RS (2023)",
   "normalizedKey": "porsche_911_gt3_rs_2023",
   "status": "in progress",
-  "message": "still adding data",
-  "sources": ["Nox Fury Patch Notes Video", "Community spreadsheet"],
+  "message": "Still adding data",
+  "sources": ["Nox Fury Patch Notes Video", "Official patch notes", "Asphalt Fandom Wiki", "Community spreadsheet", "A9 Garage"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "Germany",
+  "country": ["Germany"],
   "obtainableVia": [
     {
-      "status": "upcoming",
-      "methods": ["Touge Masters Update"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Multiplayer",
+          "section": "World League",
+          "name": "World League: Winter Rise 2026 (Touge Masters Update - multiplayer exclusive car, 25 blueprints at Platinum League I, exclusive decal at Champion League III; dates unknown)"
+        }
+      ]
     }
   ],
-  "addedDate": "",
+  "addedDate": "19/07/2026",
   "blueprints1Star": 25,
   "blueprints2Star": 30,
   "blueprints3Star": 35,
