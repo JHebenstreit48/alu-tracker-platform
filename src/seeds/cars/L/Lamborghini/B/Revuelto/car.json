@@ -2,21 +2,45 @@
   "id": 11,
   "image": "/images/cars/L/Lamborghini/revuelto.webp",
   "class": "B",
+  "garageOrder": 195,
   "brand": "Lamborghini",
   "model": "Revuelto",
   "normalizedKey": "lamborghini_revuelto",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": ["MEI", "Community spreadsheet", "A9 Garage", "Asphalt Fandom Wiki", "ASEC", "asphalt9.info"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Italy",
-  "epics": 12,
-  "obtainableVia": [],
-  "added": "European Season (2023)",
-  "addedWith": null,
-  "addedDate": "30/03/2023",
+  "country": ["Italy"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Lamborghini Revuelto Special Event (2023 European Season Update - main car, key at Stage 1, 30+ blueprints from stages and progression)",
+          "start": "2023-03-30",
+          "end": "2023-04-26"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Racing Around the World (Pinnacle of Speed Update - support car, plus Sonic Market)",
+          "currency": "Racing Tokens",
+          "start": "2025-05-29",
+          "end": "2025-06-26"
+        }
+      ]
+    }
+  ],
+  "addedDate": "29/03/2023",
   "blueprints1Star": 0,
   "blueprints2Star": 26,
   "blueprints3Star": 34,
