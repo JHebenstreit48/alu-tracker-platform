@@ -1,8 +1,10 @@
 import fs from 'fs';
 import path from 'path';
+import { NOT_ON_MEI } from '@/scripts/maintenance/removeMei/notOnMei';
 
 const SEEDS_DIR = path.resolve(__dirname, '../../seeds/cars');
 const STAT_FILES = ['stock.json', 'maxStar.json', 'gold.json'] as const;
+const NEW_KEYS = new Set(NOT_ON_MEI);
 
 type StatFile = (typeof STAT_FILES)[number];
 
@@ -35,22 +37,63 @@ function checkFile(carFolder: string, file: StatFile): 'missing' | 'empty' | nul
   }
 }
 
+/** normalizedKey from car.json, or null if unreadable. */
+function readKey(carFolder: string): string | null {
+  try {
+    const car = JSON.parse(fs.readFileSync(path.join(carFolder, 'car.json'), 'utf8')) as {
+      normalizedKey?: unknown;
+    };
+    return typeof car.normalizedKey === 'string' ? car.normalizedKey : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Case-insensitive sort, like VS Code's explorer. */
+function byName(a: string, b: string): number {
+  return a.localeCompare(b, undefined, { sensitivity: 'base' });
+}
+
+function printGroup(title: string, lines: string[]): void {
+  console.log(`${title} (${lines.length})`);
+  lines.forEach((line) => console.log(line));
+  console.log('');
+}
+
 function main() {
-  const folders = findCarFolders(SEEDS_DIR);
-  const problems: string[] = [];
+  const folders = findCarFolders(SEEDS_DIR).sort(byName);
+  const newMissing: string[] = [];
+  const oldMissing: string[] = [];
+  const foundKeys = new Set<string>();
 
   for (const folder of folders) {
+    const key = readKey(folder);
+    if (key) foundKeys.add(key);
     const issues = STAT_FILES.flatMap((file) => {
       const result = checkFile(folder, file);
       return result ? [`${file.replace('.json', '')} ${result}`] : [];
     });
-    if (issues.length) problems.push(`  ${path.relative(SEEDS_DIR, folder)}  (${issues.join(', ')})`);
+    if (!issues.length) continue;
+    const line = `  ${path.relative(SEEDS_DIR, folder)}  (${issues.join(', ')})`;
+    (key && NEW_KEYS.has(key) ? newMissing : oldMissing).push(line);
   }
 
+  const newTotal = NOT_ON_MEI.filter((key) => foundKeys.has(key)).length;
+  const oldTotal = folders.length - newTotal;
+  const missing = newMissing.length + oldMissing.length;
+
   console.log(`Checked ${folders.length} cars`);
-  console.log(`  Complete main stats: ${folders.length - problems.length}`);
-  console.log(`  Missing or empty: ${problems.length}\n`);
-  problems.forEach((line) => console.log(line));
+  console.log(`  Complete main stats: ${folders.length - missing}`);
+  console.log(`  Missing or empty: ${missing}`);
+  console.log(`    Newer cars (not on MEI): ${newMissing.length} of ${newTotal}`);
+  console.log(`    Older cars: ${oldMissing.length} of ${oldTotal}\n`);
+
+  // Keys in notOnMei.ts with no matching car.json (typos or not seeded yet)
+  const unmatched = NOT_ON_MEI.filter((key) => !foundKeys.has(key));
+  if (unmatched.length) printGroup('Unmatched notOnMei keys', unmatched.map((k) => `  ${k}`));
+
+  printGroup('NEWER CARS (not on MEI)', newMissing);
+  printGroup('OLDER CARS', oldMissing);
 }
 
 main();
