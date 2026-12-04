@@ -2,22 +2,32 @@
   "id": 1,
   "image": "/images/cars/H/Hennessey/venomgt.webp",
   "class": "S",
+  "garageOrder": 285,
   "brand": "Hennessey",
   "model": "Venom GT",
   "normalizedKey": "hennessey_venom_gt",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Nox Fury Patch Notes Video", "Community spreadsheet"],
+  "sources": ["Nox Fury Patch Notes Video", "Official patch notes", "Asphalt Fandom Wiki", "Community spreadsheet", "A9 Garage"],
   "rarity": "Epic",
   "stars": 6,
   "country": ["United States of America"],
   "obtainableVia": [
     {
-      "status": "upcoming",
-      "methods": ["Touge Masters Update"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate: Midnight Division (Drive Syndicate 17, Touge Masters Update - support car, 17 blueprints at 450,000 and 25 at 629,000 Syndicate Points, plus Syndicate Store)",
+          "currency": "Syndicate Coins",
+          "start": "2026-07-30",
+          "end": "2026-09-16"
+        }
+      ]
     }
   ],
-  "addedDate": "",
+  "addedDate": "19/07/2026",
   "blueprints1Star": 35,
   "blueprints2Star": 40,
   "blueprints3Star": 45,

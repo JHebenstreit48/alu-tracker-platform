@@ -2,12 +2,13 @@
   "id": 2,
   "image": "/images/cars/A/AutomobiliPininfarina/b95.webp",
   "class": "A",
+  "garageOrder": 269,
   "brand": "Automobili Pininfarina",
   "model": "B95",
   "normalizedKey": "automobili_pininfarina_b95",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet"],
+  "sources": ["Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet", "A9 Garage"],
   "rarity": "Epic",
   "stars": 6,
   "country": ["Italy"],
@@ -15,21 +16,46 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Automobili Pininfarina B95 (Phantom Riders Update)", "start": "2025-11-13", "end": "2025-11-26" },
-        { "area": "Passes", "section": "Ultimate Pass", "name": "2025 Black Friday Season Ultimate Legend Pass (instant reward)" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Automobili Pininfarina B95 Special Event (Phantom Riders Update - main car, 52 blueprints from stages and progression)",
+          "start": "2025-11-13",
+          "end": "2025-11-26"
+        },
+        {
+          "area": "Passes",
+          "section": "Ultimate Pass",
+          "name": "2025 Black Friday Season Ultimate Legend Pass (Phantom Riders Update - instant reward)",
+          "start": "2025-11-13",
+          "end": "2025-12-11"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Gameloft Shop", "section": "Free Daily Gift", "name": "2 blueprints daily", "start": "2025-11-24", "end": "2025-11-30" },
-        { "area": "Multiplayer", "section": "Team Pursuit", "name": "Team Pursuit round", "start": "2025-11-27", "end": "2025-12-01" }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Automobili Pininfarina B95 - rerun (Brawl of the Deep Update)", "start": "2026-10-14", "end": "2026-11-29" }
+        {
+          "area": "Gameloft Shop",
+          "section": "Free Daily Gift",
+          "name": "2 blueprints daily (Phantom Riders Update)",
+          "start": "2025-11-24",
+          "end": "2025-11-30"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "Team Pursuit",
+          "name": "Team Pursuit round (Phantom Riders Update)",
+          "start": "2025-11-27",
+          "end": "2025-12-01"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Automobili Pininfarina B95 Special Event rerun (Brawl of the Deep Update)",
+          "start": "2026-10-14",
+          "end": "2026-11-29"
+        }
       ]
     }
   ],

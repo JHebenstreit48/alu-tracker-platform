@@ -2,22 +2,32 @@
   "id": 1,
   "image": "/images/cars/N/Nissan/skylinegtrr34.webp",
   "class": "A",
+  "garageOrder": 271,
   "brand": "Nissan",
   "model": "Skyline GT-R R34",
   "normalizedKey": "nissan_skyline_gt_r_r34",
-  "status": "In Progress",
+  "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Nox Fury Patch Notes Video", "Community spreadsheet"],
+  "sources": ["Nox Fury Patch Notes Video", "Official patch notes", "Asphalt Fandom Wiki", "Community spreadsheet", "A9 Garage"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Japan",
+  "country": ["Japan"],
   "obtainableVia": [
     {
-      "status": "upcoming",
-      "methods": ["JDM Turbofest Spotlight (Jul 21 - Aug 19)"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "JDM Turbofest Spotlight (Touge Masters Update - main car, 35 blueprints from stages, progression and the free JDM Pass, 65 more from the Premium JDM Pass, plus JDM Turbofest Market)",
+          "currency": "Sakura Tokens",
+          "start": "2026-07-21",
+          "end": "2026-08-18"
+        }
+      ]
     }
   ],
-  "addedDate": "",
+  "addedDate": "19/07/2026",
   "blueprints1Star": 30,
   "blueprints2Star": 35,
   "blueprints3Star": 40,

@@ -2,24 +2,32 @@
   "id": 1,
   "image": "/images/cars/L/Lucid/airsapphire.webp",
   "class": "C",
+  "garageOrder": 111,
   "brand": "Lucid",
   "model": "Air Sapphire",
   "normalizedKey": "lucid_air_sapphire",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Nox Fury Patch Notes Video", "Community spreadsheet"],
+  "sources": ["Nox Fury Patch Notes Video", "Asphalt Fandom Wiki", "A9 Garage", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
   "country": ["United States of America"],
-  "added": "Touge Masters Update",
-  "addedDate": "",
   "obtainableVia": [
     {
-      "status": "upcoming",
-      "methods": ["Touge Masters Update"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Lucid Air Sapphire Grand Prix (Touge Masters Update - key)",
+          "start": "2026-08-24",
+          "end": "2026-09-09"
+        }
+      ]
     }
   ],
+  "addedDate": "19/07/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 30,
   "blueprints3Star": 35,

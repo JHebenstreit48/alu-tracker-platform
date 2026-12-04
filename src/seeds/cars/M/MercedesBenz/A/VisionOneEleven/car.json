@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/M/MercedesBenz/visiononeeleven.webp",
   "class": "A",
+  "garageOrder": 268,
   "brand": "Mercedes-Benz",
   "model": "Vision One-Eleven",
   "normalizedKey": "mercedes_benz_vision_one_eleven",

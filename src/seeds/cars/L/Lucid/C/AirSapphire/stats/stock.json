@@ -1,8 +1,8 @@
 {
   "stock": {
     "rank": 2374,
-    "topSpeed": 330,
-    "acceleration": 82,
+    "topSpeed": 330.00,
+    "acceleration": 82.00,
     "handling": 32.47,
     "nitro": 21.23
   }
