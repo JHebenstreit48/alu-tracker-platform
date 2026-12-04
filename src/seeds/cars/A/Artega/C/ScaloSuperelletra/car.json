@@ -7,22 +7,18 @@
   "normalizedKey": "artega_scalo_superelletra",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet"],
+  "sources": ["MEI", "Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet", "A9 Garage"],
   "rarity": "Rare",
   "stars": 4,
   "country": ["Germany"],
   "obtainableVia": [
     {
       "status": "original",
-      "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Tune It Up Update" }
-      ]
+      "methods": [{ "area": "Daily Events", "section": "Car Hunt", "name": "Tune It Up Update" }]
     },
     {
       "status": "inactive",
-      "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Reruns (dates pending)" }
-      ]
+      "methods": [{ "area": "Daily Events", "section": "Car Hunt", "name": "Reruns (dates pending)" }]
     },
     {
       "status": "current",
