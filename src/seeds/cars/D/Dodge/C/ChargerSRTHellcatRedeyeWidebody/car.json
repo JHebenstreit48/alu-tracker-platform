@@ -2,15 +2,44 @@
   "id": 3,
   "image": "/images/cars/D/Dodge/chargersrthellcatredeyewidebody.webp",
   "class": "C",
+  "garageOrder": 76,
   "brand": "Dodge",
   "model": "Charger SRT® Hellcat Redeye Widebody",
   "normalizedKey": "dodge_charger_srt_hellcat_redeye_widebody",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["My own in-game research", "Asphalt Fandom Wiki", "Community spreadsheet"],
+  "sources": ["My own in-game research", "Asphalt Fandom Wiki", "Community spreadsheet", "A9 Garage"],
   "rarity": "Epic",
   "stars": 5,
-  "obtainableVia": ["Drive Syndicate(DS)"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate 13",
+          "name": "Syndicate Store",
+          "currency": "Syndicate Coins",
+          "from": ["15,000 Syndicate Coins: 20 Epic Blueprints (unlock guaranteed)", "73,000 Syndicate Coins: 15 Epic Blueprints"],
+          "start": "2025-12-16",
+          "end": "2026-01-18"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Event",
+          "section": "RAESR Aglaia (2026 Special Event Rerun)",
+          "name": "Support car",
+          "from": ["Stage 2 rewards", "RAESR Aglaia Multi-card Pack I"],
+          "start": "2026-05-18",
+          "end": "2026-06-03"
+        }
+      ]
+    }
+  ],
   "blueprints1Star": 20,
   "blueprints2Star": 25,
   "blueprints3Star": 30,
