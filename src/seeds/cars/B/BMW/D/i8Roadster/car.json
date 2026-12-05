@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/B/BMW/i8roadster.webp",
   "class": "D",
+  "garageOrder": 12,
   "brand": "BMW",
   "model": "i8 Roadster",
   "normalizedKey": "bmw_i8_roadster",

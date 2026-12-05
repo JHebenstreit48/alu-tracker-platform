@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/N/Nissan/leafnismorc.webp",
   "class": "D",
+  "garageOrder": 4,
   "brand": "Nissan",
   "model": "Leaf Nismo RC",
   "normalizedKey": "nissan_leaf_nismo_rc",
