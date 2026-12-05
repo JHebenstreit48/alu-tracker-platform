@@ -1,0 +1,23 @@
+{
+  "id": 4,
+  "image": "/images/cars/F/Ford/gtmkivtmntedition.webp",
+  "class": "A",
+  "garageOrder": null,
+  "brand": "Ford",
+  "model": "GT MK IV TMNT Edition",
+  "normalizedKey": "ford_gt_mk_iv_tmnt_edition",
+  "status": "in progress",
+  "message": "Still adding data",
+  "sources": ["Nox Fury Patch Notes Video"],
+  "rarity": "Epic",
+  "stars": 6,
+  "country": ["United States of America"],
+  "obtainableVia": [],
+  "addedDate": "",
+  "blueprints1Star": 35,
+  "blueprints2Star": 0,
+  "blueprints3Star": 0,
+  "blueprints4Star": 0,
+  "blueprints5Star": 0,
+  "blueprints6Star": 0
+}

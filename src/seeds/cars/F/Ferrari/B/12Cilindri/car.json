@@ -2,26 +2,44 @@
   "id": 8,
   "image": "/images/cars/F/Ferrari/12cilindri.webp",
   "class": "B",
+  "garageOrder": 187,
   "brand": "Ferrari",
   "model": "12 Cilindri",
   "normalizedKey": "ferrari_12_cilindri",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["My own in-game research", "Asphalt Fandom Wiki", "Community spreadsheet"],
+  "sources": ["My own in-game research", "Asphalt Fandom Wiki", "Community spreadsheet", "A9 Garage"],
   "rarity": "Epic",
   "stars": 6,
   "country": "Italy",
   "obtainableVia": [
     {
       "status": "original",
-      "methods": ["Drive Syndicate: Interlude (Apr 7 - May 13, 2026)"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Ferrari 12 Cilindri (Drive Syndicate: Interlude - Porsche of Legends Update - support car)",
+          "from": ["42 Epic Blueprints", "Additional Epic Blueprints available in Syndicate Store"],
+          "start": "2026-04-07",
+          "end": "2026-05-13"
+        }
+      ]
     },
     {
       "status": "inactive",
-      "methods": ["Special Event (Sep 7 - 22, 2026)", "Drive Syndicate (Support Car)"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Ferrari 12 Cilindri Special Event (Touge Masters Update - main car)",
+          "from": ["40 Epic Blueprints"],
+          "start": "2026-09-07",
+          "end": "2026-09-22"
+        }
+      ]
     }
   ],
-  "added": "Porsche of Legends",
   "addedDate": "30/03/2026",
   "blueprints1Star": 30,
   "blueprints2Star": 35,

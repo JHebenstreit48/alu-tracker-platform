@@ -1,0 +1,21 @@
+{
+  "id": 7,
+  "image": "/images/cars/A/AstonMartin/amalfi.webp",
+  "class": "B",
+  "brand": "Aston Martin",
+  "model": "Valiant",
+  "normalizedKey": "aston_martin_valiant",
+  "status": "in progress",
+  "message": "Still adding data",
+  "sources": ["Nox Fury Patch Notes Video"],
+  "rarity": "Epic",
+  "stars": 5,
+  "country": ["United Kingdom"],
+  "obtainableVia": [],
+  "addedDate": "",
+  "blueprints1Star": 35,
+  "blueprints2Star": 0,
+  "blueprints3Star": 0,
+  "blueprints4Star": 0,
+  "blueprints5Star": 0
+}
