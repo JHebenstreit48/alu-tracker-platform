@@ -1,3 +1,4 @@
+
 {
   "id": 6,
   "image": "/images/cars/L/Lamborghini/manifesto.webp",
@@ -12,8 +13,21 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["Italy"],
-  "obtainableVia": [],
-  "addedDate": "",
+  "obtainableVia": [
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 18 (Shell and Snow Season - support car)",
+          "start": "2026-12-17",
+          "end": "2027-01-21"
+        }
+      ]
+    }
+  ],
+  "addedDate": "09/12/2026",
   "blueprints1Star": 35,
   "blueprints2Star": 0,
   "blueprints3Star": 0,
