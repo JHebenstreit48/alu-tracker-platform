@@ -2,26 +2,52 @@
   "id": 2,
   "image": "/images/cars/B/BMW/mhybridv8.webp",
   "class": "B",
+  "garageOrder": 165,
   "brand": "BMW",
   "model": "M Hybrid V8",
   "normalizedKey": "bmw_m_hybrid_v8",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Asphalt Fandom Wiki", "Community spreadsheet"],
+  "sources": ["Asphalt Fandom Wiki", "Community spreadsheet", "A9 Garage"],
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Germany",
+  "country": ["Germany"],
   "obtainableVia": [
     {
       "status": "original",
-      "methods": ["Grand Prix (Phantom Riders Update)"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "BMW M Hybrid V8 Grand Prix (Phantom Riders Update - 12 blueprints from conditions, key for 1st to 5th place in the Final Rounds)",
+          "start": "2025-11-24",
+          "end": "2025-12-10"
+        }
+      ]
     },
     {
-      "status": "current",
-      "methods": ["Prototype Racing Spotlight (Audi Season)"]
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Prototype Racing Spotlight (Audi Season Update)",
+          "currency": "Prototype Tokens",
+          "start": "2026-05-27",
+          "end": "2026-06-23"
+        },
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "BMW M Hybrid V8 Grand Prix rerun (Brawl of the Deep Update)",
+          "start": "2026-10-20",
+          "end": "2026-11-06"
+        }
+      ]
     }
   ],
+  "addedDate": "14/10/2025",
   "blueprints1Star": 0,
   "blueprints2Star": 35,
   "blueprints3Star": 40,
