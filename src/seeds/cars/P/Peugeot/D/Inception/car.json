@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "image": "/images/cars/P/Peugeot/inception.webp",
+  "class": "D",
+  "garageOrder": null,
+  "brand": "Peugeot",
+  "model": "Inception",
+  "normalizedKey": "peugeot_inception",
+  "status": "in progress",
+  "message": "Still adding data",
+  "sources": ["Nox Fury Patch Notes Video"],
+  "rarity": "Epic",
+  "stars": 5,
+  "country": ["France"],
+  "obtainableVia": [],
+  "addedDate": "",
+  "blueprints1Star": 20,
+  "blueprints2Star": 0,
+  "blueprints3Star": 0,
+  "blueprints4Star": 0,
+  "blueprints5Star": 0
+}

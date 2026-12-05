@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "image": "/images/cars/K/Koenigsegg/sadairsspear.webp",
+  "class": "S",
+  "brand": "Koenigsegg",
+  "model": "Sadair's Spear",
+  "normalizedKey": "koenigsegg_sadairs_spear",
+  "status": "in progress",
+  "message": "Still adding data",
+  "sources": ["Nox Fury Patch Notes Video"],
+  "rarity": "Epic",
+  "stars": 6,
+  "country": ["Sweden"],
+  "obtainableVia": [],
+  "addedDate": "",
+  "blueprints1Star": 45,
+  "blueprints2Star": 0,
+  "blueprints3Star": 0,
+  "blueprints4Star": 0,
+  "blueprints5Star": 0,
+  "blueprints6Star": 0
+}
