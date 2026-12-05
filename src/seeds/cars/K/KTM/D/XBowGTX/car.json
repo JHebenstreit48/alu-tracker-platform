@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/K/KTM/xbowgtx.webp",
   "class": "D",
+  "garageOrder": 6,
   "brand": "KTM",
   "model": "X-Bow GTX",
   "normalizedKey": "ktm_x_bow_gtx",

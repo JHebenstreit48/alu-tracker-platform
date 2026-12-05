@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/R/Renault/dezir.webp",
   "class": "D",
+  "garageOrder": 10,
   "brand": "Renault",
   "model": "Dezir",
   "normalizedKey": "renault_dezir",

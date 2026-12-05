@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/D/Dodge/challenger392hemiscatpack.webp",
   "class": "D",
+  "garageOrder": 9,
   "brand": "Dodge",
   "model": "Challenger 392 Hemi Scat Pack",
   "normalizedKey": "dodge_challenger_392_hemi_scat_pack",

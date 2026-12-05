@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/V/Volkswagen/xlsportconcept.webp",
   "class": "D",
+  "garageOrder": 7,
   "brand": "Volkswagen",
   "model": "XL Sport Concept",
   "normalizedKey": "volkswagen_xl_sport_concept",

@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/I/Italdesign/davinci.webp",
   "class": "D",
+  "garageOrder": 11,
   "brand": "Italdesign",
   "model": "DaVinci",
   "normalizedKey": "italdesign_davinci",
