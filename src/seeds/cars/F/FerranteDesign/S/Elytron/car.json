@@ -2,25 +2,43 @@
   "id": 1,
   "image": "/images/cars/F/FerranteDesign/elytron.webp",
   "class": "S",
+  "garageOrder": 357,
   "brand": "Ferrante Design",
   "model": "Elytron",
   "normalizedKey": "ferrante_design_elytron",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet"],
+  "sources": ["Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet", "A9 Garage"],
   "stars": 6,
   "keyCar": true,
   "country": "Italy",
   "obtainableVia": [
     {
       "status": "original",
-      "methods": ["Drive Syndicate: Interlude (Porsche of Legends Update)"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Ferrante Design Elytron (Drive Syndicate: Interlude - Porsche of Legends Update - main car)",
+          "start": "2026-04-07",
+          "end": "2026-05-13"
+        }
+      ]
     },
     {
-      "status": "current",
-      "methods": ["Seasonal Revving (Audi Season - May 27 - Jun 23)"]
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Seasonal Revving",
+          "name": "Seasonal Revving (Audi Season)",
+          "start": "2026-05-27",
+          "end": "2026-06-23"
+        }
+      ]
     }
   ],
+  "addedDate": "29/03/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 45,
   "blueprints3Star": 50,

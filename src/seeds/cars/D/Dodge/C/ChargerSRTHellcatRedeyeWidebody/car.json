@@ -2,15 +2,67 @@
   "id": 3,
   "image": "/images/cars/D/Dodge/chargersrthellcatredeyewidebody.webp",
   "class": "C",
+  "garageOrder": 76,
   "brand": "Dodge",
   "model": "Charger SRT® Hellcat Redeye Widebody",
   "normalizedKey": "dodge_charger_srt_hellcat_redeye_widebody",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["My own in-game research", "Asphalt Fandom Wiki", "Community spreadsheet"],
+  "sources": ["My own in-game research", "Asphalt Fandom Wiki", "Community spreadsheet", "A9 Garage", "Browser AI overview"],
   "rarity": "Epic",
   "stars": 5,
-  "obtainableVia": ["Drive Syndicate(DS)"],
+  "country": ["United States"],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 13 reward track (20 Epic Blueprints at 15,000 Syndicate Points; additional blueprint rewards at higher milestones)",
+          "start": "2025-12-16",
+          "end": "2026-01-18"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 13 Syndicate Store (individual Epic Blueprint purchases; approximately 1,000 Syndicate Coins initially, increasing by approximately 100 per purchase; 10-purchase limit)",
+          "currency": "Syndicate Coins",
+          "start": "2025-12-16",
+          "end": "2026-01-18"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 13 Syndicate Store (blueprint packs: 500 Syndicate Coins per single pull or 5,000 for a 10-pull)",
+          "currency": "Syndicate Coins",
+          "start": "2025-12-16",
+          "end": "2026-01-18"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 13 event objectives/Conditions (additional blueprint rewards; specific conditions and quantities pending)",
+          "start": "2025-12-16",
+          "end": "2026-01-18"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "RAESR Aglaia (2026 Special Event Rerun) - Support car",
+          "from": ["Stage 2 rewards", "RAESR Aglaia Multi-card Pack I"],
+          "start": "2026-05-18",
+          "end": "2026-06-03"
+        }
+      ]
+    }
+  ],
+  "addedDate": "08/12/2025",
   "blueprints1Star": 20,
   "blueprints2Star": 25,
   "blueprints3Star": 30,

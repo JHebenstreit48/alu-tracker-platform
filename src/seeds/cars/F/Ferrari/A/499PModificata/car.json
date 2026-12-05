@@ -2,32 +2,66 @@
   "id": 7,
   "image": "/images/cars/F/Ferrari/499pmodificata.webp",
   "class": "A",
+  "garageOrder": 266,
   "brand": "Ferrari",
   "model": "499P Modificata",
   "normalizedKey": "ferrari_499p_modificata",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Asphalt Fandom Wiki", "MEI", "Community spreadsheet"],
+  "sources": ["Asphalt Fandom Wiki", "MEI", "Community spreadsheet", "A9 Garage"],
   "rarity": "Epic",
   "stars": 6,
   "country": "Italy",
-  "epics": 16,
   "obtainableVia": [
     {
       "status": "original",
-      "methods": ["Mayhem Event (Mar 6 - 26, 2025)"]
-    },
-    {
-      "status": "obsolete",
-      "methods": ["Ferrari HP Esports Asphalt Series Finals"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Mayhem Event",
+          "name": "Ferrari 499P Modificata Mayhem Event (Carnival Rush Update - main car)",
+          "start": "2025-03-06",
+          "end": "2025-03-26"
+        }
+      ]
     },
     {
       "status": "inactive",
-      "methods": ["Mayhem Event", "Endurance Showdown TLE", "Special Event (RAESR Aglaia Support Car)"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Mayhem Event",
+          "name": "Ferrari 499P Modificata Mayhem Event rerun (Flames of Fortune Update)",
+          "start": "2026-03-25",
+          "end": "2026-04-06"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Time-Limited Event",
+          "name": "Endurance Showdown - GT Le Mans Cars (Pinnacle of Speed Update - up to 18 blueprints and 2 Epic Import Parts)",
+          "start": "2025-06-12",
+          "end": "2025-06-18"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "IMSA Spotlight (Flames of Fortune Update - support car, 6 stars required for all rewards)",
+          "start": "2026-09-15",
+          "end": "2026-10-14"
+        }
+      ]
     },
     {
-      "status": "current",
-      "methods": ["IMSA Endurance (Sep 15 - Oct 13, 2026)"]
+      "status": "obsolete",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Esports",
+          "name": "Ferrari HP Esports Asphalt Series Finals (December 18, 2024 - drive-only appearance; redeem code awarded a commemorative decal, not the car)",
+          "start": "2024-12-18",
+          "end": "2024-12-18"
+        }
+      ]
     }
   ],
   "addedDate": "08/12/2024",
@@ -36,6 +70,5 @@
   "blueprints3Star": 27,
   "blueprints4Star": 36,
   "blueprints5Star": 52,
-  "blueprints6Star": 59,
-  "Tags": "Europe"
+  "blueprints6Star": 59
 }
