@@ -2,98 +2,128 @@ import fs from 'fs';
 import path from 'path';
 import { NOT_ON_MEI } from '@/scripts/maintenance/removeMei/notOnMei';
 
+// Usage: npm run check:main-stats                       (one line per car)
+//        npm run check:main-stats -- --details            (every field listed)
+//        npm run check:main-stats -- --keys=key1,key2     (only these cars; add --details if wanted)
 const SEEDS_DIR = path.resolve(__dirname, '../../seeds/cars');
-const STAT_FILES = ['stock.json', 'maxStar.json', 'gold.json'] as const;
+const DETAILS = process.argv.includes('--details');
+const KEYS_ARG = process.argv.find((a) => a.startsWith('--keys='));
+const ONLY_KEYS = KEYS_ARG ? new Set(KEYS_ARG.slice(7).split(',').map((k) => k.trim()).filter(Boolean)) : null;
 const NEW_KEYS = new Set(NOT_ON_MEI);
+const FIELDS = ['rank', 'topSpeed', 'acceleration', 'handling', 'nitro'] as const;
+const STAR_KEYS = ['oneStar', 'twoStar', 'threeStar', 'fourStar', 'fiveStar', 'sixStar'];
 
-type StatFile = (typeof STAT_FILES)[number];
+type Json = Record<string, unknown>;
+type Result = { labels: string[]; details: string[] };
 
-/** Every car folder (a folder containing car.json). */
 function findCarFolders(dir: string): string[] {
   const entries = fs.readdirSync(dir, { withFileTypes: true });
-  const here = entries.some((entry) => entry.isFile() && entry.name === 'car.json') ? [dir] : [];
-  const below = entries
-    .filter((entry) => entry.isDirectory())
-    .flatMap((entry) => findCarFolders(path.join(dir, entry.name)));
+  const here = entries.some((e) => e.isFile() && e.name === 'car.json') ? [dir] : [];
+  const below = entries.filter((e) => e.isDirectory()).flatMap((e) => findCarFolders(path.join(dir, e.name)));
   return [...here, ...below];
 }
 
-/** True if the value holds at least one number other than 0. */
-function hasRealNumber(value: unknown): boolean {
-  if (typeof value === 'number') return value !== 0;
-  if (Array.isArray(value)) return value.some(hasRealNumber);
-  if (typeof value === 'object' && value !== null) return Object.values(value).some(hasRealNumber);
-  return false;
+function readJson(file: string): Json | null {
+  try { return JSON.parse(fs.readFileSync(file, 'utf8')) as Json; } catch { return null; }
 }
 
-/** "missing" (no file), "empty" (no real numbers) or null (has data). */
-function checkFile(carFolder: string, file: StatFile): 'missing' | 'empty' | null {
-  const fullPath = path.join(carFolder, 'stats', file);
-  if (!fs.existsSync(fullPath)) return 'missing';
-  try {
-    return hasRealNumber(JSON.parse(fs.readFileSync(fullPath, 'utf8'))) ? null : 'empty';
-  } catch {
-    return 'empty';
+/** True if every field is a number other than 0. */
+function isFinished(obj: unknown): boolean {
+  if (typeof obj !== 'object' || obj === null) return false;
+  return FIELDS.every((f) => typeof (obj as Json)[f] === 'number' && (obj as Json)[f] !== 0);
+}
+
+/** Raw text: rank is a whole number, the other stats have exactly 2 decimals. */
+function formatIssues(text: string, fileKey: string): string[] {
+  const issues: string[] = [];
+  let section = fileKey;
+  for (const [, field, value] of text.matchAll(/"(\w+)"\s*:\s*(\{|-?[\d.]+)/g)) {
+    if (value === '{') { section = field; continue; }
+    if (value === '0') continue;
+    const ok = field === 'rank' ? /^\d+$/.test(value) : /^\d+\.\d{2}$/.test(value);
+    if (!ok) issues.push(`${section === fileKey ? '' : `${section} `}${field} ${value}`);
   }
+  return issues;
 }
 
-/** normalizedKey from car.json, or null if unreadable. */
-function readKey(carFolder: string): string | null {
-  try {
-    const car = JSON.parse(fs.readFileSync(path.join(carFolder, 'car.json'), 'utf8')) as {
-      normalizedKey?: unknown;
-    };
-    return typeof car.normalizedKey === 'string' ? car.normalizedKey : null;
-  } catch {
-    return null;
-  }
+/** Short labels for the summary line, plus details for --details. */
+function checkFile(folder: string, file: string, keys: string[]): Result {
+  const name = file.replace('.json', '');
+  const full = path.join(folder, 'stats', file);
+  if (!fs.existsSync(full)) return { labels: [`${name} missing`], details: [] };
+  const json = readJson(full);
+  if (!json) return { labels: [`${name} unreadable`], details: [] };
+
+  const labels: string[] = [];
+  const details: string[] = [];
+  const unfinished = keys.filter((k) => !isFinished(json[k]));
+  const extra = Object.keys(json).filter((k) => !keys.includes(k));
+  const format = formatIssues(fs.readFileSync(full, 'utf8'), name);
+  if (unfinished.length === keys.length) labels.push(`${name} empty`);
+  else if (unfinished.length) labels.push(`${name} unfinished`);
+  if (extra.length) labels.push(`${name} wrong keys`);
+  if (format.length) labels.push(`${name} format`);
+  if (unfinished.length) details.push(`${name} unfinished: ${unfinished.join(', ')}`);
+  if (extra.length) details.push(`${name} unexpected key: ${extra.join(', ')}`);
+  if (format.length) details.push(`${name} format: ${format.join(', ')}`);
+  return { labels, details };
 }
 
-/** Case-insensitive sort, like VS Code's explorer. */
-function byName(a: string, b: string): number {
-  return a.localeCompare(b, undefined, { sensitivity: 'base' });
+/** maxStar keys follow the car's star count (3★ cars stop at threeStar). */
+function checkCar(folder: string, stars: number): Result {
+  const results = [
+    checkFile(folder, 'stock.json', ['stock']),
+    checkFile(folder, 'maxStar.json', STAR_KEYS.slice(0, stars)),
+    checkFile(folder, 'gold.json', ['gold']),
+  ];
+  return { labels: results.flatMap((r) => r.labels), details: results.flatMap((r) => r.details) };
 }
+
+const byName = (a: string, b: string) => a.localeCompare(b, undefined, { sensitivity: 'base' });
 
 function printGroup(title: string, lines: string[]): void {
-  console.log(`${title} (${lines.length})`);
-  lines.forEach((line) => console.log(line));
-  console.log('');
+  if (!lines.length) return;
+  console.log(`${title} (${lines.length})\n${lines.join('\n')}\n`);
 }
 
 function main() {
   const folders = findCarFolders(SEEDS_DIR).sort(byName);
-  const newMissing: string[] = [];
-  const oldMissing: string[] = [];
+  const newer: string[] = [];
+  const older: string[] = [];
   const foundKeys = new Set<string>();
+  let formatOnly = 0;
+  let checked = 0;
 
   for (const folder of folders) {
-    const key = readKey(folder);
+    const car = readJson(path.join(folder, 'car.json'));
+    const key = typeof car?.normalizedKey === 'string' ? car.normalizedKey : null;
     if (key) foundKeys.add(key);
-    const issues = STAT_FILES.flatMap((file) => {
-      const result = checkFile(folder, file);
-      return result ? [`${file.replace('.json', '')} ${result}`] : [];
-    });
-    if (!issues.length) continue;
-    const line = `  ${path.relative(SEEDS_DIR, folder)}  (${issues.join(', ')})`;
-    (key && NEW_KEYS.has(key) ? newMissing : oldMissing).push(line);
+    if (ONLY_KEYS && (!key || !ONLY_KEYS.has(key))) continue;
+    checked++;
+    const stars = typeof car?.stars === 'number' ? car.stars : 0;
+    const result = stars ? checkCar(folder, stars) : { labels: ['car.json has no stars'], details: [] };
+    if (!result.labels.length) continue;
+    if (result.labels.every((l) => l.endsWith('format'))) formatOnly++;
+    let line = `  ${path.relative(SEEDS_DIR, folder)}  [${key ?? 'no normalizedKey'}]  (${result.labels.join(', ')})`;
+    if (DETAILS && result.details.length) line += `\n      - ${result.details.join('\n      - ')}`;
+    (key && NEW_KEYS.has(key) ? newer : older).push(line);
   }
 
-  const newTotal = NOT_ON_MEI.filter((key) => foundKeys.has(key)).length;
-  const oldTotal = folders.length - newTotal;
-  const missing = newMissing.length + oldMissing.length;
+  const inScope = (k: string) => foundKeys.has(k) && (!ONLY_KEYS || ONLY_KEYS.has(k));
+  const newTotal = NOT_ON_MEI.filter(inScope).length;
+  const unfinished = newer.length + older.length;
+  console.log(`Checked ${checked} cars`);
+  console.log(`  Complete main stats: ${checked - unfinished}`);
+  console.log(`  Not complete: ${unfinished} (${formatOnly} only need number formatting)`);
+  if (newTotal) console.log(`    Newer cars (not on MEI): ${newer.length} of ${newTotal}`);
+  if (checked - newTotal) console.log(`    Older cars: ${older.length} of ${checked - newTotal}`);
+  console.log('');
 
-  console.log(`Checked ${folders.length} cars`);
-  console.log(`  Complete main stats: ${folders.length - missing}`);
-  console.log(`  Missing or empty: ${missing}`);
-  console.log(`    Newer cars (not on MEI): ${newMissing.length} of ${newTotal}`);
-  console.log(`    Older cars: ${oldMissing.length} of ${oldTotal}\n`);
-
-  // Keys in notOnMei.ts with no matching car.json (typos or not seeded yet)
-  const unmatched = NOT_ON_MEI.filter((key) => !foundKeys.has(key));
-  if (unmatched.length) printGroup('Unmatched notOnMei keys', unmatched.map((k) => `  ${k}`));
-
-  printGroup('NEWER CARS (not on MEI)', newMissing);
-  printGroup('OLDER CARS', oldMissing);
+  // Keys that match no car.json (typos or not seeded yet)
+  const unmatched = [...(ONLY_KEYS ?? NOT_ON_MEI)].filter((k) => !foundKeys.has(k));
+  if (unmatched.length) printGroup(ONLY_KEYS ? 'Unknown --keys' : 'Unmatched notOnMei keys', unmatched.map((k) => `  ${k}`));
+  printGroup('NEWER CARS (not on MEI)', newer);
+  printGroup('OLDER CARS', older);
 }
 
 main();
