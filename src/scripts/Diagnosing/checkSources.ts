@@ -1,7 +1,10 @@
 import * as fs from "fs";
 import * as path from "path";
 
-// Keep in sync with the front-end sourcesCatalog (aliases and prefixes only).
+// Keep in sync with the front-end sourcesCatalog.
+const creators = ["Nox Fury", "GamingWithAwesome", "Tune, Race, Repeat!"];
+const creatorSources = creators.map((c) => `${c} Patch Notes Video`);
+
 const knownExact = [
   "MEI",
   "Community spreadsheet",
@@ -9,7 +12,6 @@ const knownExact = [
   "Discord",
   "Official patch notes",
   "Official website news",
-  "Patch Notes video",
   "My own in-game research",
   "Asphalt Fandom Wiki",
   "asphalt9.info",
@@ -18,9 +20,8 @@ const knownExact = [
   "Gameloft newsroom",
   "Reddit community",
   "Browser AI overview",
+  ...creatorSources,
 ];
-
-const knownPrefixes = ["Nox Fury", "GamingWithAwesome", "Tune, Race, Repeat!"];
 
 const root = path.resolve(__dirname, "../../seeds/cars");
 
@@ -33,12 +34,21 @@ function findCarJson(dir: string, found: string[] = []): string[] {
   return found;
 }
 
-function isKnown(value: string): boolean {
-  const v = value.trim().toLowerCase();
-  return (
-    knownExact.some((a) => a.toLowerCase() === v) ||
-    knownPrefixes.some((p) => v.startsWith(p.toLowerCase()))
-  );
+// Returns null if valid, otherwise a problem message.
+function checkSource(value: string): string | null {
+  if (knownExact.includes(value)) return null;
+
+  const lower = value.trim().toLowerCase();
+  const creator = creators.find((c) => lower.startsWith(c.toLowerCase()));
+  if (creator) return `"${value}" → use "${creator} Patch Notes Video"`;
+
+  const sameIgnoringCase = knownExact.find((k) => k.toLowerCase() === lower);
+  if (sameIgnoringCase) return `"${value}" → use "${sameIgnoringCase}"`;
+
+  if (lower.includes("patch notes video")) {
+    return `"${value}" → name the creator, e.g. "Nox Fury Patch Notes Video"`;
+  }
+  return `unknown source "${value}"`;
 }
 
 const problems: string[] = [];
@@ -66,7 +76,8 @@ for (const file of findCarJson(root)) {
       problems.push(`${rel}: non-string source`);
       continue;
     }
-    if (!isKnown(s)) problems.push(`${rel}: unknown source "${s}"`);
+    const issue = checkSource(s);
+    if (issue) problems.push(`${rel}: ${issue}`);
     if (seen.has(s)) problems.push(`${rel}: duplicate source "${s}"`);
     seen.add(s);
   }

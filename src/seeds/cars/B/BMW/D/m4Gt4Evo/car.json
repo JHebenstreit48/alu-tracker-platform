@@ -10,7 +10,7 @@
   "message": "Still adding data",
   "sources": [
     "Discord",
-    "Tune, Race, Repeat! - YouTube Brawl of the Deep Update video",
+    "Tune, Race, Repeat! Patch Notes Video",
     "Asphalt Fandom Wiki",
     "A9 Garage",
     "ASEC",
@@ -22,12 +22,28 @@
   "country": ["Germany"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": [{ "area": "Passes", "section": "Legend Pass", "name": "Brawl of the Deep Season", "start": "2026-10-14", "end": "2026-11-11" }]
+      "status": "current",
+      "methods": [
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "2026 Ferrari Season (paid tier: 15 blueprints on purchase + 25 from pass levels + 4 from episode completions = 44 blueprints, plus 1 Epic Import Part)",
+          "start": "2026-11-11",
+          "end": "2026-12-10"
+        }
+      ]
     },
     {
-      "status": "current",
-      "methods": [{ "area": "Passes", "section": "Legend Pass", "name": "2026 Ferrari Season", "start": "2026-11-11", "end": "2026-12-10" }]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Brawl of the Deep Season (paid tier; blueprint and Epic Import Part counts to confirm)",
+          "start": "2026-10-14",
+          "end": "2026-11-11"
+        }
+      ]
     }
   ],
   "addedDate": "12/10/2026",

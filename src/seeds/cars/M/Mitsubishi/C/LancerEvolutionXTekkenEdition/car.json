@@ -2,23 +2,40 @@
   "id": 1,
   "image": "/images/cars/M/Mitsubishi/lancerevolutionxtekkenedition.webp",
   "class": "C",
+  "garageOrder": 107,
   "brand": "Mitsubishi",
   "model": "Lancer Evolution X Tekken Edition",
   "normalizedKey": "mitsubishi_lancer_evolution_x_tekken_edition",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Discord", "GamingWithAwesome YouTube video", "My own in-game research", "Community spreadsheet"],
+  "sources": ["Discord", "GamingWithAwesome Patch Notes Video", "Nox Fury Patch Notes Video", "Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
   "country": ["Japan"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Tekken 8 Spotlight (Oct 14 - Nov 11, 2026)"]
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Seasonal Revving",
+          "name": "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Ferrari F80, Ferrari 849 Testarossa and Bugatti Tourbillon; role and blueprint count to confirm)",
+          "start": "2026-12-10",
+          "end": "2027-01-07"
+        }
+      ]
     },
     {
-      "status": "current",
-      "methods": ["Tekken 8 Spotlight (Oct 14 - Nov 11, 2026)"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Tekken 8 Spotlight (Brawl of the Deep Update - main car)",
+          "start": "2026-10-14",
+          "end": "2026-11-11"
+        }
+      ]
     }
   ],
   "addedDate": "13/10/2026",
