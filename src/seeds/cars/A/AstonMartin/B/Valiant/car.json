@@ -1,7 +1,8 @@
 {
   "id": 7,
-  "image": "/images/cars/A/AstonMartin/amalfi.webp",
+  "image": "/images/cars/A/AstonMartin/valiant.webp",
   "class": "B",
+  "garageOrder": null,
   "brand": "Aston Martin",
   "model": "Valiant",
   "normalizedKey": "aston_martin_valiant",
@@ -11,8 +12,21 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["United Kingdom"],
-  "obtainableVia": [],
-  "addedDate": "",
+  "obtainableVia": [
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Aston Martin Valiant Grand Prix (Shell and Snow Season)",
+          "start": "2026-12-28",
+          "end": "2027-01-14"
+        }
+      ]
+    }
+  ],
+  "addedDate": "09/12/2026",
   "blueprints1Star": 35,
   "blueprints2Star": 0,
   "blueprints3Star": 0,

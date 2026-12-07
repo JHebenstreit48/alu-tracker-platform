@@ -23,6 +23,7 @@ Aston Martin DBS Superleggera | aston_martin_dbs_superleggera | Class B
 Aston Martin One-77 | aston_martin_one_77 | Class B
 Aston Martin V12 Speedster | aston_martin_v12_speedster | Class C
 Aston Martin Valhalla Concept Car | aston_martin_valhalla_concept_car | Class A
+Aston Martin Valiant | aston_martin_valiant | Class B
 Aston Martin Valkyrie | aston_martin_valkyrie | Class S
 Aston Martin Valkyrie AMR Pro | aston_martin_valkyrie_amr_pro | Class S
 Aston Martin Valour | aston_martin_valour | Class B
@@ -43,6 +44,7 @@ Bentley Continental GT Speed | bentley_continental_gt_speed | Class A
 Bentley Continental GT3 | bentley_continental_gt3 | Class D
 Bentley Mulliner Bacalar | bentley_mulliner_bacalar | Class C
 Bentley Speed 8 | bentley_speed_8 | Class A
+Bertone Runabout | bertone_runabout | Class D
 BMW 3.0 CSL Hommage | bmw_30_csl_hommage | Class C
 BMW i8 Roadster | bmw_i8_roadster | Class D
 BMW M Hybrid V8 | bmw_m_hybrid_v8 | Class B
@@ -91,7 +93,7 @@ DS Automobiles DS E-Tense | ds_automobiles_ds_e_tense | Class D
 DS Automobiles DS E-Tense Performance | ds_automobiles_ds_e_tense_performance | Class D
 Exotic Rides W70 | exotic_rides_w70 | Class B
 Faraday Future FFZERO1 | faraday_future_ffzero1 | Class S
-Ferrante Design Elytron | ferrante_design_elytron | Class B
+Ferrante Design Elytron | ferrante_design_elytron | Class S
 Ferrari 12 Cilindri | ferrari_12_cilindri | Class B
 Ferrari 296 GT3 Evo | ferrari_296_gt3_evo | Class B
 Ferrari 296 GTB | ferrari_296_gtb | Class C
@@ -101,6 +103,7 @@ Ferrari 499P Modificata | ferrari_499p_modificata | Class A
 Ferrari 599XX Evo | ferrari_599xx_evo | Class C
 Ferrari 812 Superfast | ferrari_812_superfast | Class A
 Ferrari 849 Testarossa | ferrari_849_testarossa | Class A
+Ferrari Amalfi | ferrari_amalfi | Class C
 Ferrari Daytona SP3 | ferrari_daytona_sp3 | Class C
 Ferrari Enzo Ferrari | ferrari_enzo_ferrari | Class B
 Ferrari F12 Berlinetta | ferrari_f12_berlinetta | Class B
@@ -121,6 +124,7 @@ Ford GT | ford_gt | Class B
 Ford GT Frankie Edition | ford_gt_frankie_edition | Class A
 Ford GT MK II | ford_gt_mk_ii | Class B
 Ford GT MK IV | ford_gt_mk_iv | Class B
+Ford GT MK IV TMNT Edition | ford_gt_mk_iv_tmnt_edition | Class A
 Ford Mustang Mach-E1400 | ford_mustang_mach_e1400 | Class D
 Ford Mustang RTR Spec 5 10th Anniversary | ford_mustang_rtr_spec_5_10th_anniversary | Class B
 Ford Mustang RTR Spec 5-FD | ford_mustang_rtr_spec_5_fd | Class S
@@ -171,6 +175,7 @@ Koenigsegg Jesko | koenigsegg_jesko | Class S
 Koenigsegg Jesko Absolut | koenigsegg_jesko_absolut | Class S
 Koenigsegg One:1 | koenigsegg_one1 | Class S
 Koenigsegg Regera | koenigsegg_regera | Class S
+Koenigsegg Sadair's Spear | koenigsegg_sadairs_spear | Class S
 KTM X-Bow GTX | ktm_x_bow_gtx | Class D
 Lamborghini Asterion | lamborghini_asterion | Class B
 Lamborghini Autentica | lamborghini_autentica | Class S
@@ -189,6 +194,7 @@ Lamborghini Huracán Sterrato | lamborghini_huracan_sterrato | Class D
 Lamborghini Huracán STO | lamborghini_huracan_sto | Class B
 Lamborghini Huracán Super Trofeo Evo | lamborghini_huracan_super_trofeo_evo | Class D
 Lamborghini Invencible | lamborghini_invencible | Class B
+Lamborghini Manifesto | lamborghini_manifesto | Class A
 Lamborghini Miura Concept | lamborghini_miura_concept | Class C
 Lamborghini Murciélago LP 640 Roadster | lamborghini_murcielago_lp_640_roadster | Class B
 Lamborghini Reventón Roadster | lamborghini_reventon_roadster | Class B
@@ -274,6 +280,7 @@ Pagani Zonda Cinque | pagani_zonda_cinque | Class A
 Pagani Zonda HP Barchetta | pagani_zonda_hp_barchetta | Class A
 Pagani Zonda R | pagani_zonda_r | Class A
 Peugeot 9X8 | peugeot_9x8 | Class A
+Peugeot Inception | peugeot_inception | Class D
 Peugeot Onyx | peugeot_onyx | Class A
 Peugeot SR1 | peugeot_sr1 | Class D
 Pininfarina H2 Speed | pininfarina_h2_speed | Class C
@@ -297,6 +304,7 @@ Porsche 918 Spyder Asphalt Edition | porsche_918_spyder_asphalt_edition | Class 
 Porsche 919 Street | porsche_919_street | Class A
 Porsche 935 (2019) | porsche_935_2019 | Class A
 Porsche 935 Dragonforce Edition | porsche_935_dragonforce_edition | Class A
+Porsche 963 | porsche_963 | Class B
 Porsche Boxster 25th | porsche_boxster_25th | Class C
 Porsche Carrera GT | porsche_carrera_gt | Class B
 Porsche Mission R | porsche_mission_r | Class C
