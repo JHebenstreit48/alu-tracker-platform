@@ -69,4 +69,13 @@ export const NOT_ON_MEI: readonly string[] = [
   "tushek_aeon_e",
   "tushek_aeon_r",
   "tvr_cerbera_speed_12",
+  // Dec 2026 update (new cars)
+  "aston_martin_valiant",
+  "bertone_runabout",
+  "ferrari_amalfi",
+  "ford_gt_mk_iv_tmnt_edition",
+  "koenigsegg_sadairs_spear",
+  "lamborghini_manifesto",
+  "peugeot_inception",
+  "porsche_963",
 ];
