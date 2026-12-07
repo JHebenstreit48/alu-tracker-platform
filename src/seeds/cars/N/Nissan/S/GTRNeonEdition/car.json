@@ -15,22 +15,54 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "GT-R Neon Edition (Supercharged Summer Update)", "start": "2024-07-03", "end": "2024-07-16" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "GT-R Neon Edition (Supercharged Summer Update)",
+          "start": "2024-07-03",
+          "end": "2024-07-16"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Spotlight", "name": "Racing Around the World (Pinnacle of Speed Update)", "start": "2025-05-29", "end": "2025-06-26" },
-        { "area": "Daily Events", "section": "TLE", "name": "New Year: Drifting Away from 2025 (Holiday Overdrive Update - up to 3 blueprints, plus card packs)" },
-        { "area": "Special Events", "section": "Spotlight", "name": "Sonic 35th Anniversary - rerun (Audi Season)", "start": "2026-06-18", "end": "2026-07-21" }
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Racing Around the World (Pinnacle of Speed Update)",
+          "start": "2025-05-29",
+          "end": "2025-06-26"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "New Year: Drifting Away from 2025 (Holiday Overdrive Update - up to 3 blueprints, plus card packs)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Sonic 35th Anniversary - rerun (Audi Season)",
+          "start": "2026-06-18",
+          "end": "2026-07-21"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "S", "from": ["Class S Cup", "Open Class Cup"] },
-        { "area": "Special Events", "section": "Gauntlet", "pack": "S", "name": "Daily Gauntlet Challenges (4 packs at 5 and 18 gloves)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "S",
+          "from": ["Class S Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Special Events",
+          "section": "Gauntlet",
+          "pack": "S",
+          "name": "Daily Gauntlet Challenges (4 packs at 5 and 18 gloves)"
+        }
       ]
     }
   ],

@@ -16,16 +16,40 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Grand Prix", "name": "Pagani Zonda HP Barchetta (Heatwave Season Update - key)" },
-        { "area": "Passes", "section": "Legend Pass", "name": "Heatwave Season (blueprints)" }
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Pagani Zonda HP Barchetta (Heatwave Season Update - key)"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Heatwave Season (blueprints)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Key Hunt (dates pending)" },
-        { "area": "Passes", "section": "Season Pass", "name": "Bring the Heat Season Free Pass (Tier 10 - 1 blueprint)", "start": "2022-07-27", "end": "2022-09-14" },
-        { "area": "Passes", "section": "Legend Pass", "name": "Bring the Heat Season (Tier 8 - Epic Import Part; Tier 10 - 5 blueprints)", "start": "2022-07-27", "end": "2022-09-14" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Key Hunt (dates pending)"
+        },
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "Bring the Heat Season Free Pass (Tier 10 - 1 blueprint)",
+          "start": "2022-07-27",
+          "end": "2022-09-14"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Bring the Heat Season (Tier 8 - Epic Import Part; Tier 10 - 5 blueprints)",
+          "start": "2022-07-27",
+          "end": "2022-09-14"
+        }
       ]
     }
   ],

@@ -16,17 +16,41 @@
     {
       "status": "original",
       "methods": [
-        { "name": "Soft Launch" }
+        {
+          "name": "Soft Launch"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "D", "from": ["Class D Cup", "Open Class Cup"] },
-        { "area": "Daily Events", "section": "Daily Car Loot", "name": "Up to 3 blueprints daily" },
-        { "area": "Career", "section": "Campaign", "name": "Chapter 1" },
-        { "area": "Shop", "section": "Card Packs", "name": "Classic Pack" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 1 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "D",
+          "from": ["Class D Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "Daily Car Loot",
+          "name": "Up to 3 blueprints daily"
+        },
+        {
+          "area": "Career",
+          "section": "Campaign",
+          "name": "Chapter 1"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Classic Pack"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 1 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

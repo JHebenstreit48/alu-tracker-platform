@@ -36,7 +36,11 @@
           "start": "2026-05-11",
           "end": "2026-05-27"
         },
-        { "area": "Multiplayer", "section": "Team Pursuit", "name": "Later Security vs. Syndicate rounds (dates pending)" }
+        {
+          "area": "Multiplayer",
+          "section": "Team Pursuit",
+          "name": "Later Security vs. Syndicate rounds (dates pending)"
+        }
       ]
     }
   ],

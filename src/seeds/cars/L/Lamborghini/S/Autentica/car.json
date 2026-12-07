@@ -21,7 +21,11 @@
           "section": "Grand Prix",
           "name": "Lamborghini Autentica Grand Prix (Asphalt Legends Unite Expansion Update - key)"
         },
-        { "area": "Daily Events", "section": "TLE", "name": "Lamborghini Autentica Showcase (blueprints and Epic Import Parts)" }
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Lamborghini Autentica Showcase (blueprints and Epic Import Parts)"
+        }
       ]
     },
     {

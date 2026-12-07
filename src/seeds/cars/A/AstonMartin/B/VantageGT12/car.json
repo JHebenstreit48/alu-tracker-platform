@@ -18,11 +18,7 @@
     },
     {
       "status": "inactive",
-      "methods": [
-        "Garage Level 14 (Porsche Season Update - Supercharged Summer Update)",
-        "Legend Store (Porsche Season Update - Supercharged Summer Update)",
-        "Limited-Time Packs (random blueprints - Porsche Season Update - Supercharged Summer Update)"
-      ]
+      "methods": ["Garage Level 14 (Porsche Season Update - Supercharged Summer Update)", "Legend Store (Porsche Season Update - Supercharged Summer Update)", "Limited-Time Packs (random blueprints - Porsche Season Update - Supercharged Summer Update)"]
     },
     {
       "status": "current",

@@ -14,12 +14,22 @@
   "obtainableVia": [
     {
       "status": "original",
-      "methods": [{ "area": "Special Events", "section": "Special Event", "name": "Koenigsegg Regera (Road Kings Update)" }]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Koenigsegg Regera (Road Kings Update)"
+        }
+      ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Time Travel (dates pending)" },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Time Travel (dates pending)"
+        },
         {
           "area": "Special Events",
           "section": "Special Event",
@@ -39,10 +49,28 @@
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "C+", "from": ["Class C Cup", "Deluxe Class Cup"] },
-        { "area": "Daily Events", "section": "TLE", "pack": "C+", "name": "Club, Solo & Rank rewards" },
-        { "area": "Daily Events", "section": "Exclusive", "name": "Vencer Sarthe Exclusive event (weekly rotation)" },
-        { "area": "Special Events", "pack": "C+", "name": "Events with Class C support cars" },
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C+",
+          "from": ["Class C Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "C+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Exclusive",
+          "name": "Vencer Sarthe Exclusive event (weekly rotation)"
+        },
+        {
+          "area": "Special Events",
+          "pack": "C+",
+          "name": "Events with Class C support cars"
+        },
         {
           "area": "Special Events",
           "section": "Starway",
@@ -50,7 +78,12 @@
           "start": "2026-10-14",
           "end": "2026-11-11"
         },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 11 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 11 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

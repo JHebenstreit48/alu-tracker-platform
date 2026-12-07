@@ -15,26 +15,69 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Season Pass", "name": "European Season Free Pass (episode goals - up to 7 blueprints)" },
-        { "area": "Passes", "section": "Legend Pass", "name": "European Season (113 blueprints at Tier 50)" },
-        { "area": "Shop", "section": "Limited Time Packs", "name": "European Season Update (Tokens with Legend Pass, or in-app purchase)" }
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "European Season Free Pass (episode goals - up to 7 blueprints)"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "European Season (113 blueprints at Tier 50)"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "European Season Update (Tokens with Legend Pass, or in-app purchase)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Festive Season Update (Legend Pass owners only)" },
-        { "area": "Shop", "section": "Limited Time Packs", "name": "Lunar New Year Season packs (Winterfest Update, 2023)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Reruns from 2023 European Season Update (irregular, dates pending)" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Festive Season Update (Legend Pass owners only)"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Lunar New Year Season packs (Winterfest Update, 2023)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Reruns from 2023 European Season Update (irregular, dates pending)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "A+", "from": ["Class A Cup", "Deluxe Class Cup"] },
-        { "area": "Daily Events", "section": "TLE", "pack": "A+", "name": "Club, Solo & Rank rewards" },
-        { "area": "Special Events", "pack": "A+", "name": "Events with Class A support cars" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 34 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "A+",
+          "from": ["Class A Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "A+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
+          "area": "Special Events",
+          "pack": "A+",
+          "name": "Events with Class A support cars"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 34 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

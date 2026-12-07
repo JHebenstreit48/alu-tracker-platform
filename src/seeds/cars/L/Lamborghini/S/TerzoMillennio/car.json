@@ -18,12 +18,7 @@
     },
     {
       "status": "current",
-      "methods": [
-        "Campaign (Chapter 4 - Ultimate Experience, Race 13)",
-        "Garage Level 36",
-        "Legend Store (Credits: see Legend Store page, Credits dropdown)",
-        "Legend Store (Trade Coins: see Legend Store page, Trade Coins dropdown)"
-      ]
+      "methods": ["Campaign (Chapter 4 - Ultimate Experience, Race 13)", "Garage Level 36", "Legend Store (Credits: see Legend Store page, Credits dropdown)", "Legend Store (Trade Coins: see Legend Store page, Trade Coins dropdown)"]
     }
   ],
   "addedDate": "24/07/2018",

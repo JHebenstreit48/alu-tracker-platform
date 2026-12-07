@@ -36,7 +36,11 @@
           "start": "2022-04-11",
           "end": "2022-04-25"
         },
-        { "area": "Passes", "section": "Season Pass", "name": "New Breed Rivals Season (6 blueprints total)" }
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "New Breed Rivals Season (6 blueprints total)"
+        }
       ]
     },
     {

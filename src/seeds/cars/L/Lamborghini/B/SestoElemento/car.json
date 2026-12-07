@@ -15,23 +15,54 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Sesto Elemento & Sián FKP 37 (Raging Bull Season Update)" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Sesto Elemento & Sián FKP 37 (Raging Bull Season Update)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Star Hunt", "name": "Blueprints (dates pending)" },
-        { "area": "Daily Events", "section": "Epic Hunt", "name": "Epic Import Parts (dates pending)" }
+        {
+          "area": "Daily Events",
+          "section": "Star Hunt",
+          "name": "Blueprints (dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Epic Hunt",
+          "name": "Epic Import Parts (dates pending)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "B+", "from": ["Class B Cup", "Deluxe Class Cup"] },
-        { "area": "Daily Events", "section": "TLE", "pack": "B+", "name": "Club, Solo & Rank rewards" },
-        { "area": "Special Events", "pack": "B+", "name": "Events with Class B support cars" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 52 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "B+",
+          "from": ["Class B Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "B+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
+          "area": "Special Events",
+          "pack": "B+",
+          "name": "Events with Class B support cars"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 52 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

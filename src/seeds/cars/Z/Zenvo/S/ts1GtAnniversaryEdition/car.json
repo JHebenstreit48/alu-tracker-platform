@@ -47,7 +47,13 @@
           "start": "2025-08-10",
           "end": "2025-08-20"
         },
-        { "area": "Daily Events", "section": "TLE", "name": "TS1 GT Anniversary (Touge Masters Update)", "start": "2026-10-12", "end": "2026-10-18" }
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "TS1 GT Anniversary (Touge Masters Update)",
+          "start": "2026-10-12",
+          "end": "2026-10-18"
+        }
       ]
     }
   ],

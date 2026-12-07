@@ -20,13 +20,7 @@
     },
     {
       "status": "inactive",
-      "methods": [
-        "Grand Prix Rerun",
-        "Special Hunt",
-        "My Hero Academia Special Event",
-        "Multiplayer - (Festive Fury Update)",
-        "Spotlight"
-      ]
+      "methods": ["Grand Prix Rerun", "Special Hunt", "My Hero Academia Special Event", "Multiplayer - (Festive Fury Update)", "Spotlight"]
     },
     {
       "status": "current",

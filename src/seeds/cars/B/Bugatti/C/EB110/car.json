@@ -16,7 +16,11 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Grand Prix", "name": "Bugatti EB110 (Bring the Heat Update - key and blueprints)" },
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Bugatti EB110 (Bring the Heat Update - key and blueprints)"
+        },
         {
           "area": "Passes",
           "section": "Season Pass",
@@ -36,8 +40,16 @@
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Key Hunt (from 2023 European Season Update, dates pending)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Key Hunt (Korean Spring Update / Toyota and Lexus Season, May 2025)" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Key Hunt (from 2023 European Season Update, dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Key Hunt (Korean Spring Update / Toyota and Lexus Season, May 2025)"
+        }
       ]
     }
   ],

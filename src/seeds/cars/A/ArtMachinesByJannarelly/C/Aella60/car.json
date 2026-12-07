@@ -11,7 +11,6 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["France"],
-  
   "obtainableVia": [
     {
       "status": "original",
@@ -19,13 +18,7 @@
     },
     {
       "status": "inactive",
-      "methods": [
-        "Drive Syndicate (Support Car)",
-        "Legend Pass (Jul 21 - Aug 18, 2026)",
-        "Legend Pass (Aug 18 - Sep 15, 2026)",
-        "Legend Pass Showcase (Jul 21 - Aug 5, 2026)",
-        "Legend Pass Showcase (Aug 18 - Sep 2, 2026)"
-      ]
+      "methods": ["Drive Syndicate (Support Car)", "Legend Pass (Jul 21 - Aug 18, 2026)", "Legend Pass (Aug 18 - Sep 15, 2026)", "Legend Pass Showcase (Jul 21 - Aug 5, 2026)", "Legend Pass Showcase (Aug 18 - Sep 2, 2026)"]
     },
     {
       "status": "current",

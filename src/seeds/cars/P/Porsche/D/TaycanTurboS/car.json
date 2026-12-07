@@ -22,28 +22,58 @@
           "start": "2020-03-18",
           "end": "2020-05-07"
         },
-        { "area": "Passes", "section": "Legend Pass", "name": "Porsche Season: Ferdinand's Legacy", "start": "2020-03-18", "end": "2020-05-07" }
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Porsche Season: Ferdinand's Legacy",
+          "start": "2020-03-18",
+          "end": "2020-05-07"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Full Throttle Update (Legend Pass owners only)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Electric Season Update", "start": "2021-09-23", "end": "2021-10-03" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Full Throttle Update (Legend Pass owners only)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Electric Season Update",
+          "start": "2021-09-23",
+          "end": "2021-10-03"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "D+", "from": ["Class D Cup", "Deluxe Class Cup"] },
-        { "area": "Sponsorships", "section": "Contracts", "name": "3-day contracts (up to 5 blueprints)" },
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "D+",
+          "from": ["Class D Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Sponsorships",
+          "section": "Contracts",
+          "name": "3-day contracts (up to 5 blueprints)"
+        },
         {
           "area": "Shop",
           "section": "Legend Store",
           "currency": "Credits",
           "name": "From Garage Level 24 (see Legend Store page: Credits dropdown)"
         },
-        { "area": "Shop", "section": "VIP Market", "currency": "Tokens", "name": "VIP Level 1" }
+        {
+          "area": "Shop",
+          "section": "VIP Market",
+          "currency": "Tokens",
+          "name": "VIP Level 1"
+        }
       ]
     }
   ],

@@ -15,7 +15,11 @@
   "obtainableVia": [
     {
       "status": "original",
-      "methods": [{ "name": "Soft Launch" }]
+      "methods": [
+        {
+          "name": "Soft Launch"
+        }
+      ]
     },
     {
       "status": "inactive",

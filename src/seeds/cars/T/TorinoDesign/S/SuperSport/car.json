@@ -29,8 +29,16 @@
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Burst of Speed", "name": "Burst of Speed II and Car Keys (June 2023, dates unknown)" },
-        { "area": "Special Events", "section": "Special Event", "name": "Special Event rerun (2024, dates unknown)" },
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Burst of Speed II and Car Keys (June 2023, dates unknown)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Special Event rerun (2024, dates unknown)"
+        },
         {
           "area": "Daily Events",
           "section": "Burst of Speed",

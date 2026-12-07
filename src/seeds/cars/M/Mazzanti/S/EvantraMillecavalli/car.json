@@ -15,8 +15,18 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Mazzanti Evantra Millecavalli (Italian Season Update - required the Lamborghini Murciélago LP 640 Roadster, so the Legend Pass)", "start": "2021-05-07", "end": "2021-06-04" },
-        { "area": "Passes", "section": "Legend Pass", "name": "Italian Season (early access to its blueprints)" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Mazzanti Evantra Millecavalli (Italian Season Update - required the Lamborghini Murciélago LP 640 Roadster, so the Legend Pass)",
+          "start": "2021-05-07",
+          "end": "2021-06-04"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Italian Season (early access to its blueprints)"
+        }
       ]
     },
     {
@@ -24,7 +34,9 @@
       "removedDate": "2023-07-24",
       "reason": "Licensing issues",
       "methods": [
-        { "name": "Delisted from the garage for players who don't own it (Racing Through Fire & Hall of Flames Update) - blueprints and Epic Import Parts no longer in events or offers. Owners can star it up with existing blueprints, Class S Wild Cards or Ultimate Star-Up Cards, and max it out with existing Epic Import Parts or Epic Wild Cards" }
+        {
+          "name": "Delisted from the garage for players who don't own it (Racing Through Fire & Hall of Flames Update) - blueprints and Epic Import Parts no longer in events or offers. Owners can star it up with existing blueprints, Class S Wild Cards or Ultimate Star-Up Cards, and max it out with existing Epic Import Parts or Epic Wild Cards"
+        }
       ]
     }
   ],

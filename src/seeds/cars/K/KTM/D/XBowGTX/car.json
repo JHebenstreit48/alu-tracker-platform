@@ -16,25 +16,71 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Legend Pass", "name": "European Season 2", "start": "2023-05-03", "end": "2023-05-31" }
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "European Season 2",
+          "start": "2023-05-03",
+          "end": "2023-05-31"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Legendary Hunt", "name": "Italian Revolution Update", "start": "2024-03-20", "end": "2024-04-01" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Carnival Rush Update", "start": "2025-03-12", "end": "2025-03-25" },
-        { "area": "Multiplayer", "section": "World League Card Packs", "name": "World League 2025: Bronze, Silver & Gold Packs (Heatwave: Afterburn to Flames of Fortune Update)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Touge Masters Update", "start": "2026-09-29", "end": "2026-10-12" }
+        {
+          "area": "Daily Events",
+          "section": "Legendary Hunt",
+          "name": "Italian Revolution Update",
+          "start": "2024-03-20",
+          "end": "2024-04-01"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Carnival Rush Update",
+          "start": "2025-03-12",
+          "end": "2025-03-25"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "World League Card Packs",
+          "name": "World League 2025: Bronze, Silver & Gold Packs (Heatwave: Afterburn to Flames of Fortune Update)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Touge Masters Update",
+          "start": "2026-09-29",
+          "end": "2026-10-12"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "D", "from": ["Class D Cup", "Open Class Cup"] },
-        { "area": "Daily Events", "section": "TLE", "pack": "D", "name": "Club, Solo & Rank rewards" },
-        { "area": "Special Events", "pack": "D", "name": "Events with Class D support cars" },
-        { "area": "Shop", "section": "Card Packs", "name": "Classic Pack" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "D",
+          "from": ["Class D Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "D",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
+          "area": "Special Events",
+          "pack": "D",
+          "name": "Events with Class D support cars"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Classic Pack"
+        }
       ]
     }
   ],

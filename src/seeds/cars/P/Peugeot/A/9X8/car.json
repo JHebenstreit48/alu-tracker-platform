@@ -15,21 +15,44 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Drive Syndicate 6: Rising from the Ashes (support car, The Middle Ground missions - 25 blueprints at 450,000 Syndicate Points, plus Syndicate Store)", "start": "2022-12-15", "end": "2023-01-12" }
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 6: Rising from the Ashes (support car, The Middle Ground missions - 25 blueprints at 450,000 Syndicate Points, plus Syndicate Store)",
+          "start": "2022-12-15",
+          "end": "2023-01-12"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Shop", "section": "Limited Time Packs", "name": "Card packs and in-app purchases (after Drive Syndicate 6)" },
-        { "area": "Special Events", "section": "Spotlight", "name": "Prototype Racing Spotlight (Audi Season, dates pending)" }
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Card packs and in-app purchases (after Drive Syndicate 6)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Prototype Racing Spotlight (Audi Season, dates pending)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Shop", "section": "Gauntlet Market", "currency": "Gauntlet Credits", "name": "1,700 per blueprint, up to 12 per refresh (from Korean Spring Update)" },
-        { "area": "Shop", "section": "Legend Store", "name": "From Garage Level 45 (2,700 per blueprint - currency to confirm)" }
+        {
+          "area": "Shop",
+          "section": "Gauntlet Market",
+          "currency": "Gauntlet Credits",
+          "name": "1,700 per blueprint, up to 12 per refresh (from Korean Spring Update)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "name": "From Garage Level 45 (2,700 per blueprint - currency to confirm)"
+        }
       ]
     }
   ],

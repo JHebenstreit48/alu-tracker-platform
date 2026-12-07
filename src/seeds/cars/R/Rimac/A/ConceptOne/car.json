@@ -1,4 +1,3 @@
-
 {
   "id": 1,
   "image": "/images/cars/R/Rimac/conceptone.webp",
@@ -9,17 +8,10 @@
   "normalizedKey": "rimac_concept_one",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": [
-    "MEI",
-    "Community spreadsheet",
-    "Asphalt Fandom Wiki",
-    "A9 Garage"
-  ],
+  "sources": ["MEI", "Community spreadsheet", "Asphalt Fandom Wiki", "A9 Garage"],
   "rarity": "Epic",
   "stars": 6,
-  "country": [
-    "Croatia"
-  ],
+  "country": ["Croatia"],
   "obtainableVia": [
     {
       "status": "original",
@@ -63,9 +55,7 @@
           "area": "Daily Events",
           "section": "Cups",
           "pack": "A+",
-          "from": [
-            "Deluxe Class Cup"
-          ]
+          "from": ["Deluxe Class Cup"]
         }
       ]
     },

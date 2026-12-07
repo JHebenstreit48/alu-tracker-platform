@@ -16,27 +16,81 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Grand Prix", "name": "Pagani Zonda R (Festive Season Update - key)" },
-        { "area": "Passes", "section": "Season Pass", "name": "Festive Season Free Pass (1 blueprint)" },
-        { "area": "Passes", "section": "Legend Pass", "name": "Festive Season (5 blueprints, in-app purchase)" }
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Pagani Zonda R (Festive Season Update - key)"
+        },
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "Festive Season Free Pass (1 blueprint)"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Festive Season (5 blueprints, in-app purchase)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Passes", "section": "Season Pass", "name": "Bring the Heat Season Free Pass (Tier 30 - 1 blueprint)", "start": "2022-07-27", "end": "2022-09-14" },
-        { "area": "Passes", "section": "Legend Pass", "name": "Bring the Heat Season (Tier 30 - 5 blueprints; Tier 34 - Epic Import Part)", "start": "2022-07-27", "end": "2022-09-14" },
-        { "area": "Special Events", "section": "Special Event", "name": "Pagani Huayra R (Bring the Heat Update - key, required the car at 6 stars)", "start": "2022-08-25", "end": "2022-09-15" },
-        { "area": "Daily Events", "section": "Unleashed", "name": "Pagani Zonda R (Wanderlust and Fifth Anniversary Season Update)" },
-        { "area": "Special Events", "section": "Special Event", "name": "Ford Team Fordzilla P1 - Phonk (Festive Sparks and Dragon Race Update - key, required the car at 6 stars)", "start": "2024-01-24", "end": "2024-02-20" },
-        { "area": "Special Events", "section": "Special Event", "name": "Lexus Electrified Sport Concept (Korean Spring Update - key, required the car at 6 stars)", "start": "2025-04-30", "end": "2025-05-14" },
-        { "area": "Special Events", "section": "Special Hunt", "name": "Special Hunts (from West to East & Eurobloom Update, dates pending)" }
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "Bring the Heat Season Free Pass (Tier 30 - 1 blueprint)",
+          "start": "2022-07-27",
+          "end": "2022-09-14"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Bring the Heat Season (Tier 30 - 5 blueprints; Tier 34 - Epic Import Part)",
+          "start": "2022-07-27",
+          "end": "2022-09-14"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Pagani Huayra R (Bring the Heat Update - key, required the car at 6 stars)",
+          "start": "2022-08-25",
+          "end": "2022-09-15"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Pagani Zonda R (Wanderlust and Fifth Anniversary Season Update)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Ford Team Fordzilla P1 - Phonk (Festive Sparks and Dragon Race Update - key, required the car at 6 stars)",
+          "start": "2024-01-24",
+          "end": "2024-02-20"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Lexus Electrified Sport Concept (Korean Spring Update - key, required the car at 6 stars)",
+          "start": "2025-04-30",
+          "end": "2025-05-14"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Hunt",
+          "name": "Special Hunts (from West to East & Eurobloom Update, dates pending)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Login Rewards", "section": "New Player", "name": "New Player key" }
+        {
+          "area": "Login Rewards",
+          "section": "New Player",
+          "name": "New Player key"
+        }
       ]
     }
   ],

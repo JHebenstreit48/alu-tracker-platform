@@ -15,14 +15,26 @@
     {
       "status": "original",
       "methods": [
-        { "name": "Soft Launch" }
+        {
+          "name": "Soft Launch"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "C", "from": ["Class C Cup", "Open Class Cup"] },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 3 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C",
+          "from": ["Class C Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 3 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

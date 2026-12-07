@@ -15,14 +15,30 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Ultimate Pass", "name": "Crimson Equinox Season Ultimate Legend Pass (35 blueprints - guaranteed unlock)" },
-        { "area": "Special Events", "section": "Special Event", "name": "Mosler Super GT (Heatwave: Afterburn Update)", "start": "2025-10-02", "end": "2025-10-16" }
+        {
+          "area": "Passes",
+          "section": "Ultimate Pass",
+          "name": "Crimson Equinox Season Ultimate Legend Pass (35 blueprints - guaranteed unlock)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Mosler Super GT (Heatwave: Afterburn Update)",
+          "start": "2025-10-02",
+          "end": "2025-10-16"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Mosler Super GT - rerun with the Burst of Speed: Sunset Speedway (Touge Masters Update, Sunset Speedway Season)", "start": "2026-09-25", "end": "2026-10-16" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Mosler Super GT - rerun with the Burst of Speed: Sunset Speedway (Touge Masters Update, Sunset Speedway Season)",
+          "start": "2026-09-25",
+          "end": "2026-10-16"
+        }
       ]
     }
   ],

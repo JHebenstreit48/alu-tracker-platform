@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/Acura/2017nsx.webp",
   "class": "C",
+  "garageOrder": 66,
   "brand": "Acura",
   "model": "2017 NSX",
   "normalizedKey": "acura_2017_nsx",
@@ -15,27 +16,60 @@
     {
       "status": "original",
       "methods": [
-        { "name": "Soft Launch" }
+        {
+          "name": "Soft Launch"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Unleashed", "name": "Unleashed (dates pending)" },
-        { "area": "Multiplayer", "section": "League Card Packs", "name": "Bronze, Silver, Gold & Platinum League Packs (from Apr 23, 2021 shared with the Maserati Alfieri)" },
-        { "area": "Special Events", "section": "Special Event", "name": "Lamborghini Centenario Evo (Porsche of Legends Season - 2 Epic Import Parts)" }
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Unleashed (dates pending)"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Bronze, Silver, Gold & Platinum League Packs (from Apr 23, 2021 shared with the Maserati Alfieri)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Lamborghini Centenario Evo (Porsche of Legends Season - 2 Epic Import Parts and 8 EVO tickets)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "C+", "from": ["Class C Cup", "Deluxe Class Cup"] },
-        { "area": "Career", "section": "Campaign", "name": "Campaign" },
-        { "area": "Shop", "section": "Card Packs", "name": "Classic Pack" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 10 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C+",
+          "from": ["Class C Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Career",
+          "section": "Campaign",
+          "name": "Campaign"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Classic Pack"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 10 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],
+  "futureNotes": ["EVO Tuning supported since the Porsche of Legends Update"],
   "addedDate": "26/02/2018",
   "blueprints1Star": 35,
   "blueprints2Star": 15,

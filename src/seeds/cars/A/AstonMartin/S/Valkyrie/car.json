@@ -15,22 +15,51 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Aston Martin Valkyrie (European Season Update)", "start": "2021-07-02", "end": "2021-07-30" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Aston Martin Valkyrie (European Season Update)",
+          "start": "2021-07-02",
+          "end": "2021-07-30"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Burst of Speed", "name": "Various Burst of Speed events (dates pending)" },
-        { "area": "Daily Events", "section": "Unleashed", "name": "Aston Martin Valkyrie (Italian Revolution Update)", "start": "2024-04-03", "end": "2024-04-18" },
-        { "area": "Multiplayer", "section": "World League Card Packs", "name": "Platinum & Legend League Packs, World League and Season Series (Carnival Rush Update)" }
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Various Burst of Speed events (dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Aston Martin Valkyrie (Italian Revolution Update)",
+          "start": "2024-04-03",
+          "end": "2024-04-18"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "World League Card Packs",
+          "name": "Platinum & Legend League Packs, World League and Season Series (Carnival Rush Update)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Multiplayer", "section": "Season Series", "name": "Season Series Card Packs (random, from Korean Spring Update)" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 40 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Multiplayer",
+          "section": "Season Series",
+          "name": "Season Series Card Packs (random, from Korean Spring Update)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 40 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

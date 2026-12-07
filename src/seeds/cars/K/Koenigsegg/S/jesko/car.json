@@ -23,15 +23,7 @@
     },
     {
       "status": "inactive",
-      "methods": [
-        "Drive Syndicate",
-        "Grand Prix (May 18 - Jun 5, 2020)",
-        "Heatwave: Afterburn Special Event",
-        "Heatwave: Afterburn Packs",
-        "RAESR Aglaia Special Event (Support Car - May 19 - Jun 3, 2026)",
-        "Limited-Time Token Packs",
-        "Multi-Bundle (Real Money Shop)"
-      ]
+      "methods": ["Drive Syndicate", "Grand Prix (May 18 - Jun 5, 2020)", "Heatwave: Afterburn Special Event", "Heatwave: Afterburn Packs", "RAESR Aglaia Special Event (Support Car - May 19 - Jun 3, 2026)", "Limited-Time Token Packs", "Multi-Bundle (Real Money Shop)"]
     }
   ],
   "addedDate": "18/06/2019",

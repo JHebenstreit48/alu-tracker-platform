@@ -15,22 +15,47 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Legend Pass", "name": "Fire and Lightning Season" },
-        { "area": "Passes", "section": "Legend Pass", "name": "Lunar New Year Season" }
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Fire and Lightning Season"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Lunar New Year Season"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Electric Season Update (Legend Pass owners only)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Bring the Heat Update (open to all players, dates pending)" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Electric Season Update (Legend Pass owners only)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Bring the Heat Update (open to all players, dates pending)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Special Events", "section": "Showroom", "name": "NIO EP9 Max-Out Event (from Asphalt Legends Unite Expansion Update)" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 43 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Special Events",
+          "section": "Showroom",
+          "name": "NIO EP9 Max-Out Event (from Asphalt Legends Unite Expansion Update)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 43 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

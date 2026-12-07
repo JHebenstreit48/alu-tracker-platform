@@ -16,13 +16,25 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Grand Prix", "name": "Porsche 917 Living Legend Grand Prix (Porsche of Legends Update - key from the final leaderboard; 12 blueprints)", "start": "2026-04-17", "end": "2026-05-03" }
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Porsche 917 Living Legend Grand Prix (Porsche of Legends Update - key from the final leaderboard; 12 blueprints)",
+          "start": "2026-04-17",
+          "end": "2026-05-03"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Multiplayer", "section": "Team Pursuit", "name": "Security vs. Syndicate (Porsche of Legends Update)", "start": "2026-04-16", "end": "2026-04-20" }
+        {
+          "area": "Multiplayer",
+          "section": "Team Pursuit",
+          "name": "Security vs. Syndicate (Porsche of Legends Update)",
+          "start": "2026-04-16",
+          "end": "2026-04-20"
+        }
       ]
     }
   ],

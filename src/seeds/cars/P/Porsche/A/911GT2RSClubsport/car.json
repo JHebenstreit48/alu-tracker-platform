@@ -20,13 +20,7 @@
     },
     {
       "status": "inactive",
-      "methods": [
-        "Unleashed Event (Full Throttle Update)",
-        "Unleashed Event (Speed Parade Update)",
-        "Special Event: TORINO DESIGN Super Sport",
-        "Special Event: FV Frangivento Asfanè",
-        "Racing Around the World Spotlight"
-      ]
+      "methods": ["Unleashed Event (Full Throttle Update)", "Unleashed Event (Speed Parade Update)", "Special Event: TORINO DESIGN Super Sport", "Special Event: FV Frangivento Asfanè", "Racing Around the World Spotlight"]
     },
     {
       "status": "upcoming",

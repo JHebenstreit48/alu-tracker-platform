@@ -19,13 +19,7 @@
     },
     {
       "status": "inactive",
-      "methods": [
-        "Clean Energies Tour TLE (Year of the Snake Season - Jan 20 - 28, 2025)",
-        "Earth Day TLE (Apr 22 - 26, 2025)",
-        "Grand Prix Rerun (Heatwave: Afterburn Update - Aug 26 - Sep 11, 2025)",
-        "Grand Prix Rerun (Flames of Fortune Update - Feb 9 - 25, 2026)",
-        "Running Green TLE (Audi Season - Jun 5 - 11, 2026)"
-      ]
+      "methods": ["Clean Energies Tour TLE (Year of the Snake Season - Jan 20 - 28, 2025)", "Earth Day TLE (Apr 22 - 26, 2025)", "Grand Prix Rerun (Heatwave: Afterburn Update - Aug 26 - Sep 11, 2025)", "Grand Prix Rerun (Flames of Fortune Update - Feb 9 - 25, 2026)", "Running Green TLE (Audi Season - Jun 5 - 11, 2026)"]
     }
   ],
   "addedDate": "08/12/2024",

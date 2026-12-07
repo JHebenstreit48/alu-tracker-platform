@@ -8,15 +8,7 @@
   "normalizedKey": "bmw_m4_gt4_evo",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": [
-    "Discord",
-    "Tune, Race, Repeat! Patch Notes Video",
-    "Asphalt Fandom Wiki",
-    "A9 Garage",
-    "ASEC",
-    "My own in-game research",
-    "Community spreadsheet"
-  ],
+  "sources": ["Discord", "Tune, Race, Repeat! Patch Notes Video", "Asphalt Fandom Wiki", "A9 Garage", "ASEC", "My own in-game research", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
   "country": ["Germany"],

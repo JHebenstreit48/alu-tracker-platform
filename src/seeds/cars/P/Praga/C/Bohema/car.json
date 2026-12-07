@@ -16,8 +16,20 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Legend Pass", "name": "Carnival Rush Season (Unite Pass)", "start": "2025-02-05", "end": "2025-03-06" },
-        { "area": "Passes", "section": "Legend Pass", "name": "Gold Pursuit Season (Unite Pass)", "start": "2025-03-06", "end": "2025-04-03" }
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Carnival Rush Season (Unite Pass)",
+          "start": "2025-02-05",
+          "end": "2025-03-06"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Gold Pursuit Season (Unite Pass)",
+          "start": "2025-03-06",
+          "end": "2025-04-03"
+        }
       ]
     },
     {

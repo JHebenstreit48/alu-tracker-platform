@@ -15,14 +15,25 @@
     {
       "status": "original",
       "methods": [
-        { "name": "Soft Launch" }
+        {
+          "name": "Soft Launch"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "name": "Class B Cup objective: win with Porsche 911 GTS Coupé (up to 3 blueprints daily)" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 6 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "name": "Class B Cup objective: win with Porsche 911 GTS Coupé (up to 3 blueprints daily)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 6 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

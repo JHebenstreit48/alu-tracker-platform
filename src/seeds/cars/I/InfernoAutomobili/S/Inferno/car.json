@@ -15,14 +15,30 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Inferno Automobili Inferno (Fire and Lightning Update)", "start": "2021-02-12", "end": "2021-03-12" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Inferno Automobili Inferno (Fire and Lightning Update)",
+          "start": "2021-02-12",
+          "end": "2021-03-12"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Grand Prix", "name": "Inferno Automobili Inferno Epic Prix (owners only - Epic Import Parts)", "start": "2021-10-01", "end": "2021-10-11" },
-        { "area": "Daily Events", "section": "TLE", "name": "Mexico Independence Day (September 2022, dates pending)" }
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Inferno Automobili Inferno Epic Prix (owners only - Epic Import Parts)",
+          "start": "2021-10-01",
+          "end": "2021-10-11"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Mexico Independence Day (September 2022, dates pending)"
+        }
       ]
     },
     {
@@ -30,7 +46,9 @@
       "removedDate": "2023-07-24",
       "reason": "Licensing issues",
       "methods": [
-        { "name": "Delisted from the garage for players who don't own it (Racing Through Fire & Hall of Flames Update) - blueprints and Epic Import Parts no longer in events or offers. Owners can star it up with existing blueprints, Class S Wild Cards or Class S Ultimate Star-Up Cards, and max it out with existing Epic Import Parts or Epic Wild Cards" }
+        {
+          "name": "Delisted from the garage for players who don't own it (Racing Through Fire & Hall of Flames Update) - blueprints and Epic Import Parts no longer in events or offers. Owners can star it up with existing blueprints, Class S Wild Cards or Class S Ultimate Star-Up Cards, and max it out with existing Epic Import Parts or Epic Wild Cards"
+        }
       ]
     }
   ],

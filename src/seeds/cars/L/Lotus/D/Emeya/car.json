@@ -16,15 +16,37 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Legend Pass", "name": "Phantom Riders Season (main car)", "start": "2025-10-16", "end": "2025-11-13" },
-        { "area": "Passes", "section": "Legend Pass", "name": "2025 Black Friday Season (main car)", "start": "2025-11-13", "end": "2025-12-11" }
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Phantom Riders Season (main car)",
+          "start": "2025-10-16",
+          "end": "2025-11-13"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "2025 Black Friday Season (main car)",
+          "start": "2025-11-13",
+          "end": "2025-12-11"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Legendary Hunt", "name": "Lotus Emeya Legendary Hunt (Porsche of Legends Update; dates pending)" },
-        { "area": "Special Events", "section": "Special Event", "name": "McLaren Solus GT (support car)", "start": "2026-10-19", "end": "2026-11-03" }
+        {
+          "area": "Daily Events",
+          "section": "Legendary Hunt",
+          "name": "Lotus Emeya Legendary Hunt (Porsche of Legends Update; dates pending)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "McLaren Solus GT (support car)",
+          "start": "2026-10-19",
+          "end": "2026-11-03"
+        }
       ]
     }
   ],

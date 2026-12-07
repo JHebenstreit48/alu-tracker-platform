@@ -19,12 +19,7 @@
     },
     {
       "status": "inactive",
-      "methods": [
-        "Grand Prix",
-        "Key Hunt",
-        "Avenged Sevenfold Spotlight (Sep 25 - Oct 15, 2025)",
-        "Stars & Stripes Reignited Spotlight (Jul 3 - 14, 2025)"
-      ]
+      "methods": ["Grand Prix", "Key Hunt", "Avenged Sevenfold Spotlight (Sep 25 - Oct 15, 2025)", "Stars & Stripes Reignited Spotlight (Jul 3 - 14, 2025)"]
     },
     {
       "status": "current",

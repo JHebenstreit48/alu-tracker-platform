@@ -58,7 +58,12 @@
           "start": "2022-02-10",
           "end": "2022-04-07"
         },
-        { "area": "Login Rewards", "name": "British Tour login gift (1 blueprint and 2 packs)", "start": "2022-02-12", "end": "2022-02-12" }
+        {
+          "area": "Login Rewards",
+          "name": "British Tour login gift (1 blueprint and 2 packs)",
+          "start": "2022-02-12",
+          "end": "2022-02-12"
+        }
       ]
     },
     {
@@ -78,7 +83,11 @@
           "start": "2023-03-09",
           "end": "2023-04-06"
         },
-        { "area": "Special Events", "section": "Special Event", "name": "SSC Tuatara 3rd rerun (support car - key; dates pending)" },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "SSC Tuatara 3rd rerun (support car - key; dates pending)"
+        },
         {
           "area": "Special Events",
           "section": "Special Event",

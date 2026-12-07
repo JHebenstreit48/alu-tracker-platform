@@ -15,25 +15,67 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Naran Hyper Coupe (Festive Season Update)" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Naran Hyper Coupe (Festive Season Update)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Multiplayer", "section": "League Card Packs", "name": "Platinum & Legend League Packs, plus Epic Import Parts Pack (Carnival Rush Update, 6 months)" },
-        { "area": "Passes", "section": "Ultimate Pass", "name": "Audi Season" },
-        { "area": "Special Events", "section": "Special Event", "name": "Audi R8 LMP1 2000 (support car, event packs in Shop)", "start": "2026-06-17", "end": "2026-07-02" }
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Platinum & Legend League Packs, plus Epic Import Parts Pack (Carnival Rush Update, 6 months)"
+        },
+        {
+          "area": "Passes",
+          "section": "Ultimate Pass",
+          "name": "Audi Season"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Audi R8 LMP1 2000 (support car, event packs in Shop)",
+          "start": "2026-06-17",
+          "end": "2026-07-02"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "S+", "from": ["Class S Cup", "Deluxe Class Cup"] },
-        { "area": "Daily Events", "section": "TLE", "pack": "S+", "name": "Club, Solo & Rank rewards" },
-        { "area": "Special Events", "pack": "S+", "name": "Events with Class S support cars" },
-        { "area": "Special Events", "section": "Gauntlet", "pack": "S+", "name": "League & rank rewards" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 58 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "S+",
+          "from": ["Class S Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "S+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
+          "area": "Special Events",
+          "pack": "S+",
+          "name": "Events with Class S support cars"
+        },
+        {
+          "area": "Special Events",
+          "section": "Gauntlet",
+          "pack": "S+",
+          "name": "League & rank rewards"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 58 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

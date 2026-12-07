@@ -28,8 +28,16 @@
     {
       "status": "inactive",
       "methods": [
-        { "area": "Shop", "section": "Limited Time Packs", "name": "Zenvo Aurora Tur II and Czinger 21C multi-packs (dates pending)" },
-        { "area": "Special Events", "section": "Mayhem", "name": "Ares Panther Mayhem Event (support car, dates pending)" }
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Zenvo Aurora Tur II and Czinger 21C multi-packs (dates pending)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Mayhem",
+          "name": "Ares Panther Mayhem Event (support car, dates pending)"
+        }
       ]
     },
     {

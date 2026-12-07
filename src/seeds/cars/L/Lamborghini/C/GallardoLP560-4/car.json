@@ -15,26 +15,69 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Season Pass", "name": "Lamborghini Season Free Pass (episode goals - up to 7 blueprints)" },
-        { "area": "Passes", "section": "Legend Pass", "name": "Lamborghini Season (64 blueprints at Tier 50)" },
-        { "area": "Shop", "section": "Limited Time Packs", "name": "Lamborghini Season Update (Tokens with Legend Pass, or in-app purchase)" }
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "Lamborghini Season Free Pass (episode goals - up to 7 blueprints)"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Lamborghini Season (64 blueprints at Tier 50)"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Lamborghini Season Update (Tokens with Legend Pass, or in-app purchase)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Full Throttle Season (Legend Pass owners only)" },
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Koenigsegg Gemera (Festive Season Update - 30 blueprints at 100,000 and 5 at 180,000 Syndicate Points, plus Syndicate Store)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Reruns from Speed Parade, Haunted Wheels & Black Friday Update (dates pending)" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Full Throttle Season (Legend Pass owners only)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Koenigsegg Gemera (Festive Season Update - 30 blueprints at 100,000 and 5 at 180,000 Syndicate Points, plus Syndicate Store)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Reruns from Speed Parade, Haunted Wheels & Black Friday Update (dates pending)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "C+", "from": ["Class C Cup", "Deluxe Class Cup"] },
-        { "area": "Daily Events", "section": "TLE", "pack": "C+", "name": "Club, Solo & Rank rewards" },
-        { "area": "Special Events", "pack": "C+", "name": "Events with Class C support cars" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 48 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C+",
+          "from": ["Class C Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "C+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
+          "area": "Special Events",
+          "pack": "C+",
+          "name": "Events with Class C support cars"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 48 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

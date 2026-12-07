@@ -16,7 +16,14 @@
     {
       "status": "current",
       "methods": [
-        { "area": "Special Events", "section": "Grand Prix", "debut": true, "name": "Ferrari 296 GT3 Evo Grand Prix (key from the final leaderboard; 12 blueprints)", "start": "2026-11-16", "end": "2026-12-03" }
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "debut": true,
+          "name": "Ferrari 296 GT3 Evo Grand Prix (key from the final leaderboard; 12 blueprints)",
+          "start": "2026-11-16",
+          "end": "2026-12-03"
+        }
       ]
     }
   ],

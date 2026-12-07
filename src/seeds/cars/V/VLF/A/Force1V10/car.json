@@ -15,26 +15,48 @@
     {
       "status": "original",
       "methods": [
-        { "name": "Soft Launch" },
-        { "area": "Daily Events", "section": "Exclusive", "name": "Exclusive: VLF Force 1 V10 (every 2 weeks for 4 days, Cadillac Cien Concept bonus)" }
+        {
+          "name": "Soft Launch"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Exclusive",
+          "name": "Exclusive: VLF Force 1 V10 (every 2 weeks for 4 days, Cadillac Cien Concept bonus)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Flames of Fortune Update (Start Mar 3 - 11, Riot Mar 11 - 15)", "start": "2026-03-03", "end": "2026-03-15" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Flames of Fortune Update (Start Mar 3 - 11, Riot Mar 11 - 15)",
+          "start": "2026-03-03",
+          "end": "2026-03-15"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Exclusive", "name": "Exclusive: VLF Force 1 V10 (weekly, Tuesday - Wednesday; Cadillac Cien Concept and BMW M4 GT3 bonus cars)" }
+        {
+          "area": "Daily Events",
+          "section": "Exclusive",
+          "name": "Exclusive: VLF Force 1 V10 (weekly, Tuesday - Wednesday; Cadillac Cien Concept and BMW M4 GT3 bonus cars)"
+        }
       ]
     },
     {
       "status": "upcoming",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Ferrari Season", "start": "2026-12-04", "end": "2026-12-17" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Ferrari Season",
+          "start": "2026-12-04",
+          "end": "2026-12-17"
+        }
       ]
     }
   ],

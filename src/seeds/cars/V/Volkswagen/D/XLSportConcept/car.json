@@ -16,22 +16,48 @@
     {
       "status": "original",
       "methods": [
-        { "name": "Soft Launch" }
+        {
+          "name": "Soft Launch"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Promotions", "section": "Asphalt 8: Airborne", "name": "Asphalt 9: Legends Championship - Drive in, Win in campaign (20 blueprints, unlock guaranteed)", "start": "2018-08-24", "end": "2018-08-27" }
+        {
+          "area": "Promotions",
+          "section": "Asphalt 8: Airborne",
+          "name": "Asphalt 9: Legends Championship - Drive in, Win in campaign (20 blueprints, unlock guaranteed)",
+          "start": "2018-08-24",
+          "end": "2018-08-27"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "D", "from": ["Class D Cup", "Open Class Cup"] },
-        { "area": "Daily Events", "section": "Cups", "name": "Class D Cup objective: win with Nissan 370Z Nismo (up to 5 blueprints daily)" },
-        { "area": "Career", "section": "Campaign", "name": "Episode 2 (unlock guaranteed)" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 3 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "D",
+          "from": ["Class D Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "name": "Class D Cup objective: win with Nissan 370Z Nismo (up to 5 blueprints daily)"
+        },
+        {
+          "area": "Career",
+          "section": "Campaign",
+          "name": "Episode 2 (unlock guaranteed)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 3 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

@@ -15,18 +15,55 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Car Hunt - Start (Feb 12 - 19) and Riot (Feb 19 - 23), Fire and Lightning Update", "start": "2021-02-12", "end": "2021-02-23" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Car Hunt - Start (Feb 12 - 19) and Riot (Feb 19 - 23), Fire and Lightning Update",
+          "start": "2021-02-12",
+          "end": "2021-02-23"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Car Hunt - Start (Jan 21 - 29) and Riot (Jan 29 - Feb 2), Festive Season Update", "start": "2022-01-21", "end": "2022-02-02" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Car Hunt - Start (Nov 10 - 18) and Riot (Nov 18 - 22), Around the World Update", "start": "2022-11-10", "end": "2022-11-22" },
-        { "area": "Passes", "section": "Season Pass", "name": "Noir Black Friday Season Free Pass (Tier 1 - 15 blueprints; up to 6 more from season missions)" },
-        { "area": "Passes", "section": "Legend Pass", "name": "Noir Black Friday Season (5 blueprints)" },
-        { "area": "Special Events", "section": "Showroom", "name": "Infiniti Project Black S Max-Out Event (from New Tech and Black Friday Update until the Touge Masters Update)", "end": "2026-07-20" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 21, plus Collector I Card Packs (from Speed Parade, Haunted Wheels & Black Friday Update until the Touge Masters Update)", "end": "2026-07-20" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Car Hunt - Start (Jan 21 - 29) and Riot (Jan 29 - Feb 2), Festive Season Update",
+          "start": "2022-01-21",
+          "end": "2022-02-02"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Car Hunt - Start (Nov 10 - 18) and Riot (Nov 18 - 22), Around the World Update",
+          "start": "2022-11-10",
+          "end": "2022-11-22"
+        },
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "Noir Black Friday Season Free Pass (Tier 1 - 15 blueprints; up to 6 more from season missions)"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Noir Black Friday Season (5 blueprints)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Showroom",
+          "name": "Infiniti Project Black S Max-Out Event (from New Tech and Black Friday Update until the Touge Masters Update)",
+          "end": "2026-07-20"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 21, plus Collector I Card Packs (from Speed Parade, Haunted Wheels & Black Friday Update until the Touge Masters Update)",
+          "end": "2026-07-20"
+        }
       ]
     },
     {
@@ -34,7 +71,9 @@
       "removedDate": "2026-07-20",
       "reason": "Licensing issues",
       "methods": [
-        { "name": "Delisted from the garage for players who don't own it (Touge Masters Update) - no longer in the Legend Store, events or in-app purchases, and its Showroom Max-Out Event was removed" }
+        {
+          "name": "Delisted from the garage for players who don't own it (Touge Masters Update) - no longer in the Legend Store, events or in-app purchases, and its Showroom Max-Out Event was removed"
+        }
       ]
     }
   ],

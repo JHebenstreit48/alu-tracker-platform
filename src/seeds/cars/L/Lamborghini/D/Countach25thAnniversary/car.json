@@ -15,22 +15,52 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Mini Season Pass", "name": "Raging Bull Season Update (free, Tier 1)" }
+        {
+          "area": "Passes",
+          "section": "Mini Season Pass",
+          "name": "Raging Bull Season Update (free, Tier 1)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Ferrari SF90 Stradale - rerun (Italian Revolution Update, 2024)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Heatwave: Afterburn Update", "start": "2025-08-21", "end": "2025-09-02" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Ferrari SF90 Stradale - rerun (Italian Revolution Update, 2024)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Heatwave: Afterburn Update",
+          "start": "2025-08-21",
+          "end": "2025-09-02"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "D+", "from": ["Class D Cup", "Deluxe Class Cup"] },
-        { "area": "Special Events", "section": "Starway", "name": "Vencer Sarthe (Brawl of the Deep Update)", "start": "2026-10-14", "end": "2026-11-11" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 21 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "D+",
+          "from": ["Class D Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Special Events",
+          "section": "Starway",
+          "name": "Vencer Sarthe (Brawl of the Deep Update)",
+          "start": "2026-10-14",
+          "end": "2026-11-11"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 21 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

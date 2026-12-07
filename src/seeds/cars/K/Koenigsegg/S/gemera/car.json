@@ -16,22 +16,51 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Drive Syndicate 4 (Festive Season Update - key and blueprints)", "start": "2021-12-17", "end": "2022-01-12" }
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 4 (Festive Season Update - key and blueprints)",
+          "start": "2021-12-17",
+          "end": "2022-01-12"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Burst of Speed", "name": "Burst of Speed packs (blueprints, dates pending)" },
-        { "area": "Daily Events", "section": "Unleashed", "name": "Koenigsegg Gemera (New Tech and Black Friday Update - key, required the car at 6 stars)" },
-        { "area": "Special Events", "section": "Special Event", "name": "Mosler Super GT - Stage 8 (key, required the car at 6 stars)" },
-        { "area": "Daily Events", "section": "Burst of Speed", "name": "Sunset Speedway IV (key, required the car at 6 stars)", "start": "2026-09-25", "end": "2026-10-09" }
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Burst of Speed packs (blueprints, dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Koenigsegg Gemera (New Tech and Black Friday Update - key, required the car at 6 stars)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Mosler Super GT - Stage 8 (key, required the car at 6 stars)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Sunset Speedway IV (key, required the car at 6 stars)",
+          "start": "2026-09-25",
+          "end": "2026-10-09"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Shop", "section": "VIP Market", "currency": "Tokens", "name": "VIP Market (VIP Level 10, from Korean Spring Update)" }
+        {
+          "area": "Shop",
+          "section": "VIP Market",
+          "currency": "Tokens",
+          "name": "VIP Market (VIP Level 10, from Korean Spring Update)"
+        }
       ]
     }
   ],

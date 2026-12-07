@@ -16,13 +16,25 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Drive Syndicate: Side Story (14th Drive Syndicate, Flames of Fortune Update - main car, key)", "start": "2026-02-10", "end": "2026-03-10" }
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate: Side Story (14th Drive Syndicate, Flames of Fortune Update - main car, key)",
+          "start": "2026-02-10",
+          "end": "2026-03-10"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Burst of Speed", "name": "Sunset Speedway IV (key, required the car at a set star level)", "start": "2026-09-25", "end": "2026-10-09" }
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Sunset Speedway IV (key, required the car at a set star level)",
+          "start": "2026-09-25",
+          "end": "2026-10-09"
+        }
       ]
     }
   ],

@@ -15,22 +15,53 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Lamborghini Veneno (Lamborghini Season Update - up to 6 blueprints per stage in stages 9 - 13, May 16 - 20)", "start": "2020-05-08", "end": "2020-05-28" },
-        { "area": "Special Events", "section": "Special Event", "name": "Lamborghini Sián FKP 37 (Lamborghini Season Update)", "start": "2020-06-05", "end": "2020-06-27" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Lamborghini Veneno (Lamborghini Season Update - up to 6 blueprints per stage in stages 9 - 13, May 16 - 20)",
+          "start": "2020-05-08",
+          "end": "2020-05-28"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Lamborghini Sián FKP 37 (Lamborghini Season Update)",
+          "start": "2020-06-05",
+          "end": "2020-06-27"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Lamborghini Sesto Elemento (Raging Bull Season Update - Sián and Sesto Elemento as joint main cars)", "start": "2022-06-02", "end": "2022-06-23" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Lamborghini Sesto Elemento (Raging Bull Season Update - Sián and Sesto Elemento as joint main cars)",
+          "start": "2022-06-02",
+          "end": "2022-06-23"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Special Events", "section": "Showroom", "name": "Lamborghini Sián FKP 37 Max-Out Event (from New Tech and Black Friday Update - unlocks after the Volkswagen W12 Coupé and Garage Level 18; playable until all 300 blueprints are collected)" },
-        { "area": "Shop", "section": "Card Packs", "name": "Classic Pack" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 60 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Special Events",
+          "section": "Showroom",
+          "name": "Lamborghini Sián FKP 37 Max-Out Event (from New Tech and Black Friday Update - unlocks after the Volkswagen W12 Coupé and Garage Level 18; playable until all 300 blueprints are collected)"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Classic Pack"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 60 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],
