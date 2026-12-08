@@ -1,44 +1,44 @@
 {
   "oneStar": {
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
+    "rank": 2914,
+    "topSpeed": 342.40,
+    "acceleration": 75.98,
+    "handling": 59.61,
+    "nitro": 52.84
   },
   "twoStar": {
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
+    "rank": 3160,
+    "topSpeed": 345.10,
+    "acceleration": 77.37,
+    "handling": 64.30,
+    "nitro": 56.61
   },
   "threeStar": {
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
+    "rank": 3387,
+    "topSpeed": 347.50,
+    "acceleration": 78.66,
+    "handling": 68.60,
+    "nitro": 60.09
   },
   "fourStar": {
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
+    "rank": 3680,
+    "topSpeed": 350.20,
+    "acceleration": 80.54,
+    "handling": 74.94,
+    "nitro": 64.14
   },
   "fiveStar": {
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
+    "rank": 3977,
+    "topSpeed": 353.20,
+    "acceleration": 82.27,
+    "handling": 80.79,
+    "nitro": 68.57
   },
   "sixStar": {
-    "rank": 0,
-    "topSpeed": 0,
-    "acceleration": 0,
-    "handling": 0,
-    "nitro": 0
+    "rank": 3990,
+    "topSpeed": 353.70,
+    "acceleration": 82.04,
+    "handling": 80.10,
+    "nitro": 69.33
   }
 }
