@@ -42,8 +42,18 @@
           "start": "2025-07-24",
           "end": "2025-08-20"
         },
-        { "area": "Special Events", "section": "Spotlight", "name": "20 Years Spotlight (featured car)", "start": "2025-07-24", "end": "2025-08-20" },
-        { "area": "Multiplayer", "section": "League Card Packs", "name": "Platinum and Legend packs (Carnival Rush Update; dates pending)" }
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "20 Years Spotlight (featured car)",
+          "start": "2025-07-24",
+          "end": "2025-08-20"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Platinum and Legend packs (Carnival Rush Update; dates pending)"
+        }
       ]
     },
     {

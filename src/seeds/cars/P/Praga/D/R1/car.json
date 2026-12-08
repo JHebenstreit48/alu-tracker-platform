@@ -15,20 +15,38 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Drive Syndicate 6: Rising from the Ashes (Winterfest Update - Syndicate Points rewards and Syndicate Store)" }
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 6: Rising from the Ashes (Winterfest Update - Syndicate Points rewards and Syndicate Store)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Multiplayer", "section": "World League Card Packs", "name": "Bronze, Silver & Gold Packs (Asphalt Legends Unite Expansion Update to Festive Fury Update)" }
+        {
+          "area": "Multiplayer",
+          "section": "World League Card Packs",
+          "name": "Bronze, Silver & Gold Packs (Asphalt Legends Unite Expansion Update to Festive Fury Update)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "D+", "from": ["Class D Cup", "Deluxe Class Cup"] },
-        { "area": "Shop", "section": "VIP Market", "currency": "Tokens", "name": "VIP Level 2" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "D+",
+          "from": ["Class D Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Shop",
+          "section": "VIP Market",
+          "currency": "Tokens",
+          "name": "VIP Level 2"
+        }
       ]
     }
   ],

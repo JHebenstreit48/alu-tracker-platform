@@ -41,15 +41,28 @@
           "start": "2021-06-04",
           "end": "2021-07-02"
         },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Key Hunt (British Tour Season Update, dates pending)" },
-        { "area": "Special Events", "section": "Passport Events", "name": "McLaren GT Passport Event (British Tour Season Update, dates pending)" },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Key Hunt (British Tour Season Update, dates pending)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Passport Events",
+          "name": "McLaren GT Passport Event (British Tour Season Update, dates pending)"
+        },
         {
           "area": "Special Events",
           "section": "Grand Prix",
           "pack": "Bronze Grand Prix Pack",
           "name": "Grand Prix events (from the Kimera EVO37 Grand Prix, Carnival Rush Update)"
         },
-        { "area": "Login Rewards", "name": "20th Anniversary login gift (key)", "start": "2025-07-24", "end": "2025-07-24" },
+        {
+          "area": "Login Rewards",
+          "name": "20th Anniversary login gift (key)",
+          "start": "2025-07-24",
+          "end": "2025-07-24"
+        },
         {
           "area": "Daily Events",
           "section": "TLE",

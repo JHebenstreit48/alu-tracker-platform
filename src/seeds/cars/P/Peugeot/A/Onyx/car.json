@@ -14,15 +14,39 @@
   "obtainableVia": [
     {
       "status": "original",
-      "methods": [{ "area": "Daily Events", "section": "Unleashed", "name": "Peugeot Onyx (Full Throttle Update)" }]
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Peugeot Onyx (Full Throttle Update)"
+        }
+      ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Shop", "section": "Limited Time Packs", "name": "Packs featuring the Onyx (irregular intervals, dates pending)" },
-        { "area": "Daily Events", "section": "TLE", "name": "Time-limited events with its blueprints as rewards (dates pending)" },
-        { "area": "Special Events", "section": "Starway", "name": "Peugeot Onyx Starway (Bring the Heat Update)" },
-        { "area": "Special Events", "section": "Starway", "name": "Peugeot Onyx Starway (Audi Season)", "start": "2026-05-27", "end": "2026-06-23" },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Packs featuring the Onyx (irregular intervals, dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Time-limited events with its blueprints as rewards (dates pending)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Starway",
+          "name": "Peugeot Onyx Starway (Bring the Heat Update)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Starway",
+          "name": "Peugeot Onyx Starway (Audi Season)",
+          "start": "2026-05-27",
+          "end": "2026-06-23"
+        },
         {
           "area": "Special Events",
           "section": "Spotlight",
@@ -40,8 +64,17 @@
           "section": "Starway",
           "name": "Peugeot Onyx Starway (recurring, from New Breed Rivals Update - playable until 5 stars, 188 blueprints)"
         },
-        { "area": "Career", "section": "Campaign", "name": "Heatwave Season (1 blueprint)" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 53 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Career",
+          "section": "Campaign",
+          "name": "Heatwave Season (1 blueprint)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 53 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

@@ -15,20 +15,37 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Legend Pass", "name": "Italian Season (Tier 1)" }
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Italian Season (Tier 1)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Legendary Hunt", "name": "Heatwave Season Update (Legend Pass owners only)" },
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Drive Syndicate 5: Undercover Ops (support car, Bring the Heat Update - 40 blueprints at 100,000 Syndicate Points; first time available to all players)" }
+        {
+          "area": "Daily Events",
+          "section": "Legendary Hunt",
+          "name": "Heatwave Season Update (Legend Pass owners only)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 5: Undercover Ops (support car, Bring the Heat Update - 40 blueprints at 100,000 Syndicate Points; first time available to all players)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 27 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 27 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

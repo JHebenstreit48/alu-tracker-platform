@@ -2,21 +2,74 @@
   "id": 1,
   "image": "/images/cars/F/FVFrangivento/asfane.webp",
   "class": "A",
+  "garageOrder": 253,
   "brand": "FV Frangivento",
   "model": "Asfanè",
   "normalizedKey": "fv_frangivento_asfane",
   "status": "in progress",
   "message": "Still adding data including stages",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": ["MEI", "Community spreadsheet", "Asphalt Fandom Wiki", "A9 Garage"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Italy",
-  "epics": 16,
-  "obtainableVia": [],
-  "added": "West to East",
-  "addedWith": "Special Events",
-  "addedDate": "17/04/2024",
+  "country": ["Italy"],
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Gauntlet Market",
+          "currency": "Gauntlet Tokens",
+          "name": "Gauntlet Market Division III (Korean Spring Update - blueprints 2,100 each, up to 12 per refresh, key 65,000)",
+          "start": "2025-04-03"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Legends Unite II Season card packs (Asphalt Legends Unite Expansion Update, end date pending)",
+          "start": "2024-08-14"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Burst of Speed: FV Frangivento Asfanè (Asphalt Legends Unite Expansion Update, Legends Unite II Season - key once fully starred, dates pending)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 10: Fury in the Air (Festive Fury Update - support car in Bear's Challenge: 23 blueprints at 250,000, 15 at 361,000, key at 450,000 Syndicate Points; more blueprints and Epic Import Parts in Syndicate Store)",
+          "start": "2024-12-11",
+          "end": "2025-01-20"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Hunt",
+          "name": "FV Frangivento Asfanè Special Hunt (Touge Masters Update - 18 blueprints, 2 Epic Import Parts, key in Stage 7 with a maxed car; Asfanè pack 90 Tokens, 900 for 10)",
+          "start": "2026-08-10",
+          "end": "2026-08-25"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "FV Frangivento Asfanè Special Event (West to East & Eurobloom Update - up to 60 blueprints, up to 16 Epic Import Parts, key at 274 conditions)",
+          "start": "2024-04-10",
+          "end": "2024-04-24"
+        }
+      ]
+    }
+  ],
+  "addedDate": "07/04/2024",
   "blueprints1Star": 0,
   "blueprints2Star": 28,
   "blueprints3Star": 32,

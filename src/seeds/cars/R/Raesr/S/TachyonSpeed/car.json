@@ -19,13 +19,7 @@
     },
     {
       "status": "inactive",
-      "methods": [
-        "Special Event: Toroidion 1MW (Electric Season Update - Oct 22 - Nov 25, 2021)",
-        "Special Event: Ajlani Drakuma (Around the World Update - Oct 6 - 27, 2022)",
-        "Special Event: Apollo EVO (Jun 1 - 21, 2023)",
-        "Special Event: Ford Team Fordzilla P1 (Dragon Race Season - Jan 24 - Feb 20, 2024)",
-        "Special Event: Lamborghini Countach LPI 800-4 (Asphalt Legends Unite Expansion Update - Jul 17 - Aug 13, 2024)"
-      ]
+      "methods": ["Special Event: Toroidion 1MW (Electric Season Update - Oct 22 - Nov 25, 2021)", "Special Event: Ajlani Drakuma (Around the World Update - Oct 6 - 27, 2022)", "Special Event: Apollo EVO (Jun 1 - 21, 2023)", "Special Event: Ford Team Fordzilla P1 (Dragon Race Season - Jan 24 - Feb 20, 2024)", "Special Event: Lamborghini Countach LPI 800-4 (Asphalt Legends Unite Expansion Update - Jul 17 - Aug 13, 2024)"]
     },
     {
       "status": "current",

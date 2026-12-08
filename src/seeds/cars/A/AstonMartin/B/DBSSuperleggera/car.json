@@ -2,24 +2,92 @@
   "id": 2,
   "image": "/images/cars/A/AstonMartin/dbssuperleggera.webp",
   "class": "B",
+  "garageOrder": 167,
   "brand": "Aston Martin",
   "model": "DBS Superleggera",
   "normalizedKey": "aston_martin_dbs_superleggera",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": ["MEI", "Asphalt Fandom Wiki", "Community spreadsheet", "A9 Garage", "Nox Fury Patch Notes Video"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "United Kingdom",
-  "epics": 8,
-  "obtainableVia": ["Garage Level 16", "Multiplayer", "Starway"],
-  "added": "King of the Fall",
-  "addedWith": null,
-  "addedDate": "15/10/2019",
+  "country": ["United Kingdom"],
+  "obtainableVia": [
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Starway",
+          "name": "Porsche 918 Spyder Asphalt Edition Limited Starway (Shell & Snow Season - support car blueprints; count to confirm)",
+          "start": "2026-12-14",
+          "end": "2027-01-04"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Aston Martin DBS Superleggera Car Hunt (Shell & Snow Season)",
+          "start": "2026-12-18",
+          "end": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 16, Collector Stage 0 (since the Speed Parade Update; blueprints and Epic Import Parts - see Legend Store page: Credits dropdown)",
+          "start": "2024-09-23"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Card Packs (new system since the ALU Expansion Update)",
+          "start": "2024-07-17"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Gold, Platinum & Legend League Packs (blueprints only, except Triumph Rewards; since the Carnival Rush Update)",
+          "start": "2025-02-04"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Silver, Gold & Platinum League Packs (up to 2 blueprints) and Epic Import Parts Pack (up to 6 Epic Import Parts) - ALU Expansion Update until the Carnival Rush Update",
+          "start": "2024-07-17",
+          "end": "2025-02-04"
+        },
+        {
+          "area": "Special Events",
+          "section": "Starway",
+          "name": "Genty Akylone Starway (recurring seasonal Starway - support car; last run dates pending)"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Aston Martin DBS Superleggera Car Hunt (King of the Fall Update; dates pending)"
+        }
+      ]
+    }
+  ],
+  "addedDate": "14/10/2019",
   "blueprints1Star": 45,
   "blueprints2Star": 17,
   "blueprints3Star": 23,
   "blueprints4Star": 32,
-  "blueprints5Star": 45,
-  "Tags": "Europe"
+  "blueprints5Star": 45
 }

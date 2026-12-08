@@ -2,19 +2,29 @@
   "id": 1,
   "image": "/images/cars/F/FormulaE/gen4.webp",
   "class": "A",
+  "garageOrder": 220,
   "brand": "Formula E",
   "model": "Gen 4",
   "normalizedKey": "formula_e_gen_4",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Discord", "GamingWithAwesome YouTube Video", "Official patch notes", "A9 Garage", "Community spreadsheet"],
+  "sources": ["Discord", "GamingWithAwesome Patch Notes Video", "Nox Fury Patch Notes Video", "Official patch notes", "Asphalt Fandom Wiki", "A9 Garage", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
   "country": ["France"],
   "obtainableVia": [
     {
       "status": "upcoming",
-      "methods": [{ "area": "Special Events", "name": "Unknown - not yet obtainable (event to be announced)" }]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Tour",
+          "name": "Formula E GEN4 Tour (Shell & Snow Update - main car; added to the garage in the Brawl of the Deep Update but first obtainable here; blueprint count to confirm)",
+          "start": "2026-12-10",
+          "end": "2026-12-27",
+          "debut": true
+        }
+      ]
     }
   ],
   "addedDate": "13/10/2026",

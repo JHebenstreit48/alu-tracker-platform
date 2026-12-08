@@ -14,19 +14,40 @@
   "obtainableVia": [
     {
       "status": "original",
-      "methods": [{ "area": "Special Events", "section": "Special Event", "name": "Caribbean Update" }]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Caribbean Update"
+        }
+      ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Special Hunt", "name": "Flames of Fortune Update" },
-        { "area": "Daily Events", "section": "TLE", "name": "Summer Solstice (Audi Season)", "start": "2026-06-22", "end": "2026-07-03" }
+        {
+          "area": "Special Events",
+          "section": "Special Hunt",
+          "name": "Flames of Fortune Update"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Summer Solstice (Audi Season)",
+          "start": "2026-06-22",
+          "end": "2026-07-03"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 15 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 15 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

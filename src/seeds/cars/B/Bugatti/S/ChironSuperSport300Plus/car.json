@@ -16,16 +16,36 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Bugatti Chiron Super Sport 300+ (New Tech and Black Friday Update - key for completing all conditions, dates pending)" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Chiron Super Sport 300+ (New Tech and Black Friday Update - key for completing all conditions, dates pending)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Bugatti Chiron Super Sport 300+ - rerun (Festive Fury Update, dates pending)" },
-        { "area": "Daily Events", "section": "Burst of Speed", "name": "Nitro Summer Fest IV (key, required the car star-upgraded; dates pending)" },
-        { "area": "Special Events", "section": "Spotlight", "name": "Jingle All the Way Spotlight Pass (key at the final tier, paid; dates pending)" },
-        { "area": "Daily Events", "section": "Burst of Speed", "name": "Sunset Speedway IV (key, required the car star-upgraded; likely Sep 25 - Oct 9, 2026)" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Chiron Super Sport 300+ - rerun (Festive Fury Update, dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Nitro Summer Fest IV (key, required the car star-upgraded; dates pending)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Jingle All the Way Spotlight Pass (key at the final tier, paid; dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Sunset Speedway IV (key, required the car star-upgraded; likely Sep 25 - Oct 9, 2026)"
+        }
       ]
     }
   ],

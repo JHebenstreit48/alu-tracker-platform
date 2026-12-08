@@ -15,22 +15,53 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Bugatti Veyron 16.4 Grand Sport Vitesse (Heatwave Season Update)", "start": "2021-07-29", "end": "2021-08-27" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Veyron 16.4 Grand Sport Vitesse (Heatwave Season Update)",
+          "start": "2021-07-29",
+          "end": "2021-08-27"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Multiplayer", "section": "League Card Packs", "name": "Platinum & Legend League Packs, plus Epic Import Parts Pack (Carnival Rush Update, 6 months)" },
-        { "area": "Daily Events", "section": "Boss Mode", "name": "Bugatti Veyron 16.4 Grand Sport Vitesse (Korean Spring Update)", "start": "2025-04-05", "end": "2025-04-13" }
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Platinum & Legend League Packs, plus Epic Import Parts Pack (Carnival Rush Update, 6 months)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Boss Mode",
+          "name": "Bugatti Veyron 16.4 Grand Sport Vitesse (Korean Spring Update)",
+          "start": "2025-04-05",
+          "end": "2025-04-13"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "S", "from": ["Class S Cup", "Open Class Cup"] },
-        { "area": "Special Events", "section": "Gauntlet", "pack": "S", "name": "Daily Gauntlet Challenges" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 59 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "S",
+          "from": ["Class S Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Special Events",
+          "section": "Gauntlet",
+          "pack": "S",
+          "name": "Daily Gauntlet Challenges"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 59 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

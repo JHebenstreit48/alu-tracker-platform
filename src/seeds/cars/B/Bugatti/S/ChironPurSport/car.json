@@ -15,13 +15,23 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Bugatti Chiron Pur Sport (Asphalt Legends Unite Expansion Update, dates pending)" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Chiron Pur Sport (Asphalt Legends Unite Expansion Update, dates pending)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Spotlight", "name": "Easter Eggstravaganza (Korean Spring Update - main car; 11 blueprints for finishing races, plus Easter Market: 2, 3 or 5 blueprints and an Epic Import Part each refresh)", "start": "2025-04-14", "end": "2025-04-28" }
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Easter Eggstravaganza (Korean Spring Update - main car; 11 blueprints for finishing races, plus Easter Market: 2, 3 or 5 blueprints and an Epic Import Part each refresh)",
+          "start": "2025-04-14",
+          "end": "2025-04-28"
+        }
       ]
     }
   ],

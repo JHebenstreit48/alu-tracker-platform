@@ -15,22 +15,46 @@
     {
       "status": "original",
       "methods": [
-        { "name": "Soft Launch" }
+        {
+          "name": "Soft Launch"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Community Update (first run, Oct 2018)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Asphalt Winter Fest (last run, Dec 2022)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Other runs (dates pending - 8 events in total per A9 Garage)" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Community Update (first run, Oct 2018)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Asphalt Winter Fest (last run, Dec 2022)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Other runs (dates pending - 8 events in total per A9 Garage)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "B", "from": ["Class B Cup", "Open Class Cup"] },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 7 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "B",
+          "from": ["Class B Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 7 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

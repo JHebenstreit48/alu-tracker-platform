@@ -19,11 +19,7 @@
     },
     {
       "status": "inactive",
-      "methods": [
-        "Special Event",
-        "Special Hunt (Dec 29, 2025 - Jan 12, 2026)",
-        "Holiday Overdrive Ultimate Legend Pass (Key reward)"
-      ]
+      "methods": ["Special Event", "Special Hunt (Dec 29, 2025 - Jan 12, 2026)", "Holiday Overdrive Ultimate Legend Pass (Key reward)"]
     }
   ],
   "addedDate": "30/03/2023",

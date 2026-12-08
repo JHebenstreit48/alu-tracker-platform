@@ -2,43 +2,104 @@
   "id": 3,
   "image": "/images/cars/P/Porsche/911gt2rsclubsport.webp",
   "class": "A",
+  "garageOrder": 239,
   "brand": "Porsche",
   "model": "911 GT2 RS Clubsport",
   "normalizedKey": "porsche_911_gt2_rs_clubsport",
-  "status": "in progress",
-  "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "status": "complete",
+  "message": "Completed until I add stages",
+  "sources": ["MEI", "Community spreadsheet", "Asphalt Fandom Wiki", "Official patch notes", "Official website news", "A9 Garage", "My own in-game research"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Germany",
-  "epics": 16,
+  "country": ["Germany"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": ["Grand Prix (Porsche Season Update)"]
-    },
     {
       "status": "inactive",
       "methods": [
-        "Unleashed Event (Full Throttle Update)",
-        "Unleashed Event (Speed Parade Update)",
-        "Special Event: TORINO DESIGN Super Sport",
-        "Special Event: FV Frangivento Asfanè",
-        "Racing Around the World Spotlight"
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Porsche Carrera GT Special Event (Porsche Season Update - support car)",
+          "start": "2020-03-20",
+          "end": "2020-04-27"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Porsche 911 GT2 RS Clubsport: Trial, Unleashed & Contest (Full Throttle Update - blueprints and Epic Import Parts)",
+          "start": "2020-12-25",
+          "end": "2021-01-04"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Volkswagen W12 Coupé Special Event (European Season Update - support car)",
+          "start": "2021-06-04",
+          "end": "2021-07-02"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "TORINO DESIGN Super Sport Special Event (City of Lights Update - support car, key once fully starred)",
+          "start": "2023-03-09",
+          "end": "2023-04-06"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "TORINO DESIGN Super Sport Special Event rerun (Festive Sparks and Dragon Race Update - support car, key once fully starred)",
+          "start": "2024-01-08",
+          "end": "2024-01-24"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "FV Frangivento Asfanè Special Event (West to East & Eurobloom Update - support car, key in Stage 10 once fully starred)",
+          "start": "2024-04-10",
+          "end": "2024-04-24"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Porsche 911 GT2 RS Clubsport: Trial, Unleashed & Contest rerun (Speed Parade, Haunted Wheels & Black Friday Update)",
+          "start": "2024-10-01",
+          "end": "2024-10-16"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Racing Around the World Spotlight (Pinnacle of Speed Update - blueprints from Stage 8, Sonic Pass and Sonic Market; Epic Import Part and key in Stage 18 once fully starred)",
+          "start": "2025-05-29",
+          "end": "2025-06-26"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Sonic 35th Anniversary Spotlight (Audi Season Update - key once fully starred)",
+          "start": "2026-06-18",
+          "end": "2026-07-21"
+        }
       ]
     },
     {
-      "status": "upcoming",
-      "methods": ["Sonic 35th Anniversary Spotlight (Audi Season - Jun 18 - Jul 21)"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Porsche 911 GT2 RS Clubsport Grand Prix (Porsche Season Update - 22 blueprints, up to 8 Epic Import Parts, key for 1st–10th place)",
+          "start": "2020-04-17",
+          "end": "2020-05-04"
+        }
+      ]
     }
   ],
-  "addedDate": "19/03/2020",
+  "addedDate": "17/03/2020",
   "blueprints1Star": 0,
   "blueprints2Star": 28,
   "blueprints3Star": 32,
   "blueprints4Star": 44,
   "blueprints5Star": 59,
-  "blueprints6Star": 86,
-  "Tags": "Europe"
+  "blueprints6Star": 86
 }

@@ -16,21 +16,52 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Drive Syndicate 6: Rising from the Ashes (Winterfest Update - main car, key)", "start": "2022-12-15", "end": "2023-01-12" }
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 6: Rising from the Ashes (Winterfest Update - main car, key)",
+          "start": "2022-12-15",
+          "end": "2023-01-12"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Drive Syndicate 9: Rebels Unite (Asphalt Legends Unite Expansion Update - support car, Driving the Future missions; key at 900,000 Syndicate Points)", "start": "2024-07-24", "end": "2024-09-03" },
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Drive Syndicate 13 (Holiday Overdrive Update - support car, free-try, Ashes of Winter missions; key at 900,000 Syndicate Points)", "start": "2025-12-16", "end": "2026-01-18" }
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 9: Rebels Unite (Asphalt Legends Unite Expansion Update - support car, Driving the Future missions; key at 900,000 Syndicate Points)",
+          "start": "2024-07-24",
+          "end": "2024-09-03"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 13 (Holiday Overdrive Update - support car, free-try, Ashes of Winter missions; key at 900,000 Syndicate Points)",
+          "start": "2025-12-16",
+          "end": "2026-01-18"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Bugatti Bolide (Ferrari Season)", "start": "2026-11-26", "end": "2026-12-17" },
-        { "area": "Shop", "section": "Limited Time Packs", "currency": "Tokens", "name": "Bugatti Bolide pack (unlocks at 240 event conditions; price to check)", "start": "2026-11-26", "end": "2026-12-17" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Bolide (Ferrari Season)",
+          "start": "2026-11-26",
+          "end": "2026-12-17"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "currency": "Tokens",
+          "name": "Bugatti Bolide pack (unlocks at 240 event conditions; price to check)",
+          "start": "2026-11-26",
+          "end": "2026-12-17"
+        }
       ]
     }
   ],

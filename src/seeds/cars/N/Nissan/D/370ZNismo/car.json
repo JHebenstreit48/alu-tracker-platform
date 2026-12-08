@@ -15,23 +15,53 @@
     {
       "status": "original",
       "methods": [
-        { "name": "Soft Launch" }
+        {
+          "name": "Soft Launch"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "TLE", "name": "Golden Week (Korean Spring Update)", "start": "2025-04-28", "end": "2025-05-05" }
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Golden Week (Korean Spring Update)",
+          "start": "2025-04-28",
+          "end": "2025-05-05"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "D", "from": ["Class D Cup", "Open Class Cup"] },
-        { "area": "Daily Events", "section": "Daily Car Loot", "name": "Daily Car Loot" },
-        { "area": "Career", "section": "Campaign", "name": "Campaign" },
-        { "area": "Shop", "section": "Card Packs", "name": "Classic Pack" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 2 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "D",
+          "from": ["Class D Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "Daily Car Loot",
+          "name": "Daily Car Loot"
+        },
+        {
+          "area": "Career",
+          "section": "Campaign",
+          "name": "Campaign"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Classic Pack"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 2 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

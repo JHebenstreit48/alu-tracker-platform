@@ -57,7 +57,11 @@
           "start": "2025-05-29",
           "end": "2025-06-04"
         },
-        { "area": "Gameloft Shop", "section": "Free Daily Gift", "name": "2 blueprints daily (Pinnacle of Speed Update, dates unknown)" },
+        {
+          "area": "Gameloft Shop",
+          "section": "Free Daily Gift",
+          "name": "2 blueprints daily (Pinnacle of Speed Update, dates unknown)"
+        },
         {
           "area": "Daily Events",
           "section": "Unleashed",
@@ -65,7 +69,11 @@
           "start": "2025-12-04",
           "end": "2025-12-18"
         },
-        { "area": "Gameloft Shop", "section": "Free Daily Gift", "name": "2 blueprints daily (from Dec 8, 2025, end date unknown)" },
+        {
+          "area": "Gameloft Shop",
+          "section": "Free Daily Gift",
+          "name": "2 blueprints daily (from Dec 8, 2025, end date unknown)"
+        },
         {
           "area": "Special Events",
           "section": "Mayhem",

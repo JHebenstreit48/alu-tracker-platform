@@ -15,21 +15,44 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Legend Pass", "name": "European Season 2 (2023 European Season Update)", "start": "2023-05-03", "end": "2023-05-31" }
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "European Season 2 (2023 European Season Update)",
+          "start": "2023-05-03",
+          "end": "2023-05-31"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Boss Mode", "name": "Kepler Motion (Festive Fury Update)" },
-        { "area": "Special Events", "section": "Special Event", "name": "Ford Shelby Super Snake (support car, Festive Fury Update)" },
-        { "area": "Special Events", "section": "Spotlight", "name": "Avenged Sevenfold (Heatwave: Afterburn Update)" }
+        {
+          "area": "Special Events",
+          "section": "Boss Mode",
+          "name": "Kepler Motion (Festive Fury Update)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Ford Shelby Super Snake (support car, Festive Fury Update)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Avenged Sevenfold (Heatwave: Afterburn Update)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "B", "from": ["Class B Cup", "Open Class Cup"] }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "B",
+          "from": ["Class B Cup", "Open Class Cup"]
+        }
       ]
     }
   ],

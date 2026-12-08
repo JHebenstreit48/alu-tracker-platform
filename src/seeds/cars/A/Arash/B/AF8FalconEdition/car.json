@@ -2,33 +2,66 @@
   "id": 2,
   "image": "/images/cars/A/Arash/af8falconedition.webp",
   "class": "B",
+  "garageOrder": 131,
   "brand": "Arash",
   "model": "AF8 Falcon Edition",
   "normalizedKey": "arash_af8_falcon_edition",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet"],
+  "sources": ["MEI", "Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet", "A9 Garage", "Nox Fury Patch Notes Video"],
   "rarity": "Rare",
   "stars": 4,
   "keyCar": true,
   "country": ["United Kingdom"],
   "obtainableVia": [
     {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Automobili Pininfarina Battista Edizione Nino Farina Unleashed (Shell & Snow Season - support car blueprints; count to confirm)",
+          "start": "2027-01-01",
+          "end": "2027-01-16"
+        }
+      ]
+    },
+    {
       "status": "original",
       "methods": [
         {
           "area": "Special Events",
           "section": "Grand Prix",
-          "name": "Arash AF8 Falcon Edition Looper Prix (first Looper Prix, New Breed Rivals Update - key from the final leaderboard; 16 blueprints and up to 4 Epic Import Parts from rounds and leaderboard)",
+          "name": "Arash AF8 Falcon Edition Looper Prix (first Looper Prix, New Breed Rivals Update - key for 1st-5th place on the final leaderboard; 16 blueprints and up to 4 Epic Import Parts from rounds and leaderboard)",
           "start": "2022-04-11",
           "end": "2022-04-25"
         },
-        { "area": "Passes", "section": "Season Pass", "name": "New Breed Rivals Season (6 blueprints total)" }
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "New Breed Rivals Season (6 blueprints total)"
+        }
       ]
     },
     {
       "status": "inactive",
-      "methods": [{ "area": "Daily Events", "section": "Car Hunt", "name": "Key Hunt (dates pending)" }]
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Legendary Hunt",
+          "name": "Arash AF8 Falcon Edition Legend Pass Hunt (European Season 2, May 2023; Legend Pass exclusive except on Nintendo Switch - 11 blueprints, key for beating 50s, up to 2 Epic Import Parts from the Riot; exact dates unknown)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Arash AF8 Falcon Edition Key Hunt (Italian Revolution Season 2, Mar 2024; first run open to all players - 11 blueprints, key for beating 50s, up to 2 Epic Import Parts from the Riot; exact dates unknown)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Arash AF8 Falcon Edition Key Hunt rerun (Black Friday Season, Nov 2025; exact dates unknown)"
+        }
+      ]
     }
   ],
   "addedDate": "04/04/2022",

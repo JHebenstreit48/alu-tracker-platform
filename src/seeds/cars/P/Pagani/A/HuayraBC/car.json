@@ -15,13 +15,25 @@
   "obtainableVia": [
     {
       "status": "original",
-      "methods": [{ "name": "Soft Launch" }]
+      "methods": [
+        {
+          "name": "Soft Launch"
+        }
+      ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Unleashed", "name": "Unleashed (November 2018)" },
-        { "area": "Daily Events", "section": "TLE", "name": "Encore event with the Porsche 918 Spyder (Road Kings Update, 2019)" },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Unleashed (November 2018)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Encore event with the Porsche 918 Spyder (Road Kings Update, 2019)"
+        },
         {
           "area": "Daily Events",
           "section": "Burst of Speed",
@@ -42,7 +54,11 @@
           "section": "Limited Time Packs",
           "name": "King of the Fall II, Black Friday: BXR Bailey Blade GT1, British Tour Season (2022), Ride the Lightning and Heatwave Season I packs"
         },
-        { "area": "Special Events", "section": "Special Event", "name": "Special Event Car Hunt (dates pending)" },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Special Event Car Hunt (dates pending)"
+        },
         {
           "area": "Multiplayer",
           "section": "League Card Packs",
@@ -68,7 +84,11 @@
           "currency": "Credits",
           "name": "From Garage Level 19, since the Asphalt Legends Unite Expansion Update (see Legend Store page: Credits dropdown)"
         },
-        { "area": "Shop", "section": "VIP Market", "name": "2 blueprints from VIP Level 8, since the Korean Spring Update (currency pending)" }
+        {
+          "area": "Shop",
+          "section": "VIP Market",
+          "name": "2 blueprints from VIP Level 8, since the Korean Spring Update (currency pending)"
+        }
       ]
     }
   ],

@@ -19,12 +19,7 @@
     },
     {
       "status": "inactive",
-      "methods": [
-        "Drive Syndicate",
-        "Special Event (May 15 - 29, 2025)",
-        "Black Friday Spotlight (Nov 28 - Dec 11, 2025)",
-        "Drive Syndicate: Interlude (Support Car - Apr 7 - May 13, 2026)"
-      ]
+      "methods": ["Drive Syndicate", "Special Event (May 15 - 29, 2025)", "Black Friday Spotlight (Nov 28 - Dec 11, 2025)", "Drive Syndicate: Interlude (Support Car - Apr 7 - May 13, 2026)"]
     }
   ],
   "addedDate": "25/07/2023",

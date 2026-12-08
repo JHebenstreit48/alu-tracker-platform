@@ -88,7 +88,10 @@
     {
       "status": "obsolete",
       "methods": [
-        { "area": "Promotions", "name": "Supercharged Edition physical copy (PlayStation 4/5 and Nintendo Switch - car, key and exclusive decal)" }
+        {
+          "area": "Promotions",
+          "name": "Supercharged Edition physical copy (PlayStation 4/5 and Nintendo Switch - car, key and exclusive decal)"
+        }
       ]
     }
   ],

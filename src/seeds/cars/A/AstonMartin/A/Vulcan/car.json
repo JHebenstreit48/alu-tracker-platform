@@ -15,30 +15,72 @@
     {
       "status": "original",
       "methods": [
-        { "name": "Soft Launch" }
+        {
+          "name": "Soft Launch"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Koenigsegg One:1 (support car, event packs in Shop)", "start": "2025-11-21", "end": "2025-12-11" },
-        { "area": "Special Events", "section": "Spotlight", "name": "PAC-MAN (support car)", "start": "2026-08-18", "end": "2026-09-15" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Koenigsegg One:1 (support car, event packs in Shop)",
+          "start": "2025-11-21",
+          "end": "2025-12-11"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "PAC-MAN (support car)",
+          "start": "2026-08-18",
+          "end": "2026-09-15"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "A", "from": ["Class A Cup", "Open Class Cup"] },
-        { "area": "Daily Events", "section": "Daily Car Loot", "name": "1 blueprint per day (beat the time with a Class B car)" },
-        { "area": "Career", "section": "Campaign", "name": "Chapter 3 - Aston Martin season (up to 2 Epic Import Parts)" },
-        { "area": "Shop", "section": "Card Packs", "name": "Classic Pack" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 7 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "A",
+          "from": ["Class A Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "Daily Car Loot",
+          "name": "1 blueprint per day (beat the time with a Class B car)"
+        },
+        {
+          "area": "Career",
+          "section": "Campaign",
+          "name": "Chapter 3 - Aston Martin season (up to 2 Epic Import Parts)"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Classic Pack"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 7 (see Legend Store page: Credits dropdown)"
+        }
       ]
     },
     {
       "status": "upcoming",
       "methods": [
-        { "area": "Daily Events", "section": "Burst of Speed", "name": "Bugatti Bolide (support car, Ferrari Season)", "start": "2026-11-26", "end": "2026-12-17" }
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Bugatti Bolide (support car, Ferrari Season)",
+          "start": "2026-11-26",
+          "end": "2026-12-17"
+        }
       ]
     }
   ],

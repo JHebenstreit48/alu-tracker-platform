@@ -24,7 +24,13 @@
           "start": "2024-11-20",
           "end": "2024-12-11"
         },
-        { "area": "Daily Events", "section": "TLE", "name": "Nevera Time Attack TLE (10 blueprints)", "start": "2024-11-23", "end": "2024-11-24" },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Nevera Time Attack TLE (10 blueprints)",
+          "start": "2024-11-23",
+          "end": "2024-11-24"
+        },
         {
           "area": "Special Events",
           "section": "Tour",
@@ -37,7 +43,13 @@
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Special Hunt", "name": "Pinnacle of Speed Update", "start": "2025-06-23", "end": "2025-07-07" },
+        {
+          "area": "Special Events",
+          "section": "Special Hunt",
+          "name": "Pinnacle of Speed Update",
+          "start": "2025-06-23",
+          "end": "2025-07-07"
+        },
         {
           "area": "Special Events",
           "section": "Spotlight",

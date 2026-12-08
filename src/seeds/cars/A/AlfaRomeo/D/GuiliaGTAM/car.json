@@ -15,7 +15,13 @@
   "obtainableVia": [
     {
       "status": "original",
-      "methods": [{ "area": "Special Events", "section": "Grand Prix", "name": "Alfa Romeo Giulia GTAm (Italian Revolution Update - key)" }]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Alfa Romeo Giulia GTAm (Italian Revolution Update - key)"
+        }
+      ]
     },
     {
       "status": "inactive",
@@ -27,8 +33,20 @@
           "start": "2025-01-19",
           "end": "2025-02-04"
         },
-        { "area": "Multiplayer", "section": "Team Pursuit", "name": "Team Pursuit round", "start": "2025-01-23", "end": "2025-01-27" },
-        { "area": "Multiplayer", "section": "Team Pursuit", "name": "Team Pursuit round", "start": "2025-07-24", "end": "2025-07-28" },
+        {
+          "area": "Multiplayer",
+          "section": "Team Pursuit",
+          "name": "Team Pursuit round",
+          "start": "2025-01-23",
+          "end": "2025-01-27"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "Team Pursuit",
+          "name": "Team Pursuit round",
+          "start": "2025-07-24",
+          "end": "2025-07-28"
+        },
         {
           "area": "Special Events",
           "section": "Spotlight",

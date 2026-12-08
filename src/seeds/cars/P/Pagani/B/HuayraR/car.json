@@ -65,9 +65,23 @@
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "B+", "from": ["Class B Cup", "Deluxe Class Cup"] },
-        { "area": "Daily Events", "section": "TLE", "pack": "B+", "name": "Club, Solo & Rank rewards" },
-        { "area": "Special Events", "pack": "B+", "name": "Events with Class B support cars" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "B+",
+          "from": ["Class B Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "B+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
+          "area": "Special Events",
+          "pack": "B+",
+          "name": "Events with Class B support cars"
+        }
       ]
     }
   ],

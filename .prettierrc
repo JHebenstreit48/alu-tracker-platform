@@ -4,5 +4,12 @@
   "tabWidth": 2,
   "semi": true,
   "singleQuote": true,
-  "trailingComma": "es5"
+  "trailingComma": "es5",
+  "objectWrap": "preserve",
+  "overrides": [
+    {
+      "files": "src/seeds/cars/**/car.json",
+      "options": { "printWidth": 1000 }
+    }
+  ]
 }

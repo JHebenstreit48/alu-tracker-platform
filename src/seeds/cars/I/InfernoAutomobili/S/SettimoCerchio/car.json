@@ -15,7 +15,13 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Inferno Automobili Settimo Cerchio (Around the World Update - required the Jaguar XE SV Project 8, so the Legend Pass)", "start": "2022-10-27", "end": "2022-11-17" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Inferno Automobili Settimo Cerchio (Around the World Update - required the Jaguar XE SV Project 8, so the Legend Pass)",
+          "start": "2022-10-27",
+          "end": "2022-11-17"
+        }
       ]
     },
     {
@@ -23,7 +29,9 @@
       "removedDate": "2023-07-24",
       "reason": "Licensing issues",
       "methods": [
-        { "name": "Delisted from the garage for players who don't own it (Racing Through Fire & Hall of Flames Update) - never offered again after its Special Event. Owners can star it up with existing blueprints, Class S Wild Cards or Class S Ultimate Star-Up Cards, and max it out with existing Epic Import Parts or Epic Wild Cards" }
+        {
+          "name": "Delisted from the garage for players who don't own it (Racing Through Fire & Hall of Flames Update) - never offered again after its Special Event. Owners can star it up with existing blueprints, Class S Wild Cards or Class S Ultimate Star-Up Cards, and max it out with existing Epic Import Parts or Epic Wild Cards"
+        }
       ]
     }
   ],

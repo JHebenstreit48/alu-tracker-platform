@@ -15,20 +15,41 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "West to East & Eurobloom Update (Start May 15 - 23, Riot May 23 - 27)", "start": "2024-05-15", "end": "2024-05-27" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "West to East & Eurobloom Update (Start May 15 - 23, Riot May 23 - 27)",
+          "start": "2024-05-15",
+          "end": "2024-05-27"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Festive Fury Update (Start Jan 8 - 16, Riot Jan 16 - 20)", "start": "2025-01-08", "end": "2025-01-20" },
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Operation Cerberus (support car - Tunnel Vision missions)" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Festive Fury Update (Start Jan 8 - 16, Riot Jan 16 - 20)",
+          "start": "2025-01-08",
+          "end": "2025-01-20"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Operation Cerberus (support car - Tunnel Vision missions)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "C+", "from": ["Class C Cup", "Deluxe Class Cup"] }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C+",
+          "from": ["Class C Cup", "Deluxe Class Cup"]
+        }
       ]
     }
   ],

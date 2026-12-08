@@ -15,20 +15,40 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Koenigsegg Jesko (Summer Update)", "start": "2019-07-26", "end": "2019-09-02" }
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Koenigsegg Jesko (Summer Update)",
+          "start": "2019-07-26",
+          "end": "2019-09-02"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Multiplayer", "section": "League Card Packs", "name": "Bronze, Silver, Gold & Platinum League Packs" }
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Bronze, Silver, Gold & Platinum League Packs"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "D+", "from": ["Class D Cup", "Deluxe Class Cup"] },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 4 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "D+",
+          "from": ["Class D Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 4 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

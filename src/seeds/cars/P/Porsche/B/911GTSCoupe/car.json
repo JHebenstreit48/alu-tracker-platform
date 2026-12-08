@@ -15,26 +15,72 @@
     {
       "status": "original",
       "methods": [
-        { "name": "Soft Launch" }
+        {
+          "name": "Soft Launch"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Login Rewards", "section": "Special Gift", "name": "Xbox launch gift (55 blueprints and Xbox decal, Aug 31, 2021)" },
-        { "area": "Special Events", "section": "Special Event", "name": "hololive (City of Lights Update)", "start": "2023-02-20", "end": "2023-03-05" },
-        { "area": "Special Events", "section": "Spotlight", "name": "hololive Last Chance! (Road to Glory Update - Unlock + Decal Pack in-app purchases, 25 blueprints each)" },
-        { "area": "Special Events", "section": "Spotlight", "name": "DragonForce (Flames of Fortune Update)", "start": "2026-02-03", "end": "2026-03-03" },
-        { "area": "Daily Events", "section": "TLE", "name": "Coastal Cruising (Audi Season)", "start": "2026-06-08", "end": "2026-06-12" }
+        {
+          "area": "Login Rewards",
+          "section": "Special Gift",
+          "name": "Xbox launch gift (55 blueprints and Xbox decal, Aug 31, 2021)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "hololive (City of Lights Update)",
+          "start": "2023-02-20",
+          "end": "2023-03-05"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "hololive Last Chance! (Road to Glory Update - Unlock + Decal Pack in-app purchases, 25 blueprints each)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "DragonForce (Flames of Fortune Update)",
+          "start": "2026-02-03",
+          "end": "2026-03-03"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Coastal Cruising (Audi Season)",
+          "start": "2026-06-08",
+          "end": "2026-06-12"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "B", "from": ["Class B Cup", "Open Class Cup"] },
-        { "area": "Daily Events", "section": "Daily Car Loot", "name": "Up to 2 blueprints daily (with a Class C car)" },
-        { "area": "Career", "section": "Campaign", "name": "Chapter 2 (unlock guaranteed)" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 4 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "B",
+          "from": ["Class B Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "Daily Car Loot",
+          "name": "Up to 2 blueprints daily (with a Class C car)"
+        },
+        {
+          "area": "Career",
+          "section": "Campaign",
+          "name": "Chapter 2 (unlock guaranteed)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 4 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

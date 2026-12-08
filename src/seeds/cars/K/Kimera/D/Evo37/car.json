@@ -2,28 +2,69 @@
   "id": 1,
   "image": "/images/cars/K/Kimera/evo37.webp",
   "class": "D",
+  "garageOrder": 46,
   "brand": "Kimera",
   "model": "Evo 37",
   "normalizedKey": "kimera_evo_37",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Asphalt Fandom Wiki", "Community spreadsheet"],
+  "sources": ["Asphalt Fandom Wiki", "A9 Garage", "Community spreadsheet", "My own in-game research", "Browser AI overview"],
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Italy",
+  "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Grand Prix (Carnival Rush Update - Feb 10-26, 2025)"]
-    },
-    {
       "status": "inactive",
-      "methods": ["Grand Prix", "Starway: Genty Akylone (Support Car - Feb 10 - Mar 2, 2025)"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "HTT Locus Pléthore LC 750 Special Event (Carnival Rush Update - Kimera Evo 37 key; race required a 5-star car)",
+          "start": "2025-02-05",
+          "end": "2025-02-25"
+        },
+        {
+          "area": "Special Events",
+          "section": "Starway",
+          "name": "Genty Akylone Starway (support car)",
+          "start": "2025-02-10",
+          "end": "2025-03-02"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Automobili Pininfarina B95 Special Event (Phantom Riders Update - Kimera Evo 37 key; race required a 5-star car)",
+          "start": "2025-11-13",
+          "end": "2025-11-26"
+        },
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Kimera Evo 37 Grand Prix rerun (Touge Masters Update)",
+          "start": "2026-09-22",
+          "end": "2026-10-09"
+        },
+        {
+          "area": "Clubs",
+          "section": "Club Series",
+          "name": "Club Series",
+          "start": "2026-10-09",
+          "end": "2026-10-12"
+        }
+      ]
     },
     {
-      "status": "current",
-      "methods": ["Grand Prix Rerun (Sep 22 - Oct 9, 2026)", "Club Series (Oct 9-12, 2026)"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Kimera Evo 37 Grand Prix (Carnival Rush Update - key for 1st-5th place on the final leaderboard; 12 blueprints and up to 5 Epic Import Parts from rounds and leaderboard)",
+          "start": "2025-02-10",
+          "end": "2025-02-26"
+        }
+      ]
     }
   ],
   "addedDate": "03/02/2025",

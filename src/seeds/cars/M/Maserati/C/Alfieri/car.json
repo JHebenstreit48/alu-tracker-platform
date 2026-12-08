@@ -15,25 +15,66 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Bugatti Chiron (Slipstream Update)" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Chiron (Slipstream Update)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "From May 2019 (dates pending)" },
-        { "area": "Multiplayer", "section": "League Card Packs", "name": "Bronze, Silver, Gold & Platinum League Packs (from Apr 23, 2021, shared with the Acura NSX)" },
-        { "area": "Login Rewards", "section": "Anniversary", "name": "5th Anniversary Gift (35 blueprints)" },
-        { "area": "Daily Events", "section": "Cups", "pack": "C+", "from": ["Class C Cup"], "name": "Removed in Brawl of the Deep Update" },
-        { "area": "Daily Events", "section": "TLE", "pack": "C+", "name": "Club, Solo & Rank rewards (removed in Brawl of the Deep Update)" },
-        { "area": "Special Events", "pack": "C+", "name": "Events with Class C support cars (removed in Brawl of the Deep Update)" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "From May 2019 (dates pending)"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Bronze, Silver, Gold & Platinum League Packs (from Apr 23, 2021, shared with the Acura NSX)"
+        },
+        {
+          "area": "Login Rewards",
+          "section": "Anniversary",
+          "name": "5th Anniversary Gift (35 blueprints)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C+",
+          "from": ["Class C Cup"],
+          "name": "Removed in Brawl of the Deep Update"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "C+",
+          "name": "Club, Solo & Rank rewards (removed in Brawl of the Deep Update)"
+        },
+        {
+          "area": "Special Events",
+          "pack": "C+",
+          "name": "Events with Class C support cars (removed in Brawl of the Deep Update)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "C", "from": ["Class C Cup", "Open Class Cup"] },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 11 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C",
+          "from": ["Class C Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 11 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

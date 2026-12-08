@@ -15,22 +15,48 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Season Pass", "name": "Festive Season Free Pass (episode goals - up to 7 blueprints)" },
-        { "area": "Passes", "section": "Legend Pass", "name": "Festive Season (127 blueprints at Tier 48)" },
-        { "area": "Shop", "section": "Limited Time Packs", "name": "Festive Season Update (Tokens with Legend Pass, or in-app purchase)" }
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "Festive Season Free Pass (episode goals - up to 7 blueprints)"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Festive Season (127 blueprints at Tier 48)"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Festive Season Update (Tokens with Legend Pass, or in-app purchase)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Raging Bull Season Update (Legend Pass owners only)" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Raging Bull Season Update (Legend Pass owners only)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "B", "from": ["Class B Cup", "Open Class Cup"] },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 45 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "B",
+          "from": ["Class B Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 45 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

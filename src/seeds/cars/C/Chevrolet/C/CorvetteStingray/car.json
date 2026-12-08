@@ -15,27 +15,78 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Passes", "section": "Legend Pass", "name": "American Season" }
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "American Season"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Fire and Lightning Update (Legend Pass owners only)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "City of Lights Update" },
-        { "area": "Daily Events", "section": "TLE", "name": "The Big Clash (35 blueprints and decal for all participants, given Jun 23, 2022)", "start": "2022-06-09", "end": "2022-06-14" },
-        { "area": "Multiplayer", "section": "World League Card Packs", "name": "Card Packs up to Champion League (from Porsche of Legends Update)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Korean Spring Update (Apr 2025)" },
-        { "area": "Special Events", "section": "Special Event", "name": "Korean Food Festival - rerun (support car, event packs in Shop)", "start": "2025-04-12", "end": "2025-04-30" }
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Fire and Lightning Update (Legend Pass owners only)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "City of Lights Update"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "The Big Clash (35 blueprints and decal for all participants, given Jun 23, 2022)",
+          "start": "2022-06-09",
+          "end": "2022-06-14"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "World League Card Packs",
+          "name": "Card Packs up to Champion League (from Porsche of Legends Update)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Korean Spring Update (Apr 2025)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Korean Food Festival - rerun (support car, event packs in Shop)",
+          "start": "2025-04-12",
+          "end": "2025-04-30"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "C+", "from": ["Class C Cup", "Deluxe Class Cup"] },
-        { "area": "Daily Events", "section": "TLE", "pack": "C+", "name": "Club, Solo & Rank rewards" },
-        { "area": "Special Events", "pack": "C+", "name": "Events with Class C support cars" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 25 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C+",
+          "from": ["Class C Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "C+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
+          "area": "Special Events",
+          "pack": "C+",
+          "name": "Events with Class C support cars"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 25 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

@@ -15,16 +15,46 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Tour", "name": "Automobili Pininfarina Battista Edizione Nino Farina Tours (Mid-Season Update)", "start": "2024-11-12", "end": "2024-11-20" }
+        {
+          "area": "Special Events",
+          "section": "Tour",
+          "name": "Automobili Pininfarina Battista Edizione Nino Farina Tours (Mid-Season Update)",
+          "start": "2024-11-12",
+          "end": "2024-11-20"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Spotlight", "name": "Easter Eggstravaganza (Korean Spring Update - first Spotlight)", "start": "2025-04-14", "end": "2025-04-28" },
-        { "area": "Daily Events", "section": "Star Hunt", "name": "Automobili Pininfarina Battista Edizione Nino Farina (Phantom Riders Update - blueprints)", "start": "2025-10-20", "end": "2025-10-30" },
-        { "area": "Daily Events", "section": "Epic Hunt", "name": "Automobili Pininfarina Battista Edizione Nino Farina (Phantom Riders Update - Epic Import Parts)", "start": "2025-10-30", "end": "2025-11-10" },
-        { "area": "Special Events", "section": "Spotlight", "name": "Easter Eggstravaganza - rerun (Porsche of Legends Update)", "start": "2026-04-03", "end": "2026-04-12" }
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Easter Eggstravaganza (Korean Spring Update - first Spotlight)",
+          "start": "2025-04-14",
+          "end": "2025-04-28"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Star Hunt",
+          "name": "Automobili Pininfarina Battista Edizione Nino Farina (Phantom Riders Update - blueprints)",
+          "start": "2025-10-20",
+          "end": "2025-10-30"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Epic Hunt",
+          "name": "Automobili Pininfarina Battista Edizione Nino Farina (Phantom Riders Update - Epic Import Parts)",
+          "start": "2025-10-30",
+          "end": "2025-11-10"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Easter Eggstravaganza - rerun (Porsche of Legends Update)",
+          "start": "2026-04-03",
+          "end": "2026-04-12"
+        }
       ]
     }
   ],

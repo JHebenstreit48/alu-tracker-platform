@@ -14,14 +14,32 @@
   "obtainableVia": [
     {
       "status": "original",
-      "methods": [{ "name": "Soft Launch" }]
+      "methods": [
+        {
+          "name": "Soft Launch"
+        }
+      ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "C", "from": ["Class C Cup", "Open Class Cup"] },
-        { "area": "Daily Events", "section": "Cups", "name": "Class C Cup objective: win with Dodge Challenger SRT8 (up to 4 blueprints daily)" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 4 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C",
+          "from": ["Class C Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "name": "Class C Cup objective: win with Dodge Challenger SRT8 (up to 4 blueprints daily)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 4 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

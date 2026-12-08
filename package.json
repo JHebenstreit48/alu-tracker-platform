@@ -4,23 +4,17 @@
   "description": "Database for all ALU car data",
   "main": "dist/index.js",
   "scripts": {
-    "start": "ts-node -r tsconfig-paths/register src/server.ts",
-    "dev": "ts-node -r tsconfig-paths/register src/server.ts",
 
     "seed:cars": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importCars.ts",
     "seed:cars:selected": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importCarsSelected.ts",
-
     "seed:images": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importCarImages.ts",
     "seed:brands": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importBrands.ts",
     "seed:garage-levels": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importGarageLevels.ts",
-    
     "seed:blueprint-credits": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/LegendStore/importBlueprintCredits.ts",
     "seed:trade-coins": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/LegendStore/importTradeCoins.ts",
     "seed:legend-store": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importLegendStore.ts",
-
     "seed:normalize": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/Cars/seedNormalize.ts",
     "seed:normalize:apply": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/Cars/seedNormalize.ts --apply",
-
     "seed:icons": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importIcons.ts",
     "seed:logos": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importLogos.ts",
 
@@ -34,9 +28,6 @@
     "check:main-stats": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkMainStats.ts",
     "check:blueprints": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkBlueprints.ts",
     "check:added-date": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkAddedDate.ts",
-
-    "convert:car:all": "ts-node -r tsconfig-paths/register src/scripts/maintenance/convertToNewFormat.ts --all",
-    "convert:car:all:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/convertToNewFormat.ts --all --dry",
 
     "fill:stage-stats": "ts-node -r tsconfig-paths/register src/scripts/Placeholders/fillStageStats.ts",
     "fill:stage-stats:apply": "ts-node -r tsconfig-paths/register src/scripts/Placeholders/fillStageStats.ts --apply",
@@ -56,14 +47,14 @@
     "scaffold:car:fix:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts --fix --dry",
     "add:spreadsheet-source": "ts-node -r tsconfig-paths/register src/scripts/maintenance/addSpreadsheetSource.ts",
     "remove:mei-new": "ts-node -r tsconfig-paths/register src/scripts/maintenance/removeMei/removeMeiFromNewCars.ts",
-
     "repair:car": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts",
     "repair:car:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --dry",
     "repair:car:report": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --report",
     "repair:car:all": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --all",
     "repair:car:all:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --all --dry",
     "repair:car:all:report": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --all --report",
-
+    "format:car-json": "ts-node -r tsconfig-paths/register src/scripts/maintenance/expandCarJson.ts",
+    
     "ts": "ts-node",
     "build": "tsc"
   },
@@ -83,6 +74,7 @@
     "fast-glob": "^3.3.3",
     "inquirer": "^8.2.4",
     "nodemon": "^3.1.7",
+    "prettier": "^3.10.2",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
     "typescript": "^5.8.3"

@@ -16,22 +16,47 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Grand Prix", "name": "Ares S1 Grand Prix (Winterfest Update - key, Dec 2022)" },
-        { "area": "Shop", "section": "Limited Time Packs", "name": "Limited-time offers during its Grand Prix (blueprints)" }
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Ares S1 Grand Prix (Winterfest Update - key, Dec 2022)"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Limited-time offers during its Grand Prix (blueprints)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Special Events", "section": "Grand Prix", "name": "Ares S1 Grand Prix - rerun (New Tech Reloaded season, Sep 2023)" },
-        { "area": "Daily Events", "section": "Car Hunt", "name": "Key Hunt (Nitro Summer Fest season, Jun 2025)" },
-        { "area": "Multiplayer", "section": "League Card Packs", "name": "Multiplayer card packs (removed around mid-2026, exact dates pending)" }
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Ares S1 Grand Prix - rerun (New Tech Reloaded season, Sep 2023)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Key Hunt (Nitro Summer Fest season, Jun 2025)"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Multiplayer card packs (removed around mid-2026, exact dates pending)"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Shop", "section": "Legend Store", "currency": "Trade Coins", "name": "Unlocks in the Legend Store at Garage Level 40 (not a Garage Level reward car; level to confirm) - 1,000 Trade Coins per blueprint (see Legend Store page: Trade Coins dropdown)" }
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Trade Coins",
+          "name": "Unlocks in the Legend Store at Garage Level 40 (not a Garage Level reward car; level to confirm) - 1,000 Trade Coins per blueprint (see Legend Store page: Trade Coins dropdown)"
+        }
       ]
     }
   ],

@@ -2,31 +2,89 @@
   "id": 1,
   "image": "/images/cars/S/SSC/tuatara.webp",
   "class": "S",
+  "garageOrder": 341,
   "brand": "SSC",
   "model": "Tuatara",
   "normalizedKey": "ssc_tuatara",
   "status": "complete",
   "message": "Complete until I add stages",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": ["MEI", "Community spreadsheet", "Asphalt Fandom Wiki", "Official website news", "My own in-game research"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
   "country": ["United States of America"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Special Event (American Season - July 2020)"]
+      "status": "current",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "Black Friday Burst of Speed II and IV (Ferrari Season Update)",
+          "start": "2026-11-26",
+          "end": "2026-12-10"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "currency": "Tokens",
+          "name": "Tushek Aeon E pack (Bugatti Bolide Special Event packs - 75 Tokens, 750 for 10)",
+          "start": "2026-11-26",
+          "end": "2026-12-17"
+        }
+      ]
     },
     {
       "status": "inactive",
-      "methods": ["Unleashed Event (Festive Fury Update)", "Event Packs", "Legend Store"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "SSC Tuatara Special Event rerun (from Nov 18, 2022, end date pending)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "SSC Tuatara Special Event 3rd rerun (Jaguar XJ220S TWR as a support car, dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "SSC Tuatara: Trial, Unleashed & Contest (Festive Fury Update, dates pending)"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Event Packs (dates pending)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "name": "Legend Store (dates pending)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate: Operation Cerberus (Audi Season Update - free-try support car in Velocity State, key at 900,000 Syndicate Points)",
+          "start": "2026-06-02",
+          "end": "2026-07-08"
+        }
+      ]
     },
     {
-      "status": "upcoming",
-      "methods": ["Drive Syndicate: Operation Cerberus (Support Car)"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "SSC Tuatara Special Event (American Season Update - key at 500 conditions, up to 60 blueprints and up to 15 Epic Import Parts)",
+          "start": "2020-07-31",
+          "end": "2020-08-23"
+        }
+      ]
     }
   ],
-  "addedDate": "30/06/2020",
+  "addedDate": "29/06/2020",
   "blueprints1Star": 0,
   "blueprints2Star": 40,
   "blueprints3Star": 45,

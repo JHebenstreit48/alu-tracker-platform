@@ -45,7 +45,14 @@
     },
     {
       "status": "current",
-      "methods": [{ "area": "Daily Events", "section": "Cups", "pack": "A", "from": ["Class A Cup", "Open Class Cup"] }]
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "A",
+          "from": ["Class A Cup", "Open Class Cup"]
+        }
+      ]
     }
   ],
   "addedDate": "24/07/2022",

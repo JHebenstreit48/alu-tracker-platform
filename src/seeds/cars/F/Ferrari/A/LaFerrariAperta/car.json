@@ -15,30 +15,97 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Special Event", "name": "Ferrari LaFerrari Aperta (Summer Update)" }
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Ferrari LaFerrari Aperta (Summer Update)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Daily Events", "section": "Burst of Speed", "name": "LaFerrari Aperta & Genty Akylone - event and packs (Godly Beasts Update and American Season Update)" },
-        { "area": "Shop", "section": "Limited Time Packs", "name": "Ferrari Season Update (2020)" },
-        { "area": "Shop", "section": "Limited Time Packs", "name": "Italian Season II packs (Italian Season Update)" },
-        { "area": "Special Events", "section": "Special Event", "name": "Summertime Speedrush - rerun (Bring the Heat Update)", "start": "2022-08-01", "end": "2022-09-01" },
-        { "area": "Special Events", "section": "Special Event", "name": "Second rerun (New Tech and Black Friday Update)" },
-        { "area": "Special Events", "section": "Mayhem", "name": "Ferrari 499P Modificata Mayhem Event (Carnival Rush Update - 95 blueprints and an Epic Import Part)" },
-        { "area": "Shop", "section": "Limited Time Packs", "name": "Heatwave Season I packs (Heatwave: Afterburn Update)" },
-        { "area": "Special Events", "section": "Starway", "name": "Ferrari LaFerrari Aperta", "start": "2026-09-15", "end": "2026-10-14" }
+        {
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "LaFerrari Aperta & Genty Akylone - event and packs (Godly Beasts Update and American Season Update)"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Ferrari Season Update (2020)"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Italian Season II packs (Italian Season Update)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Summertime Speedrush - rerun (Bring the Heat Update)",
+          "start": "2022-08-01",
+          "end": "2022-09-01"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Second rerun (New Tech and Black Friday Update)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Mayhem",
+          "name": "Ferrari 499P Modificata Mayhem Event (Carnival Rush Update - 95 blueprints and an Epic Import Part)"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Heatwave Season I packs (Heatwave: Afterburn Update)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Starway",
+          "name": "Ferrari LaFerrari Aperta",
+          "start": "2026-09-15",
+          "end": "2026-10-14"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Special Events", "section": "Spotlight", "name": "Ferrari Spotlight - stages 4 and 9 (10 blueprints, 2 Epic Import Parts)", "start": "2026-11-11", "end": "2026-12-10" },
-        { "area": "Special Events", "section": "Spotlight", "name": "Ferrari Spotlight - Spotlight shop (random blueprints each refresh)", "start": "2026-11-11", "end": "2026-12-10" },
-        { "area": "Special Events", "section": "Spotlight", "name": "Ferrari F80 Spotlight Pass (Level 4: 5 blueprints free, 15 paid)", "start": "2026-11-11", "end": "2026-12-10" },
-        { "area": "Multiplayer", "section": "Team Pursuit", "name": "Syndicate team car (from Phantom Riders Update)" },
-        { "area": "Shop", "section": "Legend Store", "currency": "Credits", "name": "From Garage Level 19 (see Legend Store page: Credits dropdown)" }
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Ferrari Spotlight - stages 4 and 9 (10 blueprints, 2 Epic Import Parts)",
+          "start": "2026-11-11",
+          "end": "2026-12-10"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Ferrari Spotlight - Spotlight shop (random blueprints each refresh)",
+          "start": "2026-11-11",
+          "end": "2026-12-10"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Ferrari F80 Spotlight Pass (Level 4: 5 blueprints free, 15 paid)",
+          "start": "2026-11-11",
+          "end": "2026-12-10"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "Team Pursuit",
+          "name": "Syndicate team car (from Phantom Riders Update)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 19 (see Legend Store page: Credits dropdown)"
+        }
       ]
     }
   ],

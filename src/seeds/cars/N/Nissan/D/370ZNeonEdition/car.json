@@ -15,23 +15,59 @@
     {
       "status": "original",
       "methods": [
-        { "area": "Special Events", "section": "Drive Syndicate", "name": "Drive Syndicate 7: Racing Through Fire (Racing Through Fire & Hall of Flames Update)", "start": "2023-07-26", "end": "2023-08-23" }
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 7: Racing Through Fire (Racing Through Fire & Hall of Flames Update)",
+          "start": "2023-07-26",
+          "end": "2023-08-23"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        { "area": "Login Rewards", "section": "New Player", "name": "New Player Gift (Asphalt Legends Unite Expansion Update - 30 blueprints)" },
-        { "area": "Multiplayer", "section": "League Card Packs", "name": "Bronze, Silver & Gold League Packs (Carnival Rush Update, 6 months)" },
-        { "area": "Daily Events", "section": "TLE", "name": "Golden Week (Korean Spring Update)", "start": "2025-04-28", "end": "2025-05-05" }
+        {
+          "area": "Login Rewards",
+          "section": "New Player",
+          "name": "New Player Gift (Asphalt Legends Unite Expansion Update - 30 blueprints)"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Bronze, Silver & Gold League Packs (Carnival Rush Update, 6 months)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Golden Week (Korean Spring Update)",
+          "start": "2025-04-28",
+          "end": "2025-05-05"
+        }
       ]
     },
     {
       "status": "current",
       "methods": [
-        { "area": "Daily Events", "section": "Cups", "pack": "D+", "from": ["Class D Cup", "Deluxe Class Cup"] },
-        { "area": "Special Events", "section": "Spotlight", "name": "Tekken 8 Spotlight (Brawl of the Deep Update)", "start": "2026-10-14", "end": "2026-11-11" },
-        { "area": "Shop", "section": "VIP Market", "currency": "Tokens", "name": "VIP Market" }
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "D+",
+          "from": ["Class D Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Tekken 8 Spotlight (Brawl of the Deep Update)",
+          "start": "2026-10-14",
+          "end": "2026-11-11"
+        },
+        {
+          "area": "Shop",
+          "section": "VIP Market",
+          "currency": "Tokens",
+          "name": "VIP Market"
+        }
       ]
     }
   ],
