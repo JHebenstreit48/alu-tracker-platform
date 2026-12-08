@@ -1,0 +1,24 @@
+{
+    "brand": "Ginetta Cars Limited",
+    "slug": "ginetta-cars-limited",
+    "description": "Ginetta Cars Limited is a British builder of racing and sports cars, founded in 1958 by the four Walklett brothers (Bob, Ivor, Trevers and Douglas) in Woodbridge, Suffolk. After moving several times as it grew, the company settled near Leeds in 2007 under chairman Lawrence Tomlinson. Ginetta is best known for hand-built road and race cars and for its single-make championships, which take drivers from junior racing all the way to GT4 and prototype machinery.",
+    "logo": "/Images/Logos/G/Ginetta/ginetta-logo.png",
+    "country": ["United Kingdom"],
+    "established": 1958,
+    "headquarters": "Garforth, Leeds, United Kingdom",
+    "primaryMarket": "Global",
+    "location": {
+      "lat": 53.7920,
+      "lng": -1.3830
+    },
+    "resources": [
+      {
+        "text": "Ginetta Official Site",
+        "url": "https://www.ginetta.com/"
+      },
+      {
+        "text": "Wikipedia - Ginetta Cars",
+        "url": "https://en.wikipedia.org/wiki/Ginetta_Cars"
+      }
+    ]
+  }

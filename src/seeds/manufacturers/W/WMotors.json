@@ -1,0 +1,20 @@
+{
+  "brand": "W Motors",
+  "slug": "w-motors",
+  "description": "",
+  "logo": "/Images/Logos/W/WMotors/w-motors-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

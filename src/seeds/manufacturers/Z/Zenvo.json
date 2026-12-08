@@ -1,0 +1,20 @@
+{
+  "brand": "Zenvo",
+  "slug": "zenvo",
+  "description": "",
+  "logo": "/Images/Logos/Z/Zenvo/zenvo-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

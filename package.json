@@ -9,6 +9,7 @@
     "seed:cars:selected": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importCarsSelected.ts",
     "seed:images": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importCarImages.ts",
     "seed:brands": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importBrands.ts",
+    "template:brands": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/Brands/fillBrandTemplates.ts",
     "seed:garage-levels": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importGarageLevels.ts",
     "seed:blueprint-credits": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/LegendStore/importBlueprintCredits.ts",
     "seed:trade-coins": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/LegendStore/importTradeCoins.ts",
