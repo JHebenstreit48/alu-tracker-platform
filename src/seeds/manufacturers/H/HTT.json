@@ -1,20 +1,20 @@
 {
   "brand": "HTT",
   "slug": "htt",
-  "description": "",
+  "description": "HTT Automobile is a Quebec company that set out to build Canada's first supercar, the Pléthore, a mid-engined coupe with a central driving seat. The project began as Locus Technologies, but the company has been largely inactive in recent years.",
   "logo": "/Images/Logos/H/HTT/htt-logo.png",
-  "country": [],
-  "established": null,
-  "headquarters": "",
-  "primaryMarket": "",
+  "country": ["Canada"],
+  "established": 2000,
+  "headquarters": "Saint-Eustache, Quebec, Canada",
+  "primaryMarket": "North America (limited production)",
   "location": {
-    "lat": null,
-    "lng": null
+    "lat": 45.565,
+    "lng": -73.905
   },
   "resources": [
     {
-      "text": "",
-      "url": ""
+      "text": "HTT Pléthore - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HTT_Pl%C3%A9thore"
     }
   ]
 }
