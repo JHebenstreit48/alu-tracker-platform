@@ -1,0 +1,20 @@
+{
+  "brand": "Lexus",
+  "slug": "lexus",
+  "description": "",
+  "logo": "/Images/Logos/L/Lexus/lexus-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

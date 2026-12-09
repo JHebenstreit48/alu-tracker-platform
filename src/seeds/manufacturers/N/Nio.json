@@ -1,0 +1,20 @@
+{
+  "brand": "Nio",
+  "slug": "nio",
+  "description": "",
+  "logo": "/Images/Logos/N/Nio/nio-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

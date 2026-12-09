@@ -1,0 +1,20 @@
+{
+  "brand": "HTT",
+  "slug": "htt",
+  "description": "",
+  "logo": "/Images/Logos/H/HTT/htt-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "brand": "Porsche",
+  "slug": "porsche",
+  "description": "",
+  "logo": "/Images/Logos/P/Porsche/porsche-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

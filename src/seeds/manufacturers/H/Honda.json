@@ -1,0 +1,20 @@
+{
+  "brand": "Honda",
+  "slug": "honda",
+  "description": "",
+  "logo": "/Images/Logos/H/Honda/honda-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

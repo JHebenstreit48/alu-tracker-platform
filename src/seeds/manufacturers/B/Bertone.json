@@ -1,0 +1,20 @@
+{
+  "brand": "Bertone",
+  "slug": "bertone",
+  "description": "",
+  "logo": "/Images/Logos/B/Bertone/bertone-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

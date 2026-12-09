@@ -1,0 +1,20 @@
+{
+  "brand": "Mitsubishi Motors",
+  "slug": "mitsubishi-motors",
+  "description": "",
+  "logo": "/Images/Logos/M/MitsubishiMotors/mitsubishi-motors-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

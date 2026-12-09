@@ -1,0 +1,20 @@
+{
+  "brand": "FV Frangivento",
+  "slug": "fv-frangivento",
+  "description": "",
+  "logo": "/Images/Logos/F/FVFrangivento/fv-frangivento-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

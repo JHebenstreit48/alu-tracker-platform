@@ -1,0 +1,20 @@
+{
+  "brand": "Mazda",
+  "slug": "mazda",
+  "description": "",
+  "logo": "/Images/Logos/M/Mazda/mazda-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

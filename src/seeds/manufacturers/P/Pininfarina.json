@@ -1,0 +1,20 @@
+{
+  "brand": "Pininfarina",
+  "slug": "pininfarina",
+  "description": "",
+  "logo": "/Images/Logos/P/Pininfarina/pininfarina-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

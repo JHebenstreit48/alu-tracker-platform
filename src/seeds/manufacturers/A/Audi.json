@@ -1,0 +1,20 @@
+{
+  "brand": "Audi",
+  "slug": "audi",
+  "description": "",
+  "logo": "/Images/Logos/A/Audi/audi-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

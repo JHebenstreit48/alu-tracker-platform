@@ -1,0 +1,20 @@
+{
+  "brand": "Mosler",
+  "slug": "mosler",
+  "description": "",
+  "logo": "/Images/Logos/M/Mosler/mosler-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}
