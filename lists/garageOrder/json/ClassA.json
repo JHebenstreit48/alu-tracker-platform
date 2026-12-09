@@ -1,0 +1,122 @@
+[
+  {
+    "garageOrder": 211,
+    "name": "McMurtry Spéirling",
+    "normalizedKey": "mcmurtry_speirling",
+    "folder": "M/McMurtry/A/Speirling"
+  },
+  {
+    "garageOrder": 214,
+    "name": "Chevrolet Corvette ZR1",
+    "normalizedKey": "chevrolet_corvette_zr1",
+    "folder": "C/Chevrolet/A/CorvetteZr1"
+  },
+  {
+    "garageOrder": 220,
+    "name": "Formula E Gen 4",
+    "normalizedKey": "formula_e_gen_4",
+    "folder": "F/FormulaE/A/gen4"
+  },
+  {
+    "garageOrder": 226,
+    "name": "Aston Martin DBS GT Zagato",
+    "normalizedKey": "aston_martin_dbs_gt_zagato",
+    "folder": "A/AstonMartin/A/DBSGTZagato"
+  },
+  {
+    "garageOrder": 236,
+    "name": "Bentley Speed 8",
+    "normalizedKey": "bentley_speed_8",
+    "folder": "B/Bentley/A/Speed8"
+  },
+  {
+    "garageOrder": 238,
+    "name": "Bentley Batur",
+    "normalizedKey": "bentley_batur",
+    "folder": "B/Bentley/A/Batur"
+  },
+  {
+    "garageOrder": 239,
+    "name": "Porsche 911 GT2 RS Clubsport",
+    "normalizedKey": "porsche_911_gt2_rs_clubsport",
+    "folder": "P/Porsche/A/911GT2RSClubsport"
+  },
+  {
+    "garageOrder": 240,
+    "name": "Pagani Huayra BC",
+    "normalizedKey": "pagani_huayra_bc",
+    "folder": "P/Pagani/A/HuayraBC"
+  },
+  {
+    "garageOrder": 244,
+    "name": "Mercedes-Benz Mercedes-AMG One",
+    "normalizedKey": "mercedes_benz_mercedes_amg_one",
+    "folder": "M/MercedesBenz/A/MercedesAmgOne"
+  },
+  {
+    "garageOrder": 251,
+    "name": "Chevrolet Corvette Grand Sport 4th of July Edition",
+    "normalizedKey": "chevrolet_corvette_grand_sport_4th_of_july_edition",
+    "folder": "C/Chevrolet/A/CorvetteGrandSport4thOfJulyEdition"
+  },
+  {
+    "garageOrder": 253,
+    "name": "FV Frangivento Asfanè",
+    "normalizedKey": "fv_frangivento_asfane",
+    "folder": "F/FVFrangivento/A/Asfane"
+  },
+  {
+    "garageOrder": 254,
+    "name": "Toyota GT-One Road Version (TS020)",
+    "normalizedKey": "toyota_gt_one_road_version_ts020",
+    "folder": "T/Toyota/A/GTOneRoadVersionTS020"
+  },
+  {
+    "garageOrder": 257,
+    "name": "Rimac Concept_One",
+    "normalizedKey": "rimac_concept_one",
+    "folder": "R/Rimac/A/ConceptOne"
+  },
+  {
+    "garageOrder": 258,
+    "name": "Aston Martin Valhalla Concept Car",
+    "normalizedKey": "aston_martin_valhalla_concept_car",
+    "folder": "A/AstonMartin/A/ValhallaConceptCar"
+  },
+  {
+    "garageOrder": 259,
+    "name": "Zenvo Aurora Agil",
+    "normalizedKey": "zenvo_aurora_agil",
+    "folder": "Z/Zenvo/A/AuroraAgil"
+  },
+  {
+    "garageOrder": 260,
+    "name": "Ferrari 849 Testarossa",
+    "normalizedKey": "ferrari_849_testarossa",
+    "folder": "F/Ferrari/A/849Testarossa"
+  },
+  {
+    "garageOrder": 266,
+    "name": "Ferrari 499P Modificata",
+    "normalizedKey": "ferrari_499p_modificata",
+    "folder": "F/Ferrari/A/499PModificata"
+  },
+  {
+    "garageOrder": 268,
+    "name": "Mercedes-Benz Vision One-Eleven",
+    "normalizedKey": "mercedes_benz_vision_one_eleven",
+    "folder": "M/MercedesBenz/A/VisionOneEleven"
+  },
+  {
+    "garageOrder": 269,
+    "name": "Automobili Pininfarina B95",
+    "normalizedKey": "automobili_pininfarina_b95",
+    "folder": "A/AutomobiliPininfarina/A/B95"
+  },
+  {
+    "garageOrder": 271,
+    "name": "Nissan Skyline GT-R R34",
+    "normalizedKey": "nissan_skyline_gt_r_r34",
+    "folder": "N/Nissan/A/SkylineGTRR34"
+  }
+]

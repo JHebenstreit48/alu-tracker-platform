@@ -1,0 +1,104 @@
+[
+  {
+    "garageOrder": 1,
+    "name": "Mitsubishi Lancer Evolution X",
+    "normalizedKey": "mitsubishi_lancer_evolution_x",
+    "folder": "M/Mitsubishi/D/LancerEvolutionX"
+  },
+  {
+    "garageOrder": 2,
+    "name": "BMW Z4 LCI E89",
+    "normalizedKey": "bmw_z4_lci_e89",
+    "folder": "B/BMW/D/Z4LCIE89"
+  },
+  {
+    "garageOrder": 3,
+    "name": "Chevrolet Camaro LT",
+    "normalizedKey": "chevrolet_camaro_lt",
+    "folder": "C/Chevrolet/D/CamaroLT"
+  },
+  {
+    "garageOrder": 4,
+    "name": "Nissan Leaf Nismo RC",
+    "normalizedKey": "nissan_leaf_nismo_rc",
+    "folder": "N/Nissan/D/LeafNismoRC"
+  },
+  {
+    "garageOrder": 6,
+    "name": "KTM X-Bow GTX",
+    "normalizedKey": "ktm_x_bow_gtx",
+    "folder": "K/KTM/D/XBowGTX"
+  },
+  {
+    "garageOrder": 7,
+    "name": "Volkswagen XL Sport Concept",
+    "normalizedKey": "volkswagen_xl_sport_concept",
+    "folder": "V/Volkswagen/D/XLSportConcept"
+  },
+  {
+    "garageOrder": 8,
+    "name": "DS Automobiles DS E-Tense",
+    "normalizedKey": "ds_automobiles_ds_e_tense",
+    "folder": "D/DSAutomobiles/D/DSETense"
+  },
+  {
+    "garageOrder": 9,
+    "name": "Dodge Challenger 392 Hemi Scat Pack",
+    "normalizedKey": "dodge_challenger_392_hemi_scat_pack",
+    "folder": "D/Dodge/D/Challenger392HemiScatPack"
+  },
+  {
+    "garageOrder": 10,
+    "name": "Renault Dezir",
+    "normalizedKey": "renault_dezir",
+    "folder": "R/Renault/D/Dezir"
+  },
+  {
+    "garageOrder": 11,
+    "name": "Italdesign DaVinci",
+    "normalizedKey": "italdesign_davinci",
+    "folder": "I/Italdesign/D/DaVinci"
+  },
+  {
+    "garageOrder": 12,
+    "name": "BMW i8 Roadster",
+    "normalizedKey": "bmw_i8_roadster",
+    "folder": "B/BMW/D/i8Roadster"
+  },
+  {
+    "garageOrder": 18,
+    "name": "Lotus Emeya",
+    "normalizedKey": "lotus_emeya",
+    "folder": "L/Lotus/D/Emeya"
+  },
+  {
+    "garageOrder": 30,
+    "name": "Mazda RX-7 Spirit R",
+    "normalizedKey": "mazda_rx_7_spirit_r",
+    "folder": "M/Mazda/D/RX7SpiritR"
+  },
+  {
+    "garageOrder": 33,
+    "name": "BMW M4 GT4 Evo",
+    "normalizedKey": "bmw_m4_gt4_evo",
+    "folder": "B/BMW/D/m4Gt4Evo"
+  },
+  {
+    "garageOrder": 34,
+    "name": "Bentley Continental GT3",
+    "normalizedKey": "bentley_continental_gt3",
+    "folder": "B/Bentley/D/ContinentalGt3"
+  },
+  {
+    "garageOrder": 45,
+    "name": "Lamborghini Huracán Sterrato",
+    "normalizedKey": "lamborghini_huracan_sterrato",
+    "folder": "L/Lamborghini/D/HuracanSterrato"
+  },
+  {
+    "garageOrder": 46,
+    "name": "Kimera Evo 37",
+    "normalizedKey": "kimera_evo_37",
+    "folder": "K/Kimera/D/Evo37"
+  }
+]

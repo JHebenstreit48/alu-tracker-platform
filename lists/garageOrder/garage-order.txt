@@ -1,6 +1,6 @@
-GARAGE ORDER — generated 12/9/2026, 10:12:46 AM
-Cars: 364 · with garageOrder: 73 · without: 291
-Highest number: 367 · missing numbers: 294
+GARAGE ORDER — generated 12/9/2026, 1:03:25 PM
+Cars in database: 364 · with garageOrder: 73 · without: 291
+Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing numbers: 292
 
 ── Numbered cars ──
    1  D  Mitsubishi Lancer Evolution X
@@ -77,8 +77,11 @@ Highest number: 367 · missing numbers: 294
  357  S  Ferrante Design Elytron
  367  S  Bugatti Tourbillon
 
-── Gaps (numbers no car has yet) ──
-5, 13-17, 19-29, 31-32, 35-44, 47-57, 59-65, 67-75, 77-78, 80-81, 83, 85-86, 88-94, 96-106, 109-110, 112-118, 120-129, 132-162, 164, 166, 168-186, 188-194, 197-198, 200-210, 212-213, 215-219, 221-225, 227-235, 237, 241-243, 245-250, 252, 255-256, 261-265, 267, 270, 272-283, 286-294, 296-300, 302-306, 308-311, 313-316, 318-320, 322-329, 331-333, 335-336, 338-340, 342-344, 346-356, 358-366
+── Gaps (numbers 1–364 no car has yet) ──
+5, 13-17, 19-29, 31-32, 35-44, 47-57, 59-65, 67-75, 77-78, 80-81, 83, 85-86, 88-94, 96-106, 109-110, 112-118, 120-129, 132-162, 164, 166, 168-186, 188-194, 197-198, 200-210, 212-213, 215-219, 221-225, 227-235, 237, 241-243, 245-250, 252, 255-256, 261-265, 267, 270, 272-283, 286-294, 296-300, 302-306, 308-311, 313-316, 318-320, 322-329, 331-333, 335-336, 338-340, 342-344, 346-356, 358-364
+
+── Out of range (not 1–364) ──
+ 367  S  Bugatti Tourbillon
 
 ── Duplicates ──
 none
