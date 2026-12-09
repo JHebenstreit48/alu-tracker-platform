@@ -1,6 +1,6 @@
-GARAGE ORDER — generated 12/9/2026, 1:03:25 PM
-Cars in database: 364 · with garageOrder: 73 · without: 291
-Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing numbers: 292
+GARAGE ORDER — generated 12/9/2026, 5:36:37 PM
+Cars in database: 364 · with garageOrder: 79 · without: 285
+Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing numbers: 286
 
 ── Numbered cars ──
    1  D  Mitsubishi Lancer Evolution X
@@ -18,8 +18,11 @@ Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing n
   30  D  Mazda RX-7 Spirit R
   33  D  BMW M4 GT4 Evo
   34  D  Bentley Continental GT3
-  45  D  Lamborghini Huracán Sterrato
-  46  D  Kimera Evo 37
+  44  D  Bertone Runabout
+  45  D  Ford Mustang Mach-E1400
+  46  D  Lamborghini Huracán Sterrato
+  47  D  Kimera Evo 37
+  48  D  Peugeot Inception
   58  C  Citroën DS Survolt
   66  C  Acura 2017 NSX
   76  C  Dodge Charger SRT® Hellcat Redeye Widebody
@@ -32,10 +35,13 @@ Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing n
  108  C  Mercedes-Benz AMG GT Black Series
  111  C  Lucid Air Sapphire
  119  B  Lamborghini Asterion
+ 129  B  Lamborghini Huracán STO
  130  B  Porsche 911 GT3 RS (2023)
  131  B  Arash AF8 Falcon Edition
+ 148  B  Chevrolet Corvette Grand Sport
  163  B  Toyota Supra RZ Mark IV
  165  B  BMW M Hybrid V8
+ 166  B  Lamborghini SC63
  167  B  Aston Martin DBS Superleggera
  187  B  Ferrari 12 Cilindri
  195  B  Lamborghini Revuelto
@@ -78,7 +84,7 @@ Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing n
  367  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-5, 13-17, 19-29, 31-32, 35-44, 47-57, 59-65, 67-75, 77-78, 80-81, 83, 85-86, 88-94, 96-106, 109-110, 112-118, 120-129, 132-162, 164, 166, 168-186, 188-194, 197-198, 200-210, 212-213, 215-219, 221-225, 227-235, 237, 241-243, 245-250, 252, 255-256, 261-265, 267, 270, 272-283, 286-294, 296-300, 302-306, 308-311, 313-316, 318-320, 322-329, 331-333, 335-336, 338-340, 342-344, 346-356, 358-364
+5, 13-17, 19-29, 31-32, 35-43, 49-57, 59-65, 67-75, 77-78, 80-81, 83, 85-86, 88-94, 96-106, 109-110, 112-118, 120-128, 132-147, 149-162, 164, 168-186, 188-194, 197-198, 200-210, 212-213, 215-219, 221-225, 227-235, 237, 241-243, 245-250, 252, 255-256, 261-265, 267, 270, 272-283, 286-294, 296-300, 302-306, 308-311, 313-316, 318-320, 322-329, 331-333, 335-336, 338-340, 342-344, 346-356, 358-364
 
 ── Out of range (not 1–364) ──
  367  S  Bugatti Tourbillon
@@ -86,7 +92,7 @@ Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing n
 ── Duplicates ──
 none
 
-── Without garageOrder (291) ──
+── Without garageOrder (285) ──
   S  Ajlani Drakuma  [ajlani_drakuma]
   D  Alfa Romeo Giulia GTAm  [alfa_romeo_giulia_gtam]
   B  Apex AP-0  [apex_ap_0]
@@ -116,7 +122,6 @@ none
   S  Automobili Pininfarina Battista  [automobili_pininfarina_battista]
   A  Automobili Pininfarina Battista Edizione Nino Farina  [automobili_pininfarina_battista_edizione_nino_farina]
   A  Bentley Continental GT Speed  [bentley_continental_gt_speed]
-  D  Bertone Runabout  [bertone_runabout]
   C  BMW 3.0 CSL Hommage  [bmw_30_csl_hommage]
   B  BMW M4 GT3  [bmw_m4_gt3]
   C  BMW M4 GTS  [bmw_m4_gts]
@@ -135,7 +140,6 @@ none
   B  Cadillac Cien Concept  [cadillac_cien_concept]
   C  Chevrolet Camaro ZL1 50th Edition  [chevrolet_camaro_zl1_50th_edition]
   D  Chevrolet Corvette C7.R  [chevrolet_corvette_c7r]
-  B  Chevrolet Corvette Grand Sport  [chevrolet_corvette_grand_sport]
   C  Chevrolet Corvette Stingray  [chevrolet_corvette_stingray]
   A  Citroën GT by Citroën  [citroen_gt_by_citroen]
   S  Czinger 21C  [czinger_21c]
@@ -177,7 +181,6 @@ none
   B  Ford GT MK II  [ford_gt_mk_ii]
   B  Ford GT MK IV  [ford_gt_mk_iv]
   A  Ford GT MK IV TMNT Edition  [ford_gt_mk_iv_tmnt_edition]
-  D  Ford Mustang Mach-E1400  [ford_mustang_mach_e1400]
   B  Ford Mustang RTR Spec 5 10th Anniversary  [ford_mustang_rtr_spec_5_10th_anniversary]
   S  Ford Mustang RTR Spec 5-FD  [ford_mustang_rtr_spec_5_fd]
   C  Ford Shelby GR-1  [ford_shelby_gr_1]
@@ -234,7 +237,6 @@ none
   B  Lamborghini Essenza SCV12  [lamborghini_essenza_scv12]
   C  Lamborghini Gallardo LP 560-4  [lamborghini_gallardo_lp_560_4]
   B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
-  B  Lamborghini Huracán STO  [lamborghini_huracan_sto]
   D  Lamborghini Huracán Super Trofeo Evo  [lamborghini_huracan_super_trofeo_evo]
   B  Lamborghini Invencible  [lamborghini_invencible]
   A  Lamborghini Manifesto  [lamborghini_manifesto]
@@ -243,7 +245,6 @@ none
   B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
   A  Lamborghini SC18  [lamborghini_sc18]
   A  Lamborghini SC20  [lamborghini_sc20]
-  B  Lamborghini SC63  [lamborghini_sc63]
   B  Lamborghini Sesto Elemento  [lamborghini_sesto_elemento]
   S  Lamborghini Sián FKP 37  [lamborghini_sian_fkp_37]
   B  Lamborghini Temerario  [lamborghini_temerario]
@@ -309,7 +310,6 @@ none
   A  Pagani Zonda HP Barchetta  [pagani_zonda_hp_barchetta]
   A  Pagani Zonda R  [pagani_zonda_r]
   A  Peugeot 9X8  [peugeot_9x8]
-  D  Peugeot Inception  [peugeot_inception]
   A  Peugeot Onyx  [peugeot_onyx]
   D  Peugeot SR1  [peugeot_sr1]
   C  Pininfarina H2 Speed  [pininfarina_h2_speed]

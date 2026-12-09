@@ -90,15 +90,33 @@
     "folder": "B/Bentley/D/ContinentalGt3"
   },
   {
+    "garageOrder": 44,
+    "name": "Bertone Runabout",
+    "normalizedKey": "bertone_runabout",
+    "folder": "B/Bertone/D/Runabout"
+  },
+  {
     "garageOrder": 45,
+    "name": "Ford Mustang Mach-E1400",
+    "normalizedKey": "ford_mustang_mach_e1400",
+    "folder": "F/Ford/D/MustangMachE1400"
+  },
+  {
+    "garageOrder": 46,
     "name": "Lamborghini Huracán Sterrato",
     "normalizedKey": "lamborghini_huracan_sterrato",
     "folder": "L/Lamborghini/D/HuracanSterrato"
   },
   {
-    "garageOrder": 46,
+    "garageOrder": 47,
     "name": "Kimera Evo 37",
     "normalizedKey": "kimera_evo_37",
     "folder": "K/Kimera/D/Evo37"
+  },
+  {
+    "garageOrder": 48,
+    "name": "Peugeot Inception",
+    "normalizedKey": "peugeot_inception",
+    "folder": "P/Peugeot/D/Inception"
   }
 ]
