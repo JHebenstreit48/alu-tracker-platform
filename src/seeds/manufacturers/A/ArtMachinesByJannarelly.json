@@ -1,17 +1,21 @@
 {
   "brand": "Art Machines By Jannarelly",
   "slug": "art-machines-by-jannarelly",
-  "description": "",
+  "description": "Art Machines by Jannarelly is the 2025 label of Jannarelly, a Dubai-based boutique sports car maker co-founded in 2016 by Anthony Jannarelly and Frédéric Juillot. Anthony Jannarelly was previously chief designer at W Motors, where he penned the Lykan HyperSport and Fenyr SuperSport, while Juillot brought experience in composite materials from yacht building. The company first became known for the Design-1, a lightweight retro-styled roadster.",
   "logo": "/Images/Logos/A/ArtMachinesByJannarelly/art-machines-by-jannarelly-logo.png",
-  "country": [],
-  "established": null,
-  "headquarters": "",
-  "primaryMarket": "",
+  "country": ["United Arab Emirates", "France"],
+  "established": 2025,
+  "headquarters": "Dubai, United Arab Emirates",
+  "primaryMarket": "Global (limited production)",
   "location": {
-    "lat": null,
-    "lng": null
+    "lat": 25.2048,
+    "lng": 55.2708
   },
   "resources": [
+    {
+      "text": "Bitauto Wiki - Jannarelly",
+      "url": "https://www.bitauto.hk/en/wiki/Jannarelly/"
+    },
     {
       "text": "",
       "url": ""
