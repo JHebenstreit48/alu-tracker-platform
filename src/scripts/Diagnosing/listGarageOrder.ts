@@ -3,11 +3,11 @@ import path from 'path';
 import type { GarageCar } from '@/types/scripts';
 import { findGarageCarFiles, findGarageDuplicates, findGarageGaps, readGarageCar } from '@/utils/scripts/carData';
 
-// Usage: npm run list:garage-order                 (writes garage-order.txt in the project root)
+// Usage: npm run list:garage-order                 (writes lists/garageOrder/garage-order.txt)
 //        npm run list:garage-order -- --missing    (also lists cars with no garageOrder)
-//        npm run list:garage-order -- --json       (also writes garage-order.json in the project root)
+//        npm run list:garage-order -- --json       (also writes lists/garageOrder/garage-order.json)
 const SEEDS_DIR = path.resolve(__dirname, '../../seeds/cars');
-const OUT_DIR = path.resolve(__dirname, '../../..');
+const OUT_DIR = path.resolve(__dirname, '../../../lists/garageOrder');
 const SHOW_MISSING = process.argv.includes('--missing');
 const WRITE_JSON = process.argv.includes('--json');
 
@@ -40,12 +40,13 @@ function main(): void {
     lines.push(...unnumbered.map((c) => `  ${c.carClass}  ${c.name}  [${c.key}]`));
   }
 
+  fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.writeFileSync(path.join(OUT_DIR, 'garage-order.txt'), lines.join('\n') + '\n');
   if (WRITE_JSON) {
     const json = numbered.map((c) => ({ garageOrder: c.order, class: c.carClass, name: c.name, normalizedKey: c.key, folder: c.folder }));
     fs.writeFileSync(path.join(OUT_DIR, 'garage-order.json'), JSON.stringify(json, null, 2) + '\n');
   }
-  console.log(`Wrote garage-order.txt${WRITE_JSON ? ' and garage-order.json' : ''} in the project root`);
+  console.log(`Wrote lists/garageOrder/garage-order.txt${WRITE_JSON ? ' and garage-order.json' : ''}`);
   console.log(`  ${numbered.length} numbered · ${unnumbered.length} without · ${gaps.count} gaps · ${duplicates.length} duplicates`);
 }
 
