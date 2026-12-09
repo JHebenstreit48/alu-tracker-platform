@@ -1,0 +1,20 @@
+{
+  "brand": "Renault",
+  "slug": "renault",
+  "description": "",
+  "logo": "/Images/Logos/R/Renault/renault-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

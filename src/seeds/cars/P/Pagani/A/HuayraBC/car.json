@@ -14,10 +14,18 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "name": "Soft Launch"
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 19, since the Asphalt Legends Unite Expansion Update (see Legend Store page: Credits dropdown)"
+        },
+        {
+          "area": "Shop",
+          "section": "VIP Market",
+          "name": "2 blueprints from VIP Level 8, since the Korean Spring Update (currency pending)"
         }
       ]
     },
@@ -76,18 +84,10 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 19, since the Asphalt Legends Unite Expansion Update (see Legend Store page: Credits dropdown)"
-        },
-        {
-          "area": "Shop",
-          "section": "VIP Market",
-          "name": "2 blueprints from VIP Level 8, since the Korean Spring Update (currency pending)"
+          "name": "Soft Launch"
         }
       ]
     }

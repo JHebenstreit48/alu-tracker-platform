@@ -1,0 +1,20 @@
+{
+  "brand": "Torino Design",
+  "slug": "torino-design",
+  "description": "",
+  "logo": "/Images/Logos/T/TorinoDesign/torino-design-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

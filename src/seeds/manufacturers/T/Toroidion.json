@@ -1,0 +1,20 @@
+{
+  "brand": "Toroidion",
+  "slug": "toroidion",
+  "description": "",
+  "logo": "/Images/Logos/T/Toroidion/toroidion-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}
