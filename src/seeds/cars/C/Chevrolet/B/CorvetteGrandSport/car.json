@@ -2,28 +2,98 @@
   "id": 1,
   "image": "/images/cars/C/Chevrolet/corvettegrandsport.webp",
   "class": "B",
+  "garageOrder": 148,
   "brand": "Chevrolet",
   "model": "Corvette Grand Sport",
   "normalizedKey": "chevrolet_corvette_grand_sport",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": [
+    "MEI",
+    "Community spreadsheet",
+    "Asphalt Fandom Wiki",
+    "Official patch notes",
+    "Browser AI overview",
+    "My own in-game research",
+    "A9 Garage"
+  ],
   "rarity": "Epic",
   "stars": 5,
   "country": ["United States of America"],
-  "epics": 8,
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Soft Launch (Limited-Time Shop Packs)", "Unleashed Event (September 2018)"]
+      "status": "current",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "Garage Level 13"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Classic Pack (Garage Level 13)"
+        },
+        {
+          "area": "Shop",
+          "section": "Car Sponsorship",
+          "name": "7-Day Car Sponsorship"
+        }
+      ]
     },
     {
       "status": "inactive",
-      "methods": ["Class B Cup Wednesday Packs", "Car Hunt", "Ghost Mode Gold & Platinum Packs", "2nd Anniversary Gift (July 30, 2020)"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Starway",
+          "name": "Peugeot Onyx Starway (Audi Season)",
+          "start": "2026-05-27",
+          "end": "2026-06-23"
+        },
+        {
+          "area": "Gifts",
+          "section": "Anniversary Gift",
+          "name": "2nd Anniversary Gift (30 blueprints)",
+          "start": "2020-07-30",
+          "end": "2020-07-30"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "B+",
+          "from": ["Class B Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Car Hunt"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "World Series Packs",
+          "name": "Ghost Mode Gold & Platinum Packs"
+        }
+      ]
     },
     {
-      "status": "current",
-      "methods": ["Garage Level 13 Card Packs & Legend Store", "Car Sponsorship (7 days)", "World League Triumph Rewards (Gold I)", "Starway Peugeot Onyx (Audi Season - May 27 - Jun 23)"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Soft Launch Limited-Time Packs",
+          "start": "2018-02-26"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Unleashed",
+          "start": "2018-09-14",
+          "end": "2018-09-21"
+        }
+      ]
     }
   ],
   "addedDate": "26/02/2018",
