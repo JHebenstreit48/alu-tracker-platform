@@ -2,20 +2,33 @@
   "id": 1,
   "image": "/images/cars/P/Peugeot/inception.webp",
   "class": "D",
-  "garageOrder": null,
+  "garageOrder": 48,
   "brand": "Peugeot",
   "model": "Inception",
   "normalizedKey": "peugeot_inception",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Nox Fury Patch Notes Video"],
+  "sources": ["Nox Fury Patch Notes Video", "My own in-game research", "Official patch notes"],
   "rarity": "Epic",
   "stars": 5,
   "country": ["France"],
-  "obtainableVia": [],
-  "addedDate": "",
-  "blueprints1Star": 20,
-  "blueprints2Star": 0,
+  "obtainableVia": [
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Christmas Spotlight (Shell & Snow Season)",
+          "start": "2026-12-23",
+          "end": "2027-01-21"
+        }
+      ]
+    }
+  ],
+  "addedDate": "09/12/2026",
+  "blueprints1Star": 15,
+  "blueprints2Star": 20,
   "blueprints3Star": 0,
   "blueprints4Star": 0,
   "blueprints5Star": 0
