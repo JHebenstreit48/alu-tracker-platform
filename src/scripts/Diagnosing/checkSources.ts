@@ -5,21 +5,25 @@ import * as path from "path";
 const creators = ["Nox Fury", "GamingWithAwesome", "Tune, Race, Repeat!"];
 const creatorSources = creators.map((c) => `${c} Patch Notes Video`);
 
+// Allowed for now, but listed as a reminder until the creator is known.
+const NEEDS_CREATOR = "Patch Notes video";
+
 const knownExact = [
-  "MEI",
-  "Community spreadsheet",
-  "Community research posts",
-  "Discord",
-  "Official patch notes",
-  "Official website news",
-  "My own in-game research",
-  "Asphalt Fandom Wiki",
-  "asphalt9.info",
   "A9 Garage",
   "ASEC",
-  "Gameloft newsroom",
-  "Reddit community",
+  "Asphalt Fandom Wiki",
+  "asphalt9.info",
   "Browser AI overview",
+  "Community research posts",
+  "Community spreadsheet",
+  "Discord",
+  "Gameloft newsroom",
+  "MEI",
+  "My own in-game research",
+  "Official brand site",
+  "Official patch notes",
+  "Official website news",
+  "Reddit community",
   ...creatorSources,
 ];
 
@@ -52,6 +56,7 @@ function checkSource(value: string): string | null {
 }
 
 const problems: string[] = [];
+const reminders: string[] = [];
 let checked = 0;
 
 for (const file of findCarJson(root)) {
@@ -76,10 +81,15 @@ for (const file of findCarJson(root)) {
       problems.push(`${rel}: non-string source`);
       continue;
     }
-    const issue = checkSource(s);
-    if (issue) problems.push(`${rel}: ${issue}`);
     if (seen.has(s)) problems.push(`${rel}: duplicate source "${s}"`);
     seen.add(s);
+
+    if (s === NEEDS_CREATOR) {
+      reminders.push(rel);
+      continue;
+    }
+    const issue = checkSource(s);
+    if (issue) problems.push(`${rel}: ${issue}`);
   }
 }
 
@@ -90,4 +100,9 @@ if (problems.length) {
   process.exitCode = 1;
 } else {
   console.log("All sources match the allow-list.");
+}
+
+if (reminders.length) {
+  console.log(`\nTo do: ${reminders.length} car(s) with "${NEEDS_CREATOR}" (creator not known yet):`);
+  reminders.forEach((r) => console.log("  " + r));
 }

@@ -7,10 +7,10 @@
   "normalizedKey": "tushek_ts_900_racer_pro",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": ["MEI", "Community spreadsheet", "Official brand site"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Austria",
+  "country": ["Slovenia"],
   "epics": 16,
   "obtainableVia": [],
   "added": "New Breed Rivals",
@@ -21,6 +21,5 @@
   "blueprints3Star": 29,
   "blueprints4Star": 38,
   "blueprints5Star": 54,
-  "blueprints6Star": 69,
-  "Tags": "Europe"
+  "blueprints6Star": 69
 }
