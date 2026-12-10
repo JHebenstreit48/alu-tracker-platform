@@ -48,6 +48,12 @@
     "folder": "B/Brabham/C/BT62"
   },
   {
+    "garageOrder": 101,
+    "name": "Ferrari Amalfi",
+    "normalizedKey": "ferrari_amalfi",
+    "folder": "F/Ferrari/C/Amalfi"
+  },
+  {
     "garageOrder": 107,
     "name": "Mitsubishi Lancer Evolution X Tekken Edition",
     "normalizedKey": "mitsubishi_lancer_evolution_x_tekken_edition",

@@ -54,10 +54,22 @@
     "folder": "A/AstonMartin/B/DBSSuperleggera"
   },
   {
+    "garageOrder": 172,
+    "name": "Aston Martin Valiant",
+    "normalizedKey": "aston_martin_valiant",
+    "folder": "A/AstonMartin/B/Valiant"
+  },
+  {
     "garageOrder": 187,
     "name": "Ferrari 12 Cilindri",
     "normalizedKey": "ferrari_12_cilindri",
     "folder": "F/Ferrari/B/12Cilindri"
+  },
+  {
+    "garageOrder": 193,
+    "name": "Porsche 963",
+    "normalizedKey": "porsche_963",
+    "folder": "P/Porsche/B/963"
   },
   {
     "garageOrder": 195,

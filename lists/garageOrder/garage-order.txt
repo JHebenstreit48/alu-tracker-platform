@@ -1,6 +1,6 @@
-GARAGE ORDER — generated 12/9/2026, 5:36:37 PM
-Cars in database: 364 · with garageOrder: 79 · without: 285
-Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing numbers: 286
+GARAGE ORDER — generated 12/9/2026, 6:55:25 PM
+Cars in database: 364 · with garageOrder: 85 · without: 279
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 281
 
 ── Numbered cars ──
    1  D  Mitsubishi Lancer Evolution X
@@ -31,6 +31,7 @@ Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing n
   84  C  Audi R8 Coupé V10 Performance Quattro
   87  C  Bentley Mulliner Bacalar
   95  C  Brabham BT62
+ 101  C  Ferrari Amalfi
  107  C  Mitsubishi Lancer Evolution X Tekken Edition
  108  C  Mercedes-Benz AMG GT Black Series
  111  C  Lucid Air Sapphire
@@ -43,7 +44,9 @@ Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing n
  165  B  BMW M Hybrid V8
  166  B  Lamborghini SC63
  167  B  Aston Martin DBS Superleggera
+ 172  B  Aston Martin Valiant
  187  B  Ferrari 12 Cilindri
+ 193  B  Porsche 963
  195  B  Lamborghini Revuelto
  196  B  Ares Panther
  199  B  Ginetta Akula
@@ -51,12 +54,13 @@ Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing n
  214  A  Chevrolet Corvette ZR1
  220  A  Formula E Gen 4
  226  A  Aston Martin DBS GT Zagato
+ 235  A  Bentley Batur
  236  A  Bentley Speed 8
- 238  A  Bentley Batur
  239  A  Porsche 911 GT2 RS Clubsport
  240  A  Pagani Huayra BC
  244  A  Mercedes-Benz Mercedes-AMG One
  251  A  Chevrolet Corvette Grand Sport 4th of July Edition
+ 251  A  Ford GT MK IV TMNT Edition
  253  A  FV Frangivento Asfanè
  254  A  Toyota GT-One Road Version (TS020)
  257  A  Rimac Concept_One
@@ -64,6 +68,7 @@ Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing n
  259  A  Zenvo Aurora Agil
  260  A  Ferrari 849 Testarossa
  266  A  Ferrari 499P Modificata
+ 266  A  Lamborghini Manifesto
  268  A  Mercedes-Benz Vision One-Eleven
  269  A  Automobili Pininfarina B95
  271  A  Nissan Skyline GT-R R34
@@ -81,18 +86,20 @@ Garage numbers: 1–364 · highest used: 367 ⚠️ above car count · missing n
  341  S  SSC Tuatara
  345  S  TVR Cerbera Speed 12
  357  S  Ferrante Design Elytron
- 367  S  Bugatti Tourbillon
+ 362  S  Koenigsegg Sadair's Spear
+ 364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-5, 13-17, 19-29, 31-32, 35-43, 49-57, 59-65, 67-75, 77-78, 80-81, 83, 85-86, 88-94, 96-106, 109-110, 112-118, 120-128, 132-147, 149-162, 164, 168-186, 188-194, 197-198, 200-210, 212-213, 215-219, 221-225, 227-235, 237, 241-243, 245-250, 252, 255-256, 261-265, 267, 270, 272-283, 286-294, 296-300, 302-306, 308-311, 313-316, 318-320, 322-329, 331-333, 335-336, 338-340, 342-344, 346-356, 358-364
+5, 13-17, 19-29, 31-32, 35-43, 49-57, 59-65, 67-75, 77-78, 80-81, 83, 85-86, 88-94, 96-100, 102-106, 109-110, 112-118, 120-128, 132-147, 149-162, 164, 168-171, 173-186, 188-192, 194, 197-198, 200-210, 212-213, 215-219, 221-225, 227-234, 237-238, 241-243, 245-250, 252, 255-256, 261-265, 267, 270, 272-283, 286-294, 296-300, 302-306, 308-311, 313-316, 318-320, 322-329, 331-333, 335-336, 338-340, 342-344, 346-356, 358-361, 363
 
 ── Out of range (not 1–364) ──
- 367  S  Bugatti Tourbillon
-
-── Duplicates ──
 none
 
-── Without garageOrder (285) ──
+── Duplicates ──
+251: Chevrolet Corvette Grand Sport 4th of July Edition · Ford GT MK IV TMNT Edition
+266: Ferrari 499P Modificata · Lamborghini Manifesto
+
+── Without garageOrder (279) ──
   S  Ajlani Drakuma  [ajlani_drakuma]
   D  Alfa Romeo Giulia GTAm  [alfa_romeo_giulia_gtam]
   B  Apex AP-0  [apex_ap_0]
@@ -110,7 +117,6 @@ none
   C  Aston Martin DBS 770 Ultimate  [aston_martin_dbs_770_ultimate]
   B  Aston Martin One-77  [aston_martin_one_77]
   C  Aston Martin V12 Speedster  [aston_martin_v12_speedster]
-  B  Aston Martin Valiant  [aston_martin_valiant]
   S  Aston Martin Valkyrie  [aston_martin_valkyrie]
   B  Aston Martin Valour  [aston_martin_valour]
   B  Aston Martin Vantage GT12  [aston_martin_vantage_gt12]
@@ -160,7 +166,6 @@ none
   B  Ferrari 488 GTB  [ferrari_488_gtb]
   C  Ferrari 599XX Evo  [ferrari_599xx_evo]
   A  Ferrari 812 Superfast  [ferrari_812_superfast]
-  C  Ferrari Amalfi  [ferrari_amalfi]
   C  Ferrari Daytona SP3  [ferrari_daytona_sp3]
   B  Ferrari Enzo Ferrari  [ferrari_enzo_ferrari]
   B  Ferrari F12 Berlinetta  [ferrari_f12_berlinetta]
@@ -180,7 +185,6 @@ none
   A  Ford GT Frankie Edition  [ford_gt_frankie_edition]
   B  Ford GT MK II  [ford_gt_mk_ii]
   B  Ford GT MK IV  [ford_gt_mk_iv]
-  A  Ford GT MK IV TMNT Edition  [ford_gt_mk_iv_tmnt_edition]
   B  Ford Mustang RTR Spec 5 10th Anniversary  [ford_mustang_rtr_spec_5_10th_anniversary]
   S  Ford Mustang RTR Spec 5-FD  [ford_mustang_rtr_spec_5_fd]
   C  Ford Shelby GR-1  [ford_shelby_gr_1]
@@ -224,7 +228,6 @@ none
   S  Koenigsegg Jesko Absolut  [koenigsegg_jesko_absolut]
   S  Koenigsegg One:1  [koenigsegg_one1]
   S  Koenigsegg Regera  [koenigsegg_regera]
-  S  Koenigsegg Sadair's Spear  [koenigsegg_sadairs_spear]
   S  Lamborghini Autentica  [lamborghini_autentica]
   A  Lamborghini Aventador J  [lamborghini_aventador_j]
   A  Lamborghini Aventador SV Coupé  [lamborghini_aventador_sv_coupe]
@@ -239,7 +242,6 @@ none
   B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
   D  Lamborghini Huracán Super Trofeo Evo  [lamborghini_huracan_super_trofeo_evo]
   B  Lamborghini Invencible  [lamborghini_invencible]
-  A  Lamborghini Manifesto  [lamborghini_manifesto]
   C  Lamborghini Miura Concept  [lamborghini_miura_concept]
   B  Lamborghini Murciélago LP 640 Roadster  [lamborghini_murcielago_lp_640_roadster]
   B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
@@ -331,7 +333,6 @@ none
   A  Porsche 919 Street  [porsche_919_street]
   A  Porsche 935 (2019)  [porsche_935_2019]
   A  Porsche 935 Dragonforce Edition  [porsche_935_dragonforce_edition]
-  B  Porsche 963  [porsche_963]
   C  Porsche Boxster 25th  [porsche_boxster_25th]
   B  Porsche Carrera GT  [porsche_carrera_gt]
   C  Porsche Mission R  [porsche_mission_r]

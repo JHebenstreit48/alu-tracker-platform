@@ -24,16 +24,16 @@
     "folder": "A/AstonMartin/A/DBSGTZagato"
   },
   {
+    "garageOrder": 235,
+    "name": "Bentley Batur",
+    "normalizedKey": "bentley_batur",
+    "folder": "B/Bentley/A/Batur"
+  },
+  {
     "garageOrder": 236,
     "name": "Bentley Speed 8",
     "normalizedKey": "bentley_speed_8",
     "folder": "B/Bentley/A/Speed8"
-  },
-  {
-    "garageOrder": 238,
-    "name": "Bentley Batur",
-    "normalizedKey": "bentley_batur",
-    "folder": "B/Bentley/A/Batur"
   },
   {
     "garageOrder": 239,
@@ -58,6 +58,12 @@
     "name": "Chevrolet Corvette Grand Sport 4th of July Edition",
     "normalizedKey": "chevrolet_corvette_grand_sport_4th_of_july_edition",
     "folder": "C/Chevrolet/A/CorvetteGrandSport4thOfJulyEdition"
+  },
+  {
+    "garageOrder": 251,
+    "name": "Ford GT MK IV TMNT Edition",
+    "normalizedKey": "ford_gt_mk_iv_tmnt_edition",
+    "folder": "F/Ford/A/GtMkIVTMNTEdition"
   },
   {
     "garageOrder": 253,
@@ -100,6 +106,12 @@
     "name": "Ferrari 499P Modificata",
     "normalizedKey": "ferrari_499p_modificata",
     "folder": "F/Ferrari/A/499PModificata"
+  },
+  {
+    "garageOrder": 266,
+    "name": "Lamborghini Manifesto",
+    "normalizedKey": "lamborghini_manifesto",
+    "folder": "L/Lamborghini/A/Manifesto"
   },
   {
     "garageOrder": 268,

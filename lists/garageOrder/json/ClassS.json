@@ -84,7 +84,13 @@
     "folder": "F/FerranteDesign/S/Elytron"
   },
   {
-    "garageOrder": 367,
+    "garageOrder": 362,
+    "name": "Koenigsegg Sadair's Spear",
+    "normalizedKey": "koenigsegg_sadairs_spear",
+    "folder": "K/Koenigsegg/S/SadairsSpear"
+  },
+  {
+    "garageOrder": 364,
     "name": "Bugatti Tourbillon",
     "normalizedKey": "bugatti_tourbillon",
     "folder": "B/Bugatti/S/Tourbillon"
