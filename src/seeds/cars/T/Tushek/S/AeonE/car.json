@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/T/Tushek/aeone.webp",
   "class": "S",
+  "garageOrder": 351,
   "brand": "Tushek",
   "model": "Aeon E",
   "normalizedKey": "tushek_aeon_e",
