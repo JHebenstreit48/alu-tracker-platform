@@ -24,6 +24,25 @@
           "end": "2027-01-21"
         }
       ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Legend Pass",
+          "section": "Ultimate Pass",
+          "name": "Shell & Snow Season (Tier 3 - 8 blueprints)",
+          "start": "2026-12-10",
+          "end": "2027-01-07"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Season Pass",
+          "name": "Shell & Snow Season Free Pass (Tier 3 - 1 blueprint)",
+          "start": "2026-12-10",
+          "end": "2027-01-07"
+        }
+      ]
     }
   ],
   "addedDate": "09/12/2026",
