@@ -2,20 +2,33 @@
   "id": 4,
   "image": "/images/cars/F/Ford/gtmkivtmntedition.webp",
   "class": "A",
-  "garageOrder": null,
+  "garageOrder": 251,
   "brand": "Ford",
   "model": "GT MK IV TMNT Edition",
   "normalizedKey": "ford_gt_mk_iv_tmnt_edition",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Nox Fury Patch Notes Video"],
+  "sources": ["Nox Fury Patch Notes Video", "Official patch notes", "My own in-game research"],
   "rarity": "Epic",
   "stars": 6,
   "country": ["United States of America"],
-  "obtainableVia": [],
-  "addedDate": "",
-  "blueprints1Star": 35,
-  "blueprints2Star": 0,
+  "obtainableVia": [
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Teenage Mutant Ninja Turtles Spotlight (Shell & Snow Season - main car)",
+          "start": "2026-12-10",
+          "end": "2027-01-07"
+        }
+      ]
+    }
+  ],
+  "addedDate": "09/12/2026",
+  "blueprints1Star": 30,
+  "blueprints2Star": 35,
   "blueprints3Star": 0,
   "blueprints4Star": 0,
   "blueprints5Star": 0,

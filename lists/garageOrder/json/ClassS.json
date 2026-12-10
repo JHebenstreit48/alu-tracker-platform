@@ -1,0 +1,98 @@
+[
+  {
+    "garageOrder": 284,
+    "name": "Chrysler ME 412",
+    "normalizedKey": "chrysler_me_412",
+    "folder": "C/Chrysler/S/me412"
+  },
+  {
+    "garageOrder": 285,
+    "name": "Hennessey Venom GT",
+    "normalizedKey": "hennessey_venom_gt",
+    "folder": "H/Hennessey/S/VenomGT"
+  },
+  {
+    "garageOrder": 295,
+    "name": "Audi R18 e-tron quattro 2012",
+    "normalizedKey": "audi_r18_e_tron_quattro_2012",
+    "folder": "A/Audi/S/R18EtronQuattro2012"
+  },
+  {
+    "garageOrder": 301,
+    "name": "Nilu27 Nilu",
+    "normalizedKey": "nilu27_nilu",
+    "folder": "N/Nilu27/S/Nilu"
+  },
+  {
+    "garageOrder": 307,
+    "name": "Faraday Future FFZERO1",
+    "normalizedKey": "faraday_future_ffzero1",
+    "folder": "F/FaradayFuture/S/FFZero1"
+  },
+  {
+    "garageOrder": 312,
+    "name": "Ferrari F80",
+    "normalizedKey": "ferrari_f80",
+    "folder": "F/Ferrari/S/F80"
+  },
+  {
+    "garageOrder": 317,
+    "name": "Torino Design Super Sport",
+    "normalizedKey": "torino_design_super_sport",
+    "folder": "T/TorinoDesign/S/SuperSport"
+  },
+  {
+    "garageOrder": 321,
+    "name": "Aston Martin Valkyrie AMR Pro",
+    "normalizedKey": "aston_martin_valkyrie_amr_pro",
+    "folder": "A/AstonMartin/S/ValkyrieAMRPro"
+  },
+  {
+    "garageOrder": 330,
+    "name": "Rimac Nevera Time Attack",
+    "normalizedKey": "rimac_nevera_time_attack",
+    "folder": "R/Rimac/S/NeveraTimeAttack"
+  },
+  {
+    "garageOrder": 334,
+    "name": "Aspark Owl",
+    "normalizedKey": "aspark_owl",
+    "folder": "A/Aspark/S/Owl"
+  },
+  {
+    "garageOrder": 337,
+    "name": "Audi R8 LMP1 2000",
+    "normalizedKey": "audi_r8_lmp1_2000",
+    "folder": "A/Audi/S/R8LMP12000"
+  },
+  {
+    "garageOrder": 341,
+    "name": "SSC Tuatara",
+    "normalizedKey": "ssc_tuatara",
+    "folder": "S/SSC/S/Tuatara"
+  },
+  {
+    "garageOrder": 345,
+    "name": "TVR Cerbera Speed 12",
+    "normalizedKey": "tvr_cerbera_speed_12",
+    "folder": "T/TVR/S/CerberaSpeed12"
+  },
+  {
+    "garageOrder": 357,
+    "name": "Ferrante Design Elytron",
+    "normalizedKey": "ferrante_design_elytron",
+    "folder": "F/FerranteDesign/S/Elytron"
+  },
+  {
+    "garageOrder": 362,
+    "name": "Koenigsegg Sadair's Spear",
+    "normalizedKey": "koenigsegg_sadairs_spear",
+    "folder": "K/Koenigsegg/S/SadairsSpear"
+  },
+  {
+    "garageOrder": 364,
+    "name": "Bugatti Tourbillon",
+    "normalizedKey": "bugatti_tourbillon",
+    "folder": "B/Bugatti/S/Tourbillon"
+  }
+]

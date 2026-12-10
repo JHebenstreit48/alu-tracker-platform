@@ -1,0 +1,20 @@
+{
+  "brand": "FV Frangivento",
+  "slug": "fv-frangivento",
+  "description": "FV Frangivento is a small Turin-based Italian maker of bespoke hybrid and electric hypercars, founded by designer Giorgio Pirolo and entrepreneur Paolo Mancini. Its name means 'windbreaker' in Italian, and its best-known models are the Asfanè and the Sorpasso.",
+  "logo": "/Images/Logos/F/FVFrangivento/fv-frangivento-logo.png",
+  "country": ["Italy"],
+  "established": 2016,
+  "headquarters": "Turin, Italy",
+  "primaryMarket": "Global (limited production)",
+  "location": {
+    "lat": 45.0703,
+    "lng": 7.6869
+  },
+  "resources": [
+    {
+      "text": "FV Frangivento - Supercars.net",
+      "url": "https://supercars.net/blog/category/brand/fv-frangivento"
+    }
+  ]
+}

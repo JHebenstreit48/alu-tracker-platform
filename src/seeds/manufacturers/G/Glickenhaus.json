@@ -1,0 +1,20 @@
+{
+  "brand": "Glickenhaus",
+  "slug": "glickenhaus",
+  "description": "Scuderia Cameron Glickenhaus (SCG) is an American boutique maker of road and race cars founded by film producer and collector James Glickenhaus. It's known for the SCG 003 and 004, the off-road SCG Boot, and its 007 Le Mans Hypercar.",
+  "logo": "/Images/Logos/G/Glickenhaus/glickenhaus-logo.png",
+  "country": ["United States"],
+  "established": 2004,
+  "headquarters": "Sleepy Hollow, New York, United States",
+  "primaryMarket": "Global (limited production)",
+  "location": {
+    "lat": 41.091,
+    "lng": -73.861
+  },
+  "resources": [
+    {
+      "text": "Scuderia Cameron Glickenhaus - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Scuderia_Cameron_Glickenhaus"
+    }
+  ]
+}

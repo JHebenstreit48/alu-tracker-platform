@@ -1,0 +1,20 @@
+{
+  "brand": "Puritalia",
+  "slug": "puritalia",
+  "description": "",
+  "logo": "/Images/Logos/P/Puritalia/puritalia-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

@@ -15,18 +15,6 @@
   "country": ["Germany"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Mercedes-AMG GT Black Series (City of Lights Update - blueprints and key)",
-          "start": "2023-03-13",
-          "end": "2023-03-29"
-        }
-      ]
-    },
-    {
       "status": "inactive",
       "methods": [
         {
@@ -34,7 +22,7 @@
           "section": "Special Event",
           "name": "FV Frangivento Asfanè (West to East & Eurobloom Update - key in Stage 8 once fully starred)",
           "start": "2024-04-10",
-          "end": "2024-04-23"
+          "end": "2024-04-24"
         },
         {
           "area": "Special Events",
@@ -87,6 +75,18 @@
           "name": "Grand Prix rerun (Touge Masters Update)",
           "start": "2026-07-28",
           "end": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Mercedes-AMG GT Black Series (City of Lights Update - blueprints and key)",
+          "start": "2023-03-13",
+          "end": "2023-03-29"
         }
       ]
     }

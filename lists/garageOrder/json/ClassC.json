@@ -1,0 +1,74 @@
+[
+  {
+    "garageOrder": 58,
+    "name": "Citroën DS Survolt",
+    "normalizedKey": "citroen_ds_survolt",
+    "folder": "C/Citroën/C/DSSurvolt"
+  },
+  {
+    "garageOrder": 66,
+    "name": "Acura 2017 NSX",
+    "normalizedKey": "acura_2017_nsx",
+    "folder": "A/Acura/C/NSX2017"
+  },
+  {
+    "garageOrder": 76,
+    "name": "Dodge Charger SRT® Hellcat Redeye Widebody",
+    "normalizedKey": "dodge_charger_srt_hellcat_redeye_widebody",
+    "folder": "D/Dodge/C/ChargerSRTHellcatRedeyeWidebody"
+  },
+  {
+    "garageOrder": 79,
+    "name": "Praga Bohema",
+    "normalizedKey": "praga_bohema",
+    "folder": "P/Praga/C/Bohema"
+  },
+  {
+    "garageOrder": 82,
+    "name": "Acura NSX GT3 Evo",
+    "normalizedKey": "acura_nsx_gt3_evo",
+    "folder": "A/Acura/C/NSXGT3Evo"
+  },
+  {
+    "garageOrder": 84,
+    "name": "Audi R8 Coupé V10 Performance Quattro",
+    "normalizedKey": "audi_r8_coupe_v10_performance_quattro",
+    "folder": "A/Audi/C/R8CoupeV10PerformanceQuattro"
+  },
+  {
+    "garageOrder": 87,
+    "name": "Bentley Mulliner Bacalar",
+    "normalizedKey": "bentley_mulliner_bacalar",
+    "folder": "B/Bentley/C/MullinerBacalar"
+  },
+  {
+    "garageOrder": 95,
+    "name": "Brabham BT62",
+    "normalizedKey": "brabham_bt62",
+    "folder": "B/Brabham/C/BT62"
+  },
+  {
+    "garageOrder": 101,
+    "name": "Ferrari Amalfi",
+    "normalizedKey": "ferrari_amalfi",
+    "folder": "F/Ferrari/C/Amalfi"
+  },
+  {
+    "garageOrder": 107,
+    "name": "Mitsubishi Lancer Evolution X Tekken Edition",
+    "normalizedKey": "mitsubishi_lancer_evolution_x_tekken_edition",
+    "folder": "M/Mitsubishi/C/LancerEvolutionXTekkenEdition"
+  },
+  {
+    "garageOrder": 108,
+    "name": "Mercedes-Benz AMG GT Black Series",
+    "normalizedKey": "mercedes_benz_amg_gt_black_series",
+    "folder": "M/MercedesBenz/C/AmgGtBlackSeries"
+  },
+  {
+    "garageOrder": 111,
+    "name": "Lucid Air Sapphire",
+    "normalizedKey": "lucid_air_sapphire",
+    "folder": "L/Lucid/C/AirSapphire"
+  }
+]

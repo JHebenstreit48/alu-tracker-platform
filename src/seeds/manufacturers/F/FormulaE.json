@@ -1,0 +1,20 @@
+{
+  "brand": "Formula E",
+  "slug": "formula-e",
+  "description": "Formula E is the FIA's all-electric single-seater racing championship, racing mainly on city street circuits around the world. Founded by Alejandro Agag, it held its first season in 2014 and serves as a testbed for manufacturers' electric vehicle technology.",
+  "logo": "/Images/Logos/F/FormulaE/formula-e-logo.png",
+  "country": ["United Kingdom"],
+  "established": 2012,
+  "headquarters": "London, England",
+  "primaryMarket": "Global",
+  "location": {
+    "lat": 51.4927,
+    "lng": -0.224
+  },
+  "resources": [
+    {
+      "text": "Formula E Holdings - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Formula_E_Holdings"
+    }
+  ]
+}

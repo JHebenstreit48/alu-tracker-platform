@@ -2,48 +2,23 @@
   "id": 1,
   "image": "/images/cars/V/Vision/1789.webp",
   "class": "S",
+  "garageOrder": 294,
   "brand": "Vision",
   "model": "1789",
   "normalizedKey": "vision_1789",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet"],
+  "sources": [
+    "MEI",
+    "Asphalt Fandom Wiki",
+    "Official patch notes",
+    "My own in-game research",
+    "Community spreadsheet"
+  ],
   "rarity": "Epic",
   "stars": 6,
   "country": ["France"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Multiplayer",
-          "section": "Daily Multiplayer",
-          "name": "Daily Multiplayer 2 (New Breed Rivals Update)"
-        },
-        {
-          "area": "Career",
-          "section": "Campaign",
-          "name": "New Breed Rivals season (3 blueprints)"
-        },
-        {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "New Breed Rivals (1 free, 5 via in-app purchase)"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Special Hunt",
-          "name": "Audi Season Update",
-          "start": "2026-06-15",
-          "end": "2026-06-30"
-        }
-      ]
-    },
     {
       "status": "current",
       "methods": [
@@ -64,6 +39,50 @@
           "section": "Legend Store",
           "currency": "Credits",
           "name": "From Garage Level 37 (see Legend Store page: Credits dropdown)"
+        }
+      ]
+    },
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Star Hunt",
+          "name": "Vision 1789 Star Hunt (Shell & Snow Season)",
+          "start": "2027-01-01",
+          "end": "2027-01-12"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Hunt",
+          "name": "Audi Season Update",
+          "start": "2026-06-15",
+          "end": "2026-06-30"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Multiplayer",
+          "section": "Daily Multiplayer",
+          "name": "Daily Multiplayer 2 (New Breed Rivals Update)"
+        },
+        {
+          "area": "Career",
+          "section": "Campaign",
+          "name": "New Breed Rivals season (3 blueprints)"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "New Breed Rivals (1 free, 5 via in-app purchase)"
         }
       ]
     }

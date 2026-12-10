@@ -2,20 +2,72 @@
   "id": 2,
   "image": "/images/cars/F/Ford/mustangmache1400.webp",
   "class": "D",
+  "garageOrder": 45,
   "brand": "Ford",
   "model": "Mustang Mach-E1400",
   "normalizedKey": "ford_mustang_mach_e1400",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": [
+    "MEI",
+    "Community spreadsheet",
+    "Asphalt Fandom Wiki",
+    "A9 Garage"
+  ],
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
   "country": ["United States of America"],
-  "epics": 8,
-  "obtainableVia": ["Key Hunt"],
-  "added": "New Tech Reloaded",
-  "addedWith": "Key Hunt",
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Automobili Pininfarina B95 Special Event (Stage 2: key, Epic Import Part, up to 5 blueprints)",
+          "start": "2025-11-13",
+          "end": "2025-11-26"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Season Pass",
+          "name": "2025 Black Friday Season (key at Tier 1)",
+          "start": "2025-11-13",
+          "end": "2025-12-11"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "World League",
+          "name": "Triumph reward card packs (blueprints) and Epic Import Parts Pack",
+          "start": "2025-02-05",
+          "end": "2025-08-20"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "Season Series",
+          "name": "Bronze, Silver & Gold Card Packs",
+          "start": "2025-02-05"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Key Hunt reruns"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Key Hunt (key at 00:48.500 in Start once fully starred; Epic Import Parts in Riot)",
+          "start": "2023-09-26"
+        }
+      ]
+    }
+  ],
   "addedDate": "25/09/2023",
   "blueprints1Star": 0,
   "blueprints2Star": 22,

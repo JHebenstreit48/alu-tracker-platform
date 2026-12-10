@@ -1,0 +1,20 @@
+{
+  "brand": "Audi",
+  "slug": "audi",
+  "description": "Audi is a German premium automaker founded by August Horch and part of the Volkswagen Group. Known for its quattro all-wheel drive, Le Mans success and the R8 supercar, Audi builds everything from compact cars to high-performance RS models.",
+  "logo": "/Images/Logos/A/Audi/audi-logo.png",
+  "country": ["Germany"],
+  "established": 1909,
+  "headquarters": "Ingolstadt, Bavaria, Germany",
+  "primaryMarket": "Global",
+  "location": {
+    "lat": 48.7835,
+    "lng": 11.4106
+  },
+  "resources": [
+    {
+      "text": "Audi - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Audi"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "brand": "Sin",
+  "slug": "sin",
+  "description": "",
+  "logo": "/Images/Logos/S/Sin/sin-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

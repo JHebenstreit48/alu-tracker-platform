@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/Z/Zenvo/auroratur.webp",
   "class": "S",
+  "garageOrder": 350,
   "brand": "Zenvo",
   "model": "Aurora Tur",
   "normalizedKey": "zenvo_aurora_tur",

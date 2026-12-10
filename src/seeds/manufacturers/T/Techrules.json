@@ -1,0 +1,20 @@
+{
+  "brand": "Techrules",
+  "slug": "techrules",
+  "description": "",
+  "logo": "/Images/Logos/T/Techrules/techrules-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

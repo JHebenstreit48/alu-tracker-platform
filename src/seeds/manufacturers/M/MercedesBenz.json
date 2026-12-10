@@ -1,0 +1,20 @@
+{
+  "brand": "Mercedes-Benz",
+  "slug": "mercedes-benz",
+  "description": "",
+  "logo": "/Images/Logos/M/MercedesBenz/mercedes-benz-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

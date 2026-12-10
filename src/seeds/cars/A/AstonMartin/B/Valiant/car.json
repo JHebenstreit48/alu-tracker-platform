@@ -2,15 +2,16 @@
   "id": 7,
   "image": "/images/cars/A/AstonMartin/valiant.webp",
   "class": "B",
-  "garageOrder": null,
+  "garageOrder": 172,
   "brand": "Aston Martin",
   "model": "Valiant",
   "normalizedKey": "aston_martin_valiant",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Nox Fury Patch Notes Video"],
+  "sources": ["Nox Fury Patch Notes Video", "Official patch notes", "My own in-game research"],
   "rarity": "Epic",
   "stars": 5,
+  "keyCar": true,
   "country": ["United Kingdom"],
   "obtainableVia": [
     {
@@ -19,7 +20,7 @@
         {
           "area": "Special Events",
           "section": "Grand Prix",
-          "name": "Aston Martin Valiant Grand Prix (Shell and Snow Season)",
+          "name": "Aston Martin Valiant Grand Prix (Shell & Snow Season)",
           "start": "2026-12-28",
           "end": "2027-01-14"
         }
@@ -27,8 +28,8 @@
     }
   ],
   "addedDate": "09/12/2026",
-  "blueprints1Star": 35,
-  "blueprints2Star": 0,
+  "blueprints1Star": 0,
+  "blueprints2Star": 35,
   "blueprints3Star": 0,
   "blueprints4Star": 0,
   "blueprints5Star": 0

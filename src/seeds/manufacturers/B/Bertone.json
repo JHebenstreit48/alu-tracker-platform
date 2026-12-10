@@ -1,0 +1,20 @@
+{
+  "brand": "Bertone",
+  "slug": "bertone",
+  "description": "Bertone is a legendary Italian coachbuilder and design house behind icons like the Lamborghini Countach, Miura and Lancia Stratos. After closing in 2014, the brand was revived by Mauro and Jean-Franck Ricci, who launched the limited-run GB110 hypercar to mark its 110th anniversary.",
+  "logo": "/Images/Logos/B/Bertone/bertone-logo.png",
+  "country": ["Italy"],
+  "established": 1912,
+  "headquarters": "Milan, Italy",
+  "primaryMarket": "Global (limited production)",
+  "location": {
+    "lat": 45.4642,
+    "lng": 9.19
+  },
+  "resources": [
+    {
+      "text": "Bertone - A Journey",
+      "url": "https://bertone.it/storia"
+    }
+  ]
+}

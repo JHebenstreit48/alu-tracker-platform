@@ -1,0 +1,92 @@
+[
+  {
+    "garageOrder": 119,
+    "name": "Lamborghini Asterion",
+    "normalizedKey": "lamborghini_asterion",
+    "folder": "L/Lamborghini/B/Asterion"
+  },
+  {
+    "garageOrder": 129,
+    "name": "Lamborghini Huracán STO",
+    "normalizedKey": "lamborghini_huracan_sto",
+    "folder": "L/Lamborghini/B/HuracanSTO"
+  },
+  {
+    "garageOrder": 130,
+    "name": "Porsche 911 GT3 RS (2023)",
+    "normalizedKey": "porsche_911_gt3_rs_2023",
+    "folder": "P/Porsche/B/911GT3RS2023"
+  },
+  {
+    "garageOrder": 131,
+    "name": "Arash AF8 Falcon Edition",
+    "normalizedKey": "arash_af8_falcon_edition",
+    "folder": "A/Arash/B/AF8FalconEdition"
+  },
+  {
+    "garageOrder": 148,
+    "name": "Chevrolet Corvette Grand Sport",
+    "normalizedKey": "chevrolet_corvette_grand_sport",
+    "folder": "C/Chevrolet/B/CorvetteGrandSport"
+  },
+  {
+    "garageOrder": 163,
+    "name": "Toyota Supra RZ Mark IV",
+    "normalizedKey": "toyota_supra_rz_mark_iv",
+    "folder": "T/Toyota/B/SupraRZMarkIV"
+  },
+  {
+    "garageOrder": 165,
+    "name": "BMW M Hybrid V8",
+    "normalizedKey": "bmw_m_hybrid_v8",
+    "folder": "B/BMW/B/MHybridV8"
+  },
+  {
+    "garageOrder": 166,
+    "name": "Lamborghini SC63",
+    "normalizedKey": "lamborghini_sc63",
+    "folder": "L/Lamborghini/B/SC63"
+  },
+  {
+    "garageOrder": 167,
+    "name": "Aston Martin DBS Superleggera",
+    "normalizedKey": "aston_martin_dbs_superleggera",
+    "folder": "A/AstonMartin/B/DBSSuperleggera"
+  },
+  {
+    "garageOrder": 172,
+    "name": "Aston Martin Valiant",
+    "normalizedKey": "aston_martin_valiant",
+    "folder": "A/AstonMartin/B/Valiant"
+  },
+  {
+    "garageOrder": 187,
+    "name": "Ferrari 12 Cilindri",
+    "normalizedKey": "ferrari_12_cilindri",
+    "folder": "F/Ferrari/B/12Cilindri"
+  },
+  {
+    "garageOrder": 193,
+    "name": "Porsche 963",
+    "normalizedKey": "porsche_963",
+    "folder": "P/Porsche/B/963"
+  },
+  {
+    "garageOrder": 195,
+    "name": "Lamborghini Revuelto",
+    "normalizedKey": "lamborghini_revuelto",
+    "folder": "L/Lamborghini/B/Revuelto"
+  },
+  {
+    "garageOrder": 196,
+    "name": "Ares Panther",
+    "normalizedKey": "ares_panther",
+    "folder": "A/Ares/B/Panther"
+  },
+  {
+    "garageOrder": 199,
+    "name": "Ginetta Akula",
+    "normalizedKey": "ginetta_akula",
+    "folder": "G/Ginetta/B/Akula"
+  }
+]

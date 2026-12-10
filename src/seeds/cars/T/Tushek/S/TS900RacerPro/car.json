@@ -2,25 +2,103 @@
   "id": 1,
   "image": "/images/cars/T/Tushek/ts900racerpro.webp",
   "class": "S",
+  "garageOrder": 321,
   "brand": "Tushek",
   "model": "TS 900 Racer Pro",
   "normalizedKey": "tushek_ts_900_racer_pro",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": [
+    "Asphalt Fandom Wiki",
+    "MEI",
+    "Community spreadsheet",
+    "Official brand site"
+  ],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Austria",
-  "epics": 16,
-  "obtainableVia": [],
-  "added": "New Breed Rivals",
-  "addedWith": "Store",
+  "country": ["Slovenia"],
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Gauntlet",
+          "name": "Gauntlet Market (Division V, from the Korean Spring Update; check after the Shell & Snow Gauntlet revamp)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Tushek TS 900 Racer Pro Special Event rerun (Touge Masters Update)",
+          "start": "2026-08-03",
+          "end": "2026-08-18"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Chiron Pur Sport Special Event (Asphalt Legends Unite Expansion Update - support car)",
+          "start": "2024-08-14",
+          "end": "2024-09-10"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "W Motors Lykan HyperSport Neon Edition Special Event (Italian Revolution Update - support car)",
+          "start": "2024-02-21",
+          "end": "2024-03-06"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "De Tomaso P72 Special Event (Wanderlust and Fifth Anniversary Season Update - support car)",
+          "start": "2023-06-29",
+          "end": "2023-07-27"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 6: Rising from the Ashes (25 blueprints at 671,000 Syndicate Points, dates pending)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate: Undercover Ops (25 blueprints at 675,000 Syndicate Points, dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Daily Event",
+          "name": "Tushek Pro Race Event (Around the World Update - 1 free blueprint, dates pending)"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Tushek TS 900 Racer Pro Special Event (New Breed Rivals Update - blueprints and Epic Import Parts from stages, Epic Import Parts from the leaderboard)",
+          "start": "2022-05-12",
+          "end": "2022-06-02"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Limited-Time Bundle Packs (New Breed Rivals Update, dates pending)"
+        }
+      ]
+    }
+  ],
   "addedDate": "04/04/2022",
   "blueprints1Star": 85,
   "blueprints2Star": 25,
   "blueprints3Star": 29,
   "blueprints4Star": 38,
   "blueprints5Star": 54,
-  "blueprints6Star": 69,
-  "Tags": "Europe"
+  "blueprints6Star": 69
 }

@@ -1,0 +1,20 @@
+{
+  "brand": "Ultima",
+  "slug": "ultima",
+  "description": "",
+  "logo": "/Images/Logos/U/Ultima/ultima-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "brand": "Nissan",
+  "slug": "nissan",
+  "description": "",
+  "logo": "/Images/Logos/N/Nissan/nissan-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

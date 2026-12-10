@@ -4,12 +4,12 @@ export type SeedBrand = {
   description?: string;
   logo?: string;
   country?: string[] | string;
-  established?: number | string;
+  established?: number | string | null;
   headquarters?: string;
   primaryMarket?: string;
   location?: {
-    lat?: number;
-    lng?: number;
+    lat?: number | null;
+    lng?: number | null;
   };
   resources?: {
     text: string;
@@ -24,13 +24,13 @@ export type BrandDoc = {
   description: string;
   logo: string;
   country: string[];
-  established: number;
+  established: number | null;
   headquarters?: string;
   primaryMarket?: string;
   location: {
     lat: number;
     lng: number;
-  };
+  } | null;
   resources?: {
     text: string;
     url: string;

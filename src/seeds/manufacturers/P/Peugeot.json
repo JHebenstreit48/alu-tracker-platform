@@ -1,0 +1,20 @@
+{
+  "brand": "Peugeot",
+  "slug": "peugeot",
+  "description": "",
+  "logo": "/Images/Logos/P/Peugeot/peugeot-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

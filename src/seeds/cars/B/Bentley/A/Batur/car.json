@@ -2,25 +2,50 @@
   "id": 1,
   "image": "/images/cars/B/Bentley/batur.webp",
   "class": "A",
-  "garageOrder": 238,
+  "garageOrder": 235,
   "brand": "Bentley",
   "model": "Batur",
   "normalizedKey": "bentley_batur",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Asphalt Fandom Wiki", "Official patch notes", "My own in-game research", "Community spreadsheet", "A9 Garage"],
+  "sources": [
+    "Asphalt Fandom Wiki",
+    "Official patch notes",
+    "My own in-game research",
+    "Community spreadsheet",
+    "A9 Garage"
+  ],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
   "country": ["United Kingdom"],
   "obtainableVia": [
     {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Seasonal Revving",
+          "name": "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Ferrari F80, Ferrari 849 Testarossa and Bugatti Tourbillon; role and blueprint count to confirm)",
+          "start": "2026-12-10",
+          "end": "2027-01-07"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Festive Countdown TLE (Shell & Snow Season)",
+          "start": "2026-12-24",
+          "end": "2026-12-27"
+        }
+      ]
+    },
+    {
       "status": "original",
       "methods": [
         {
           "area": "Special Events",
           "section": "Blackcrest",
-          "name": "Support car - key at 5 cleared Decoder panels, plus blueprints in Decoder panels",
+          "name": "Bugatti Tourbillon Blackcrest (support car - key at 5 cleared Decoder panels, plus blueprints in Decoder panels)",
           "start": "2026-10-27",
           "end": "2026-11-24"
         }

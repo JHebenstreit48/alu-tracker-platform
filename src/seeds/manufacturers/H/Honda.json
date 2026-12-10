@@ -1,0 +1,20 @@
+{
+  "brand": "Honda",
+  "slug": "honda",
+  "description": "Honda is a Japanese manufacturer of cars, motorcycles and engines founded by Soichiro Honda. Its performance line includes the NSX supercar and Type R models, and it has a long motorsport history in Formula 1, IndyCar and motorcycle racing.",
+  "logo": "/Images/Logos/H/Honda/honda-logo.png",
+  "country": ["Japan"],
+  "established": 1948,
+  "headquarters": "Minato, Tokyo, Japan",
+  "primaryMarket": "Global",
+  "location": {
+    "lat": 35.67,
+    "lng": 139.735
+  },
+  "resources": [
+    {
+      "text": "Honda - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Honda"
+    }
+  ]
+}

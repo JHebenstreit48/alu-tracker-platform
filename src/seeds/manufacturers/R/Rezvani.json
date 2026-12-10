@@ -1,0 +1,20 @@
+{
+  "brand": "Rezvani",
+  "slug": "rezvani",
+  "description": "",
+  "logo": "/Images/Logos/R/Rezvani/rezvani-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

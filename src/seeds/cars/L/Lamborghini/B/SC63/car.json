@@ -2,34 +2,78 @@
   "id": 2,
   "image": "/images/cars/L/Lamborghini/sc63.webp",
   "class": "B",
+  "garageOrder": 166,
   "brand": "Lamborghini",
   "model": "SC63",
   "normalizedKey": "lamborghini_sc63",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": [
+    "MEI",
+    "Community spreadsheet",
+    "Asphalt Fandom Wiki",
+    "Official patch notes",
+    "A9 Garage"
+  ],
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Italy",
-  "epics": 8,
+  "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Grand Prix (West to East Update)"]
-    },
-    {
       "status": "inactive",
-      "methods": ["Lamborghini SC63: Trial, Unleashed & Contest", "Linked Special Event: Lamborghini SC63", "Special Event: Tushek Aeon E (Key reward)"]
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Prototype Racing Spotlight (Audi Season)",
+          "start": "2026-05-27",
+          "end": "2026-06-23"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Tushek Aeon E Special Event (key once fully starred)",
+          "start": "2026-01-14",
+          "end": "2026-01-28"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Porsche 911 GT3 RS Linked Special Event (10 blueprints)",
+          "start": "2025-06-12",
+          "end": "2025-06-19"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Linked Special Event",
+          "start": "2025-06-05",
+          "end": "2025-06-12"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Trial, Unleashed & Contest",
+          "start": "2025-02-26",
+          "end": "2025-03-08"
+        }
+      ]
     },
     {
-      "status": "current",
-      "methods": ["Prototype Racing Spotlight (Audi Season)"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Grand Prix",
+          "start": "2024-04-15",
+          "end": "2024-05-01"
+        }
+      ]
     }
   ],
-  "added": "West to East",
-  "addedWith": "Grand Prix",
-  "addedDate": "17/04/2024",
+  "addedDate": "07/04/2024",
   "blueprints1Star": 0,
   "blueprints2Star": 26,
   "blueprints3Star": 34,

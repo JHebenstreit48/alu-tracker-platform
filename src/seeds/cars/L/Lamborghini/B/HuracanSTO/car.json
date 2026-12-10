@@ -2,31 +2,62 @@
   "id": 6,
   "image": "/images/cars/L/Lamborghini/huracansto.webp",
   "class": "B",
+  "garageOrder": 129,
   "brand": "Lamborghini",
   "model": "Huracán STO",
   "normalizedKey": "lamborghini_huracan_sto",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": [
+    "MEI",
+    "Community spreadsheet",
+    "Asphalt Fandom Wiki",
+    "Official patch notes"
+  ],
   "rarity": "Rare",
   "stars": 4,
-  "country": "Italy",
-  "epics": 8,
+  "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Legend Pass (Italian Revolution Season I & II)"]
-    },
-    {
       "status": "inactive",
-      "methods": ["Unleashed Event (Nintendo Switch only)"]
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Dragon Boat (Audi Season)",
+          "start": "2026-06-19",
+          "end": "2026-06-26"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Unleashed (Nintendo Switch only)",
+          "start": "2024-05-17",
+          "end": "2024-05-24"
+        }
+      ]
     },
     {
-      "status": "upcoming",
-      "methods": ["Dragon Boat TLE (Audi Season - Jun 19-26)"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Legend Pass",
+          "section": "Season Pass",
+          "name": "Italian Revolution I Season",
+          "start": "2024-02-21",
+          "end": "2024-03-20"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Season Pass",
+          "name": "Italian Revolution II Season",
+          "start": "2024-03-20",
+          "end": "2024-04-11"
+        }
+      ]
     }
   ],
-  "addedDate": "19/2/2024",
+  "addedDate": "19/02/2024",
   "blueprints1Star": 55,
   "blueprints2Star": 35,
   "blueprints3Star": 44,

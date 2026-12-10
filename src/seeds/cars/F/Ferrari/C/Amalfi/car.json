@@ -2,13 +2,13 @@
   "id": 6,
   "image": "/images/cars/F/Ferrari/amalfi.webp",
   "class": "C",
-  "garageOrder": null,
+  "garageOrder": 101,
   "brand": "Ferrari",
   "model": "Amalfi",
   "normalizedKey": "ferrari_amalfi",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Nox Fury Patch Notes Video"],
+  "sources": ["Nox Fury Patch Notes Video", "Official patch notes", "My own in-game research"],
   "rarity": "Epic",
   "stars": 5,
   "country": ["Italy"],
@@ -18,10 +18,17 @@
       "methods": [
         {
           "area": "Special Events",
+          "section": "Starway",
+          "name": "Porsche 918 Spyder Asphalt Edition Limited Starway (Shell & Snow Season - support car)",
+          "start": "2026-12-14",
+          "end": "2027-01-08"
+        },
+        {
+          "area": "Special Events",
           "section": "Drive Syndicate",
-          "name": "Drive Syndicate 18 (Shell and Snow Season - support car)",
+          "name": "Drive Syndicate 18 (Shell & Snow Season - support car)",
           "start": "2026-12-17",
-          "end": "2027-01-21"
+          "end": "2027-01-22"
         }
       ]
     }

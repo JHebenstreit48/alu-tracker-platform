@@ -2,25 +2,95 @@
   "id": 7,
   "image": "/images/cars/B/Bugatti/divo.webp",
   "class": "S",
+  "garageOrder": 320,
   "brand": "Bugatti",
   "model": "Divo",
   "normalizedKey": "bugatti_divo",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": [
+    "Asphalt Fandom Wiki",
+    "MEI",
+    "Community spreadsheet",
+    "My own in-game research"
+  ],
   "rarity": "Epic",
   "stars": 6,
-  "country": "France",
-  "epics": 16,
-  "obtainableVia": ["Special Events"],
-  "added": "Full Throttle",
-  "addedWith": "Special Events",
-  "addedDate": "10/12/2020",
+  "country": ["France"],
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "S+",
+          "from": ["Class S Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "S+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
+          "area": "Special Events",
+          "pack": "S+",
+          "name": "Events with Class S support cars"
+        },
+        {
+          "area": "Special Events",
+          "section": "Gauntlet",
+          "pack": "S+",
+          "name": "League and rank rewards"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Seasonal Revving",
+          "name": "Bugatti Divo Seasonal Revving (role and blueprint count to confirm)",
+          "start": "2026-02-03",
+          "end": "2026-03-03"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 4 (Festive Season Update - 25 blueprints at 675,000 Syndicate Points)",
+          "start": "2021-12-17",
+          "end": "2022-01-12"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "currency": "Syndicate Coins",
+          "name": "Drive Syndicate 4 Syndicate Store (Festive Season Update - 3,750 for 1, 37,500 for 10)",
+          "start": "2021-12-17",
+          "end": "2022-01-12"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Divo Special Event (Full Throttle Update - required the Apollo IE from the Legend Pass)",
+          "start": "2021-01-15",
+          "end": "2021-02-11"
+        }
+      ]
+    }
+  ],
+  "addedDate": "09/12/2020",
   "blueprints1Star": 85,
   "blueprints2Star": 25,
   "blueprints3Star": 29,
   "blueprints4Star": 38,
   "blueprints5Star": 54,
-  "blueprints6Star": 69,
-  "Tags": "Europe"
+  "blueprints6Star": 69
 }

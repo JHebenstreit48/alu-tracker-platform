@@ -1,0 +1,20 @@
+{
+  "brand": "Vanda Electrics",
+  "slug": "vanda-electrics",
+  "description": "",
+  "logo": "/Images/Logos/V/VandaElectrics/vanda-electrics-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

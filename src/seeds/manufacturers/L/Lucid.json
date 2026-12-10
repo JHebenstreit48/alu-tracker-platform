@@ -1,0 +1,20 @@
+{
+  "brand": "Lucid",
+  "slug": "lucid",
+  "description": "",
+  "logo": "/Images/Logos/L/Lucid/lucid-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

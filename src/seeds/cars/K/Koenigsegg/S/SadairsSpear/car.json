@@ -2,15 +2,16 @@
   "id": 1,
   "image": "/images/cars/K/Koenigsegg/sadairsspear.webp",
   "class": "S",
-  "garageOrder": null,
+  "garageOrder": 362,
   "brand": "Koenigsegg",
   "model": "Sadair's Spear",
   "normalizedKey": "koenigsegg_sadairs_spear",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Nox Fury Patch Notes Video"],
+  "sources": ["Nox Fury Patch Notes Video", "Official patch notes"],
   "rarity": "Epic",
   "stars": 6,
+  "keyCar": true,
   "country": ["Sweden"],
   "obtainableVia": [
     {
@@ -19,16 +20,16 @@
         {
           "area": "Special Events",
           "section": "Drive Syndicate",
-          "name": "Drive Syndicate 18 (Shell and Snow Season - main car)",
+          "name": "Drive Syndicate 18 (Shell & Snow Season - main car)",
           "start": "2026-12-17",
-          "end": "2027-01-21"
+          "end": "2027-01-22"
         }
       ]
     }
   ],
   "addedDate": "09/12/2026",
-  "blueprints1Star": 45,
-  "blueprints2Star": 0,
+  "blueprints1Star": 0,
+  "blueprints2Star": 45,
   "blueprints3Star": 0,
   "blueprints4Star": 0,
   "blueprints5Star": 0,

@@ -2,13 +2,22 @@
   "id": 1,
   "image": "/images/cars/B/Bugatti/tourbillon.webp",
   "class": "S",
-  "garageOrder": 367,
+  "garageOrder": 364,
   "brand": "Bugatti",
   "model": "Tourbillon",
   "normalizedKey": "bugatti_tourbillon",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Tune, Race, Repeat! Patch Notes Video", "Nox Fury Patch Notes Video", "Asphalt Fandom Wiki", "Official patch notes", "A9 Garage", "ASEC", "My own in-game research", "Community spreadsheet"],
+  "sources": [
+    "Tune, Race, Repeat! Patch Notes Video",
+    "Nox Fury Patch Notes Video",
+    "Asphalt Fandom Wiki",
+    "Official patch notes",
+    "A9 Garage",
+    "ASEC",
+    "My own in-game research",
+    "Community spreadsheet"
+  ],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
@@ -20,9 +29,16 @@
         {
           "area": "Special Events",
           "section": "Seasonal Revving",
-          "name": "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Mitsubishi Lancer Evolution X Tekken Edition, Ferrari F80 and Ferrari 849 Testarossa; role and blueprint count to confirm)",
+          "name": "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Bentley Batur, Ferrari F80 and Ferrari 849 Testarossa; role and blueprint count to confirm)",
           "start": "2026-12-10",
           "end": "2027-01-07"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Festive Countdown TLE (Shell & Snow Season)",
+          "start": "2026-12-24",
+          "end": "2026-12-27"
         }
       ]
     },

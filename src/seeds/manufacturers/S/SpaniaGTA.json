@@ -1,0 +1,20 @@
+{
+  "brand": "Spania GTA",
+  "slug": "spania-gta",
+  "description": "",
+  "logo": "/Images/Logos/S/SpaniaGTA/spania-gta-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

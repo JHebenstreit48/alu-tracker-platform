@@ -1,0 +1,20 @@
+{
+  "brand": "Toyota",
+  "slug": "toyota",
+  "description": "",
+  "logo": "/Images/Logos/T/Toyota/toyota-logo.png",
+  "country": [],
+  "established": null,
+  "headquarters": "",
+  "primaryMarket": "",
+  "location": {
+    "lat": null,
+    "lng": null
+  },
+  "resources": [
+    {
+      "text": "",
+      "url": ""
+    }
+  ]
+}

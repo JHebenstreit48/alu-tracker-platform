@@ -1,0 +1,20 @@
+{
+  "brand": "Hyundai",
+  "slug": "hyundai",
+  "description": "Hyundai Motor Company is a South Korean automaker and one of the world's largest car manufacturers. Its N performance division builds hot hatches and electric performance cars, and the brand competes in the World Rally Championship.",
+  "logo": "/Images/Logos/H/Hyundai/hyundai-logo.png",
+  "country": ["South Korea"],
+  "established": 1967,
+  "headquarters": "Seocho, Seoul, South Korea",
+  "primaryMarket": "Global",
+  "location": {
+    "lat": 37.4627,
+    "lng": 127.0386
+  },
+  "resources": [
+    {
+      "text": "Hyundai Motor Company - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hyundai_Motor_Company"
+    }
+  ]
+}
