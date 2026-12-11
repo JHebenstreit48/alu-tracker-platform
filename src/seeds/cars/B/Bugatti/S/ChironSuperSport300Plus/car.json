@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/B/Bugatti/chironsupersport300plus.webp",
   "class": "S",
+  "garageOrder": 340,
   "brand": "Bugatti",
   "model": "Chiron Super Sport 300+",
   "normalizedKey": "bugatti_chiron_super_sport_300_plus",

@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/S/SSC/tuatarastriker.webp",
   "class": "S",
+  "garageOrder": 345,
   "brand": "SSC",
   "model": "Tuatara Striker",
   "normalizedKey": "ssc_tuatara_striker",

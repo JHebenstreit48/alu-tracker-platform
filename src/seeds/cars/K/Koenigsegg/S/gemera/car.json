@@ -2,6 +2,7 @@
   "id": 5,
   "image": "/images/cars/K/Koenigsegg/gemera.webp",
   "class": "S",
+  "garageOrder": 349,
   "brand": "Koenigsegg",
   "model": "Gemera",
   "normalizedKey": "koenigsegg_gemera",

@@ -90,16 +90,70 @@
     "folder": "A/Audi/S/R8LMP12000"
   },
   {
-    "garageOrder": 341,
+    "garageOrder": 339,
     "name": "SSC Tuatara",
     "normalizedKey": "ssc_tuatara",
     "folder": "S/SSC/S/Tuatara"
   },
   {
-    "garageOrder": 345,
+    "garageOrder": 340,
+    "name": "Bugatti Chiron Super Sport 300+",
+    "normalizedKey": "bugatti_chiron_super_sport_300_plus",
+    "folder": "B/Bugatti/S/ChironSuperSport300Plus"
+  },
+  {
+    "garageOrder": 341,
+    "name": "Koenigsegg CCXR",
+    "normalizedKey": "koenigsegg_ccxr",
+    "folder": "K/Koenigsegg/S/CCXR"
+  },
+  {
+    "garageOrder": 342,
     "name": "TVR Cerbera Speed 12",
     "normalizedKey": "tvr_cerbera_speed_12",
     "folder": "T/TVR/S/CerberaSpeed12"
+  },
+  {
+    "garageOrder": 343,
+    "name": "Bugatti La Voiture Noire",
+    "normalizedKey": "bugatti_la_voiture_noire",
+    "folder": "B/Bugatti/S/LaVoitureNoire"
+  },
+  {
+    "garageOrder": 344,
+    "name": "Czinger 21C",
+    "normalizedKey": "czinger_21c",
+    "folder": "C/Czinger/S/21C"
+  },
+  {
+    "garageOrder": 345,
+    "name": "SSC Tuatara Striker",
+    "normalizedKey": "ssc_tuatara_striker",
+    "folder": "S/SSC/S/TuataraStriker"
+  },
+  {
+    "garageOrder": 346,
+    "name": "Rimac Nevera R",
+    "normalizedKey": "rimac_nevera_r",
+    "folder": "R/Rimac/S/NeveraR"
+  },
+  {
+    "garageOrder": 347,
+    "name": "Koenigsegg One:1",
+    "normalizedKey": "koenigsegg_one1",
+    "folder": "K/Koenigsegg/S/OneTo1"
+  },
+  {
+    "garageOrder": 348,
+    "name": "Deus Vayanne",
+    "normalizedKey": "deus_vayanne",
+    "folder": "D/Deus/S/vayanne"
+  },
+  {
+    "garageOrder": 349,
+    "name": "Koenigsegg Gemera",
+    "normalizedKey": "koenigsegg_gemera",
+    "folder": "K/Koenigsegg/S/gemera"
   },
   {
     "garageOrder": 350,
