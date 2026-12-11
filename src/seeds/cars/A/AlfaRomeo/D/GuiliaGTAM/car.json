@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/AlfaRomeo/giuliagtam.webp",
   "class": "D",
+  "garageOrder": 36,
   "brand": "Alfa Romeo",
   "model": "Giulia GTAm",
   "normalizedKey": "alfa_romeo_giulia_gtam",

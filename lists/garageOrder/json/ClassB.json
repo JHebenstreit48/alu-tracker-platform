@@ -60,10 +60,34 @@
     "folder": "A/AstonMartin/B/Valiant"
   },
   {
-    "garageOrder": 187,
+    "garageOrder": 184,
     "name": "Ferrari 12 Cilindri",
     "normalizedKey": "ferrari_12_cilindri",
     "folder": "F/Ferrari/B/12Cilindri"
+  },
+  {
+    "garageOrder": 189,
+    "name": "Volkswagen W12 Coupé",
+    "normalizedKey": "volkswagen_w12_coupe",
+    "folder": "V/Volkswagen/B/W12Coupe"
+  },
+  {
+    "garageOrder": 190,
+    "name": "Pagani Huayra R",
+    "normalizedKey": "pagani_huayra_r",
+    "folder": "P/Pagani/B/HuayraR"
+  },
+  {
+    "garageOrder": 191,
+    "name": "Lamborghini Revuelto",
+    "normalizedKey": "lamborghini_revuelto",
+    "folder": "L/Lamborghini/B/Revuelto"
+  },
+  {
+    "garageOrder": 192,
+    "name": "Ares Panther",
+    "normalizedKey": "ares_panther",
+    "folder": "A/Ares/B/Panther"
   },
   {
     "garageOrder": 193,
@@ -72,19 +96,19 @@
     "folder": "P/Porsche/B/963"
   },
   {
+    "garageOrder": 194,
+    "name": "Lamborghini Temerario",
+    "normalizedKey": "lamborghini_temerario",
+    "folder": "L/Lamborghini/B/Temerario"
+  },
+  {
     "garageOrder": 195,
-    "name": "Lamborghini Revuelto",
-    "normalizedKey": "lamborghini_revuelto",
-    "folder": "L/Lamborghini/B/Revuelto"
+    "name": "Lotus E-R9",
+    "normalizedKey": "lotus_e_r9",
+    "folder": "L/Lotus/B/ER9"
   },
   {
     "garageOrder": 196,
-    "name": "Ares Panther",
-    "normalizedKey": "ares_panther",
-    "folder": "A/Ares/B/Panther"
-  },
-  {
-    "garageOrder": 199,
     "name": "Ginetta Akula",
     "normalizedKey": "ginetta_akula",
     "folder": "G/Ginetta/B/Akula"

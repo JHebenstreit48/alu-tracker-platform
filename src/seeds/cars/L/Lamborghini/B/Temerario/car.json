@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/L/Lamborghini/temerario.webp",
   "class": "B",
+  "garageOrder": 194,
   "brand": "Lamborghini",
   "model": "Temerario",
   "normalizedKey": "lamborghini_temerario",

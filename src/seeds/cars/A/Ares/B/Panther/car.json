@@ -2,7 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/Ares/panther.webp",
   "class": "B",
-  "garageOrder": 196,
+  "garageOrder": 192,
   "brand": "Ares",
   "model": "Panther",
   "normalizedKey": "ares_panther",

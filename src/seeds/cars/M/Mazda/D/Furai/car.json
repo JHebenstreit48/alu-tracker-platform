@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/M/Mazda/furai.webp",
   "class": "D",
+  "garageOrder": 35,
   "brand": "Mazda",
   "model": "Furai",
   "normalizedKey": "mazda_furai",

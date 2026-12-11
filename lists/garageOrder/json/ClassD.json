@@ -168,10 +168,28 @@
     "folder": "N/Nissan/D/370ZNeonEdition"
   },
   {
+    "garageOrder": 29,
+    "name": "Honda Civic Type-R",
+    "normalizedKey": "honda_civic_type_r",
+    "folder": "H/Honda/D/CivicTypeR"
+  },
+  {
     "garageOrder": 30,
     "name": "Mazda RX-7 Spirit R",
     "normalizedKey": "mazda_rx_7_spirit_r",
     "folder": "M/Mazda/D/RX7SpiritR"
+  },
+  {
+    "garageOrder": 31,
+    "name": "Porsche Taycan Turbo S",
+    "normalizedKey": "porsche_taycan_turbo_s",
+    "folder": "P/Porsche/D/TaycanTurboS"
+  },
+  {
+    "garageOrder": 32,
+    "name": "TVR Griffith",
+    "normalizedKey": "tvr_griffith",
+    "folder": "T/TVR/D/Griffith"
   },
   {
     "garageOrder": 33,
@@ -184,6 +202,24 @@
     "name": "Bentley Continental GT3",
     "normalizedKey": "bentley_continental_gt3",
     "folder": "B/Bentley/D/ContinentalGt3"
+  },
+  {
+    "garageOrder": 35,
+    "name": "Mazda Furai",
+    "normalizedKey": "mazda_furai",
+    "folder": "M/Mazda/D/Furai"
+  },
+  {
+    "garageOrder": 36,
+    "name": "Alfa Romeo Giulia GTAm",
+    "normalizedKey": "alfa_romeo_giulia_gtam",
+    "folder": "A/AlfaRomeo/D/GuiliaGTAM"
+  },
+  {
+    "garageOrder": 37,
+    "name": "Toyota GR Supra Racing Concept",
+    "normalizedKey": "toyota_gr_supra_racing_concept",
+    "folder": "T/Toyota/D/GRSupraRacingConcept"
   },
   {
     "garageOrder": 44,
