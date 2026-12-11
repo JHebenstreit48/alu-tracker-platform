@@ -11,7 +11,7 @@
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "France",
+  "country": ["France"],
   "epics": 8,
   "obtainableVia": ["Showroom", "Grand Prix"],
   "added": "European Season",

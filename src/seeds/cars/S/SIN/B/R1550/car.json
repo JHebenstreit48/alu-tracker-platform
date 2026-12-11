@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "Bulgaria",
+  "country": ["Bulgaria"],
   "epics": 8,
   "obtainableVia": ["Trade Credits", "Garage Level 27"],
   "added": "Slipstream",

@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "United Kingdom",
+  "country": ["United Kingdom"],
   "epics": 8,
   "obtainableVia": [],
   "added": "Winterfest",

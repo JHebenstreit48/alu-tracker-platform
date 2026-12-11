@@ -11,7 +11,7 @@
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Germany",
+  "country": ["Germany"],
   "epics": 8,
   "obtainableVia": ["Key Hunt", "Grand Prix"],
   "added": "Porsche Season",

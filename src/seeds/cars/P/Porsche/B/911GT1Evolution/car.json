@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "Germany",
+  "country": ["Germany"],
   "epics": 8,
   "obtainableVia": ["Car Hunt", "Garage Level 44"],
   "added": "Porsche Season",

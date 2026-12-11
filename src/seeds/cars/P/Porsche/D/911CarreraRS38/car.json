@@ -11,7 +11,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "Germany",
+  "country": ["Germany"],
   "epics": 4,
   "obtainableVia": ["Legend Pass"],
   "added": "West to East",

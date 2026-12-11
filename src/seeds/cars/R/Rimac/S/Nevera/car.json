@@ -12,7 +12,7 @@
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Croatia",
+  "country": ["Croatia"],
   "epics": 16,
   "obtainableVia": ["Drive Syndicate"],
   "added": "Godly Beasts",

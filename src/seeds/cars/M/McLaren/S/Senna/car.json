@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "United Kingdom",
+  "country": ["United Kingdom"],
   "epics": 16,
   "obtainableVia": ["Garage Level 57"],
   "added": "Tune It Up",

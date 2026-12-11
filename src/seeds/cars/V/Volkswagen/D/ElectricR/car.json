@@ -12,7 +12,7 @@
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Germany",
+  "country": ["Germany"],
   "epics": 8,
   "obtainableVia": ["Clash Store - (obsolete)", "Grand Prix"],
   "added": "Electric Season",

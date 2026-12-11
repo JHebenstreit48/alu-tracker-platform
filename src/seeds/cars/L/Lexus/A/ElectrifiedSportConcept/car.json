@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Japan",
+  "country": ["Japan"],
   "obtainableVia": [
     {
       "status": "original",

@@ -12,7 +12,7 @@
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "United Arab Emirates",
+  "country": ["United Arab Emirates"],
   "epics": 16,
   "obtainableVia": [
     {

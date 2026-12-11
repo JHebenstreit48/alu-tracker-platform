@@ -11,7 +11,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "France",
+  "country": ["France"],
   "epics": 4,
   "obtainableVia": ["Showroom", "Garage Level 23", "Drive Syndicate"],
   "added": "Bring the Heat",

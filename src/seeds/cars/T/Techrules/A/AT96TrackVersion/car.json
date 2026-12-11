@@ -11,7 +11,7 @@
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "China",
+  "country": ["China"],
   "epics": 16,
   "obtainableVia": ["Grand Prix"],
   "added": "Grand Prix",

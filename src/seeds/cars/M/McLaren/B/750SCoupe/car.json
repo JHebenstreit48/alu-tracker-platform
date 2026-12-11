@@ -10,7 +10,7 @@
   "sources": ["My own in-game research", "Asphalt Fandom Wiki", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "United Kingdom",
+  "country": ["United Kingdom"],
   "obtainableVia": [
     {
       "status": "original",

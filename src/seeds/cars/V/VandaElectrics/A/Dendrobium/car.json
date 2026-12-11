@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Singapore",
+  "country": ["Singapore"],
   "epics": 16,
   "obtainableVia": ["Garage Level 17"],
   "added": "King of the Fall",

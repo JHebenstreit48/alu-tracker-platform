@@ -11,7 +11,7 @@
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Italy",
+  "country": ["Italy"],
   "obtainableVia": ["Drive Syndicate"],
   "blueprints1Star": 0,
   "blueprints2Star": 26,

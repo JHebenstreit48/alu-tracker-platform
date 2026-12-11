@@ -11,7 +11,7 @@
   "sources": ["Asphalt Fandom Wiki", "MEI", "Community spreadsheet", "A9 Garage"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Italy",
+  "country": ["Italy"],
   "obtainableVia": [
     {
       "status": "original",

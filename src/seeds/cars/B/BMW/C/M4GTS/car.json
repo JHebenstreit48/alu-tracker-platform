@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/B/BMW/m4gts.webp",
   "class": "C",
+  "garageOrder": 55,
   "brand": "BMW",
   "model": "M4 GTS",
   "normalizedKey": "bmw_m4_gts",

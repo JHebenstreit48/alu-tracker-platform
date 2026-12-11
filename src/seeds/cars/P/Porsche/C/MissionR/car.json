@@ -10,7 +10,7 @@
   "sources": ["MEI", "Asphalt Fandom Wiki", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "Germany",
+  "country": ["Germany"],
   "epics": 4,
   "obtainableVia": ["Drive Syndicate", "Easter Eggstravaganza - Special Event"],
   "added": "Unite Update",

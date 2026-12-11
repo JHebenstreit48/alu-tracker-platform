@@ -11,7 +11,7 @@
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Germany",
+  "country": ["Germany"],
   "epics": 16,
   "obtainableVia": [],
   "added": "Wanderlust and Fifth Anniversary Season",

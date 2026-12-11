@@ -11,7 +11,7 @@
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "United Kingdom",
+  "country": ["United Kingdom"],
   "epics": null,
   "obtainableVia": ["Grand Prix"],
   "blueprints1Star": 0,

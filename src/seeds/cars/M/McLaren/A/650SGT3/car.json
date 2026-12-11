@@ -10,7 +10,7 @@
   "sources": ["MEI", "Asphalt Fandom Wiki", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "United Kingdom",
+  "country": ["United Kingdom"],
   "obtainableVia": [
     {
       "status": "original",

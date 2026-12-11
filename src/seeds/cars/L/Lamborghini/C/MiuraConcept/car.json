@@ -11,7 +11,7 @@
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Italy",
+  "country": ["Italy"],
   "epics": 8,
   "obtainableVia": ["Showroom"],
   "added": "Raging Bull Season",

@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/M/MercedesBenz/amggts.webp",
   "class": "C",
+  "garageOrder": 54,
   "brand": "Mercedes-Benz",
   "model": "AMG GT S",
   "normalizedKey": "mercedes_benz_amg_gt_s",

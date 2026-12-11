@@ -11,7 +11,7 @@
   "sources": ["My own in-game research", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "Japan",
+  "country": ["Japan"],
   "obtainableVia": ["Season Pass"],
   "blueprints1Star": 15,
   "blueprints2Star": 20,
