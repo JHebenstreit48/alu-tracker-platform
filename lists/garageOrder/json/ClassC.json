@@ -1,5 +1,29 @@
 [
   {
+    "garageOrder": 49,
+    "name": "Dodge Challenger SRT8",
+    "normalizedKey": "dodge_challenger_srt8",
+    "folder": "D/Dodge/C/ChallengerSRT8"
+  },
+  {
+    "garageOrder": 50,
+    "name": "BMW 3.0 CSL Hommage",
+    "normalizedKey": "bmw_30_csl_hommage",
+    "folder": "B/BMW/C/30CSLHommage"
+  },
+  {
+    "garageOrder": 51,
+    "name": "Porsche Boxster 25th",
+    "normalizedKey": "porsche_boxster_25th",
+    "folder": "P/Porsche/C/Boxster25th"
+  },
+  {
+    "garageOrder": 52,
+    "name": "Chevrolet Camaro ZL1 50th Edition",
+    "normalizedKey": "chevrolet_camaro_zl1_50th_edition",
+    "folder": "C/Chevrolet/C/CamaroZl150thEdition"
+  },
+  {
     "garageOrder": 60,
     "name": "Citroën DS Survolt",
     "normalizedKey": "citroen_ds_survolt",

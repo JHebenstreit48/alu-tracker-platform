@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/V/Volkswagen/electricr.webp",
   "class": "D",
+  "garageOrder": 41,
   "brand": "Volkswagen",
   "model": "Electric R",
   "normalizedKey": "volkswagen_electric_r",
@@ -21,6 +22,5 @@
   "blueprints2Star": 22,
   "blueprints3Star": 30,
   "blueprints4Star": 35,
-  "blueprints5Star": 38,
-  "Tags": "Electric; Europe"
+  "blueprints5Star": 38
 }

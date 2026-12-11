@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/C/Chevrolet/corvettec7r.webp",
   "class": "D",
+  "garageOrder": 38,
   "brand": "Chevrolet",
   "model": "Corvette C7.R",
   "normalizedKey": "chevrolet_corvette_c7r",

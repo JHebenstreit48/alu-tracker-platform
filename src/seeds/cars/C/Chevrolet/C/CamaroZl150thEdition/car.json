@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/C/Chevrolet/camarozl150thedition.webp",
   "class": "C",
+  "garageOrder": 52,
   "brand": "Chevrolet",
   "model": "Camaro ZL1 50th Edition",
   "normalizedKey": "chevrolet_camaro_zl1_50th_edition",

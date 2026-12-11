@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/D/Dodge/challengersrt8.webp",
   "class": "C",
+  "garageOrder": 49,
   "brand": "Dodge",
   "model": "Challenger SRT8",
   "normalizedKey": "dodge_challenger_srt8",

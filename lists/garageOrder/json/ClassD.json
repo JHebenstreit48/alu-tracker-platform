@@ -222,6 +222,42 @@
     "folder": "T/Toyota/D/GRSupraRacingConcept"
   },
   {
+    "garageOrder": 38,
+    "name": "Chevrolet Corvette C7.R",
+    "normalizedKey": "chevrolet_corvette_c7r",
+    "folder": "C/Chevrolet/D/CorvetteC7R"
+  },
+  {
+    "garageOrder": 39,
+    "name": "Aston Martin Vantage V12 2022",
+    "normalizedKey": "aston_martin_vantage_v12_2022",
+    "folder": "A/AstonMartin/D/VantageV122022"
+  },
+  {
+    "garageOrder": 40,
+    "name": "Lamborghini Huracán Super Trofeo Evo",
+    "normalizedKey": "lamborghini_huracan_super_trofeo_evo",
+    "folder": "L/Lamborghini/D/HuracanSuperTrofeoEvo"
+  },
+  {
+    "garageOrder": 41,
+    "name": "Volkswagen Electric R",
+    "normalizedKey": "volkswagen_electric_r",
+    "folder": "V/Volkswagen/D/ElectricR"
+  },
+  {
+    "garageOrder": 42,
+    "name": "Glickenhaus 004C",
+    "normalizedKey": "glickenhaus_004c",
+    "folder": "G/Glickenhaus/D/004c"
+  },
+  {
+    "garageOrder": 43,
+    "name": "DS Automobiles DS E-Tense Performance",
+    "normalizedKey": "ds_automobiles_ds_e_tense_performance",
+    "folder": "D/DSAutomobiles/D/DSETensePerformance"
+  },
+  {
     "garageOrder": 44,
     "name": "Bertone Runabout",
     "normalizedKey": "bertone_runabout",

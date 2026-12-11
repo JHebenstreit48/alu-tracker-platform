@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/A/AstonMartin/vantagev122022.webp",
   "class": "D",
+  "garageOrder": 39,
   "brand": "Aston Martin",
   "model": "Vantage V12 2022",
   "normalizedKey": "aston_martin_vantage_v12_2022",
