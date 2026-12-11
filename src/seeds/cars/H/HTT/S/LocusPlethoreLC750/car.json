@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/H/HTT/locusplethorelc750.webp",
   "class": "S",
+  "garageOrder": 338,
   "brand": "HTT",
   "model": "Locus Pléthore LC750",
   "normalizedKey": "htt_locus_plethore_lc750",

@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/I/Icona/vulcanospyder.webp",
   "class": "S",
+  "garageOrder": 333,
   "brand": "Icona",
   "model": "Vulcano Spyder",
   "normalizedKey": "icona_vulcano_spyder",
