@@ -31,6 +31,25 @@
           "end": "2027-01-22"
         }
       ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Legend Pass",
+          "section": "Ultimate Pass",
+          "name": "Shell & Snow Season (starter car - 20 blueprints at paid Tier 1)",
+          "start": "2026-12-10",
+          "end": "2027-01-07"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Season Missions",
+          "name": "Shell & Snow Season Missions (1 blueprint per completed episode; episodes start Dec 10, Dec 17, Dec 24 and Dec 31)",
+          "start": "2026-12-10",
+          "end": "2027-01-07"
+        }
+      ]
     }
   ],
   "addedDate": "09/12/2026",

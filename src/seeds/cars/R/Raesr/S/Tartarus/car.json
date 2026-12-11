@@ -8,12 +8,26 @@
   "normalizedKey": "raesr_tartarus",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": ["MEI", "Community spreadsheet", "Asphalt Fandom Wiki", "Official patch notes", "A9 Garage"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
   "country": ["United States of America"],
-  "obtainableVia": [],
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 10: Fury in the Air (Festive Fury Update - main car, key at 1,000,000 Syndicate Points)",
+          "start": "2024-12-11",
+          "end": "2025-01-20"
+        }
+      ]
+    }
+  ],
+  "addedDate": "08/12/2024",
   "blueprints1Star": 0,
   "blueprints2Star": 40,
   "blueprints3Star": 45,

@@ -10,6 +10,7 @@
   "message": "Still adding data",
   "sources": [
     "Asphalt Fandom Wiki",
+    "Official patch notes",
     "MEI",
     "Community spreadsheet",
     "My own in-game research"
@@ -18,6 +19,18 @@
   "stars": 6,
   "country": ["France"],
   "obtainableVia": [
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "W Motors Lykan Neon Special Event (Shell & Snow Season - support car)",
+          "start": "2026-12-22",
+          "end": "2027-01-06"
+        }
+      ]
+    },
     {
       "status": "current",
       "methods": [

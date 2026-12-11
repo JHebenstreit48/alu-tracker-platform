@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/L/Lamborghini/countach25thanniversary.webp",
   "class": "D",
+  "garageOrder": 20,
   "brand": "Lamborghini",
   "model": "Countach 25th Anniversary",
   "normalizedKey": "lamborghini_countach_25th_anniversary",

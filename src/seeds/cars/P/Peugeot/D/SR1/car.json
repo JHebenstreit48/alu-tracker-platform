@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/P/Peugeot/sr1.webp",
   "class": "D",
+  "garageOrder": 13,
   "brand": "Peugeot",
   "model": "SR1",
   "normalizedKey": "peugeot_sr1",

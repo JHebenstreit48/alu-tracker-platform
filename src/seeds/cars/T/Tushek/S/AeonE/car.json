@@ -8,41 +8,34 @@
   "normalizedKey": "tushek_aeon_e",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Asphalt Fandom Wiki", "A9 Garage", "My own in-game research", "Community spreadsheet", "Official brand site"],
+  "sources": [
+    "Asphalt Fandom Wiki",
+    "A9 Garage",
+    "My own in-game research",
+    "Community spreadsheet",
+    "Official brand site"
+  ],
   "rarity": "Epic",
   "stars": 6,
   "country": ["Slovenia"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Tushek Aeon E (Holiday Overdrive Update)",
-          "start": "2026-01-14",
-          "end": "2026-01-28"
+          "area": "Daily Events",
+          "section": "Burst of Speed",
+          "name": "2026 Black Friday III and IV (Brawl of the Deep Update)",
+          "start": "2026-11-26",
+          "end": "2026-12-10"
         },
         {
-          "area": "Passes",
-          "section": "Ultimate Pass",
-          "name": "Speed Resolutions Season (instant reward)",
-          "start": "2026-01-08",
-          "end": "2026-02-03"
-        },
-        {
-          "area": "Passes",
-          "section": "Season Pass",
-          "name": "Speed Resolutions Season Free Pass (Tier 18 - 1 blueprint)",
-          "start": "2026-01-08",
-          "end": "2026-02-03"
-        },
-        {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Speed Resolutions Season (Tier 18 - 8 blueprints; Tier 19 - Epic Import Part)",
-          "start": "2026-01-08",
-          "end": "2026-02-03"
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "currency": "Tokens",
+          "name": "Tushek Aeon E Multi-Card Pack (Bugatti Bolide Special Event - 75 Tokens, 750 for 10)",
+          "start": "2026-11-26",
+          "end": "2026-12-17"
         }
       ]
     },
@@ -55,6 +48,39 @@
           "name": "Bugatti Divo Seasonal Revving (support car; store blueprints to confirm)",
           "start": "2026-02-03",
           "end": "2026-03-03"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Tushek Aeon E (Holiday Overdrive Update)",
+          "start": "2026-01-14",
+          "end": "2026-01-28"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Ultimate Pass",
+          "name": "Speed Resolutions Season (instant reward)",
+          "start": "2026-01-08",
+          "end": "2026-02-03"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Season Pass",
+          "name": "Speed Resolutions Season Free Pass (Tier 18 - 1 blueprint)",
+          "start": "2026-01-08",
+          "end": "2026-02-03"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Ultimate Pass",
+          "name": "Speed Resolutions Season (Tier 18 - 8 blueprints; Tier 19 - Epic Import Part)",
+          "start": "2026-01-08",
+          "end": "2026-02-03"
         }
       ]
     }

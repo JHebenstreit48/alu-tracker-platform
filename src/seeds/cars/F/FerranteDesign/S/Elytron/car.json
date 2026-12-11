@@ -8,20 +8,27 @@
   "normalizedKey": "ferrante_design_elytron",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet", "A9 Garage"],
+  "sources": [
+    "Asphalt Fandom Wiki",
+    "Official patch notes",
+    "My own in-game research",
+    "Community spreadsheet",
+    "A9 Garage"
+  ],
+  "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Italy",
+  "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "upcoming",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Drive Syndicate",
-          "name": "Ferrante Design Elytron (Drive Syndicate: Interlude - Porsche of Legends Update - main car)",
-          "start": "2026-04-07",
-          "end": "2026-05-13"
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Festive Countdown TLE (Shell & Snow Season)",
+          "start": "2026-12-15",
+          "end": "2026-12-18"
         }
       ]
     },
@@ -34,6 +41,18 @@
           "name": "Seasonal Revving (Audi Season)",
           "start": "2026-05-27",
           "end": "2026-06-23"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Ferrante Design Elytron (Drive Syndicate: Interlude - Porsche of Legends Update - main car)",
+          "start": "2026-04-07",
+          "end": "2026-05-13"
         }
       ]
     }

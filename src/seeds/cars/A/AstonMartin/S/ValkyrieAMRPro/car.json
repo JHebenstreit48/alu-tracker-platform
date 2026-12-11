@@ -8,27 +8,34 @@
   "normalizedKey": "aston_martin_valkyrie_amr_pro",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Asphalt Fandom Wiki", "Community spreadsheet", "A9 Garage"],
+  "sources": ["Asphalt Fandom Wiki", "Official patch notes", "Community spreadsheet", "A9 Garage"],
   "rarity": "Epic",
   "stars": 6,
   "country": ["United Kingdom"],
   "obtainableVia": [
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Festive Countdown TLE (Shell & Snow Season)",
+          "start": "2026-12-21",
+          "end": "2026-12-24"
+        }
+      ]
+    },
     {
       "status": "original",
       "methods": [
         {
           "area": "Special Events",
           "section": "Spotlight",
-          "name": "IMSA Spotlight (Touge Masters Update - main car, 75 blueprints from stages and progression, 100 more from the Premium IMSA Pass, plus Endurance Market)",
           "currency": "Endurance Tokens",
+          "name": "IMSA Spotlight (Touge Masters Update - main car, 75 blueprints from stages and progression, 100 more from the Premium IMSA Pass, plus Endurance Market)",
           "start": "2026-09-15",
           "end": "2026-10-14"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
+        },
         {
           "area": "Legend Pass",
           "section": "Legend Pass",

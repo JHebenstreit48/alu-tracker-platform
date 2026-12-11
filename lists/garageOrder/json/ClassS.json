@@ -12,6 +12,12 @@
     "folder": "H/Hennessey/S/VenomGT"
   },
   {
+    "garageOrder": 294,
+    "name": "Vision 1789",
+    "normalizedKey": "vision_1789",
+    "folder": "V/Vision/S/1789"
+  },
+  {
     "garageOrder": 295,
     "name": "Audi R18 e-tron quattro 2012",
     "normalizedKey": "audi_r18_e_tron_quattro_2012",
@@ -31,6 +37,12 @@
   },
   {
     "garageOrder": 312,
+    "name": "Ajlani Drakuma",
+    "normalizedKey": "ajlani_drakuma",
+    "folder": "A/Ajlani/S/Drakuma"
+  },
+  {
+    "garageOrder": 312,
     "name": "Ferrari F80",
     "normalizedKey": "ferrari_f80",
     "folder": "F/Ferrari/S/F80"
@@ -42,10 +54,22 @@
     "folder": "T/TorinoDesign/S/SuperSport"
   },
   {
-    "garageOrder": 321,
+    "garageOrder": 319,
     "name": "Aston Martin Valkyrie AMR Pro",
     "normalizedKey": "aston_martin_valkyrie_amr_pro",
     "folder": "A/AstonMartin/S/ValkyrieAMRPro"
+  },
+  {
+    "garageOrder": 320,
+    "name": "Bugatti Divo",
+    "normalizedKey": "bugatti_divo",
+    "folder": "B/Bugatti/S/Divo"
+  },
+  {
+    "garageOrder": 321,
+    "name": "Tushek TS 900 Racer Pro",
+    "normalizedKey": "tushek_ts_900_racer_pro",
+    "folder": "T/Tushek/S/TS900RacerPro"
   },
   {
     "garageOrder": 330,
@@ -78,16 +102,52 @@
     "folder": "T/TVR/S/CerberaSpeed12"
   },
   {
-    "garageOrder": 357,
+    "garageOrder": 350,
+    "name": "Zenvo Aurora Tur",
+    "normalizedKey": "zenvo_aurora_tur",
+    "folder": "Z/Zenvo/S/auroraTur"
+  },
+  {
+    "garageOrder": 351,
+    "name": "Tushek Aeon E",
+    "normalizedKey": "tushek_aeon_e",
+    "folder": "T/Tushek/S/AeonE"
+  },
+  {
+    "garageOrder": 354,
     "name": "Ferrante Design Elytron",
     "normalizedKey": "ferrante_design_elytron",
     "folder": "F/FerranteDesign/S/Elytron"
+  },
+  {
+    "garageOrder": 359,
+    "name": "Devel Sixteen",
+    "normalizedKey": "devel_sixteen",
+    "folder": "D/Devel/S/Sixteen"
+  },
+  {
+    "garageOrder": 360,
+    "name": "Tushek Aeon R",
+    "normalizedKey": "tushek_aeon_r",
+    "folder": "T/Tushek/S/AeonR"
+  },
+  {
+    "garageOrder": 361,
+    "name": "Raesr Tartarus",
+    "normalizedKey": "raesr_tartarus",
+    "folder": "R/Raesr/S/Tartarus"
   },
   {
     "garageOrder": 362,
     "name": "Koenigsegg Sadair's Spear",
     "normalizedKey": "koenigsegg_sadairs_spear",
     "folder": "K/Koenigsegg/S/SadairsSpear"
+  },
+  {
+    "garageOrder": 363,
+    "name": "Arash Imperium",
+    "normalizedKey": "arash_imperium",
+    "folder": "A/Arash/S/Imperium"
   },
   {
     "garageOrder": 364,

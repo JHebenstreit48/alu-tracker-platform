@@ -8,14 +8,37 @@
   "normalizedKey": "devel_sixteen",
   "status": "complete",
   "message": "Completed until I add stages",
-  "sources": ["MEI", "Community spreadsheet", "My own in-game research"],
+  "sources": ["Asphalt Fandom Wiki", "Official patch notes", "MEI", "Community spreadsheet", "My own in-game research", "A9 Garage", "ASEC"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "United Arab Emirates",
-  "obtainableVia": ["Gauntlet", "Drive Syndicate (original way)"],
-  "added": "Festive Sparks, Gauntlet",
-  "addedWith": "Drive Syndicate",
+  "country": ["United Arab Emirates"],
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Multiplayer",
+          "section": "Gauntlet",
+          "currency": "Gauntlet Coins",
+          "name": "Gauntlet Market (Division V - key 150,000; blueprints 4,000 each, limit 12 per Gauntlet Season; ongoing)",
+          "start": "2025-04-03"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 8: Future Sparks (Festive Sparks and Dragon Race Update - main car, key at full completion)",
+          "start": "2023-12-13",
+          "end": "2024-01-24"
+        }
+      ]
+    }
+  ],
   "addedDate": "11/12/2023",
   "blueprints1Star": 0,
   "blueprints2Star": 40,
