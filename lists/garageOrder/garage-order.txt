@@ -1,31 +1,16 @@
-GARAGE ORDER — generated 12/10/2026, 7:34:12 PM
-Cars in database: 364 · with garageOrder: 103 · without: 261
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 264
+GARAGE ORDER — generated 12/10/2026, 10:25:06 PM
+Cars in database: 364 · with garageOrder: 111 · without: 253
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 256
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 51 · 🔄 need a new number: 52 · ☐ still to add: 261
-  Class D: ✅ 28 · 🔄 0 · ☐ 20
-  Class C: ✅ 1 · 🔄 11 · ☐ 53
-  Class B: ✅ 5 · 🔄 10 · ☐ 68
+✅ correct: 74 · 🔄 need a new number: 37 · ☐ still to add: 253
+  Class D: ✅ 36 · 🔄 0 · ☐ 12
+  Class C: ✅ 12 · 🔄 0 · ☐ 53
+  Class B: ✅ 9 · 🔄 6 · ☐ 68
   Class A: ✅ 3 · 🔄 19 · ☐ 53
   Class S: ✅ 14 · 🔄 12 · ☐ 67
 
-── Need a new number (52): correct number, then what the file says ──
-  60  C  Citroën DS Survolt  (file: 58)
-  68  C  Acura 2017 NSX  (file: 66)
-  78  C  Dodge Charger SRT® Hellcat Redeye Widebody  (file: 76)
-  81  C  Praga Bohema  (file: 79)
-  84  C  Acura NSX GT3 Evo  (file: 82)
-  86  C  Audi R8 Coupé V10 Performance Quattro  (file: 84)
-  89  C  Bentley Mulliner Bacalar  (file: 87)
-  96  C  Brabham BT62  (file: 95)
- 109  C  Mitsubishi Lancer Evolution X Tekken Edition  (file: 107)
- 110  C  Mercedes-Benz AMG GT Black Series  (file: 108)
- 113  C  Lucid Air Sapphire  (file: 111)
- 121  B  Lamborghini Asterion  (file: 119)
- 132  B  Porsche 911 GT3 RS (2023)  (file: 130)
- 133  B  Arash AF8 Falcon Edition  (file: 131)
- 160  B  Toyota Supra RZ Mark IV  (file: 163)
+── Need a new number (37): correct number, then what the file says ──
  162  B  BMW M Hybrid V8  (file: 165)
  164  B  Aston Martin DBS Superleggera  (file: 167)
  184  B  Ferrari 12 Cilindri  (file: 187)
@@ -90,6 +75,14 @@ Problems in correctGarageOrder.ts: none
   18  D  Lotus Emeya
   19  D  Toyota GR Supra 2023
   20  D  Lamborghini Countach 25th Anniversary
+  21  D  Ford Shelby GT350R
+  22  D  Hyundai Ioniq 5 N
+  23  D  Porsche 911 Targa 4S
+  24  D  Lotus Emira
+  25  D  Praga R1
+  26  D  Ginetta G60
+  27  D  Renault Trezor
+  28  D  Nissan 370Z Neon Edition
   30  D  Mazda RX-7 Spirit R
   33  D  BMW M4 GT4 Evo
   34  D  Bentley Continental GT3
@@ -98,24 +91,24 @@ Problems in correctGarageOrder.ts: none
   46  D  Lamborghini Huracán Sterrato
   47  D  Kimera Evo 37
   48  D  Peugeot Inception
-  58  C  Citroën DS Survolt
-  66  C  Acura 2017 NSX
-  76  C  Dodge Charger SRT® Hellcat Redeye Widebody
-  79  C  Praga Bohema
-  82  C  Acura NSX GT3 Evo
-  84  C  Audi R8 Coupé V10 Performance Quattro
-  87  C  Bentley Mulliner Bacalar
-  95  C  Brabham BT62
+  60  C  Citroën DS Survolt
+  68  C  Acura 2017 NSX
+  78  C  Dodge Charger SRT® Hellcat Redeye Widebody
+  81  C  Praga Bohema
+  84  C  Acura NSX GT3 Evo
+  86  C  Audi R8 Coupé V10 Performance Quattro
+  89  C  Bentley Mulliner Bacalar
+  96  C  Brabham BT62
  101  C  Ferrari Amalfi
- 107  C  Mitsubishi Lancer Evolution X Tekken Edition
- 108  C  Mercedes-Benz AMG GT Black Series
- 111  C  Lucid Air Sapphire
- 119  B  Lamborghini Asterion
+ 109  C  Mitsubishi Lancer Evolution X Tekken Edition
+ 110  C  Mercedes-Benz AMG GT Black Series
+ 113  C  Lucid Air Sapphire
+ 121  B  Lamborghini Asterion
  129  B  Lamborghini Huracán STO
- 130  B  Porsche 911 GT3 RS (2023)
- 131  B  Arash AF8 Falcon Edition
+ 132  B  Porsche 911 GT3 RS (2023)
+ 133  B  Arash AF8 Falcon Edition
  148  B  Chevrolet Corvette Grand Sport
- 163  B  Toyota Supra RZ Mark IV
+ 160  B  Toyota Supra RZ Mark IV
  165  B  BMW M Hybrid V8
  166  B  Lamborghini SC63
  167  B  Aston Martin DBS Superleggera
@@ -175,7 +168,7 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-21-29, 31-32, 35-43, 49-57, 59-65, 67-75, 77-78, 80-81, 83, 85-86, 88-94, 96-100, 102-106, 109-110, 112-118, 120-128, 132-147, 149-162, 164, 168-171, 173-186, 188-192, 194, 197-198, 200-210, 212-213, 215-219, 221-225, 227-234, 237-238, 241-243, 245-250, 252, 255-256, 261-265, 267, 270, 272-283, 286-293, 296-300, 302-306, 308-311, 313-316, 318, 322-329, 331-333, 335-336, 338-340, 342-344, 346-349, 352-353, 355-358
+29, 31-32, 35-43, 49-59, 61-67, 69-77, 79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 161-164, 168-171, 173-186, 188-192, 194, 197-198, 200-210, 212-213, 215-219, 221-225, 227-234, 237-238, 241-243, 245-250, 252, 255-256, 261-265, 267, 270, 272-283, 286-293, 296-300, 302-306, 308-311, 313-316, 318, 322-329, 331-333, 335-336, 338-340, 342-344, 346-349, 352-353, 355-358
 
 ── Out of range (not 1–364) ──
 none
@@ -185,7 +178,7 @@ none
 266: Ferrari 499P Modificata · Lamborghini Manifesto
 312: Ajlani Drakuma · Ferrari F80
 
-── Without garageOrder (261) ──
+── Without garageOrder (253) ──
   D  Alfa Romeo Giulia GTAm  [alfa_romeo_giulia_gtam]
   B  Apex AP-0  [apex_ap_0]
   B  Apollo Evo  [apollo_evo]
@@ -270,7 +263,6 @@ none
   B  Ford Mustang RTR Spec 5 10th Anniversary  [ford_mustang_rtr_spec_5_10th_anniversary]
   S  Ford Mustang RTR Spec 5-FD  [ford_mustang_rtr_spec_5_fd]
   C  Ford Shelby GR-1  [ford_shelby_gr_1]
-  D  Ford Shelby GT350R  [ford_shelby_gt350r]
   A  Ford Shelby Super Snake  [ford_shelby_super_snake]
   A  Ford Team Fordzilla P1  [ford_team_fordzilla_p1]
   C  Formula E Gen 2 Asphalt Edition  [formula_e_gen_2_asphalt_edition]
@@ -278,14 +270,12 @@ none
   B  FV Frangivento GT65  [fv_frangivento_gt65]
   S  FV Frangivento Sorpasso GT3  [fv_frangivento_sorpasso_gt3]
   A  Genty Akylone  [genty_akylone]
-  D  Ginetta G60  [ginetta_g60]
   B  Glickenhaus 003S  [glickenhaus_003s]
   D  Glickenhaus 004C  [glickenhaus_004c]
   A  Glickenhaus 007S  [glickenhaus_007s]
   S  Hennessey Venom F5  [hennessey_venom_f5]
   D  Honda Civic Type-R  [honda_civic_type_r]
   S  HTT Locus Pléthore LC750  [htt_locus_plethore_lc750]
-  D  Hyundai Ioniq 5 N  [hyundai_ioniq_5_n]
   S  Hyundai N Vision 74 Concept  [hyundai_n_vision_74_concept]
   S  Icona Vulcano Spyder  [icona_vulcano_spyder]
   S  Icona Vulcano Titanium  [icona_vulcano_titanium]
@@ -342,7 +332,6 @@ none
   A  Lexus Electrified Sport Concept  [lexus_electrified_sport_concept]
   C  Lexus LFA Nürburgring Package  [lexus_lfa_nurburgring_package]
   B  Lotus E-R9  [lotus_e_r9]
-  D  Lotus Emira  [lotus_emira]
   B  Lotus Evija  [lotus_evija]
   C  Lotus Evora Sport 410  [lotus_evora_sport_410]
   C  Maserati Alfieri  [maserati_alfieri]
@@ -376,7 +365,6 @@ none
   S  Mosler Super GT  [mosler_super_gt]
   S  Naran Hyper Coupe  [naran_hyper_coupe]
   A  Nio EP9  [nio_ep9]
-  D  Nissan 370Z Neon Edition  [nissan_370z_neon_edition]
   S  Nissan GT-R Neon Edition  [nissan_gt_r_neon_edition]
   A  Nissan GT-R Nismo  [nissan_gt_r_nismo]
   B  Nissan GT-R50 Italdesign  [nissan_gt_r50_italdesign]
@@ -400,7 +388,6 @@ none
   C  Porsche 911 GT3 R Rennsport  [porsche_911_gt3_r_rennsport]
   B  Porsche 911 GT3 RS  [porsche_911_gt3_rs]
   B  Porsche 911 GTS Coupé  [porsche_911_gts_coupe]
-  D  Porsche 911 Targa 4S  [porsche_911_targa_4s]
   B  Porsche 911 Turbo 50 Years  [porsche_911_turbo_50_years]
   B  Porsche 917 Living Legend  [porsche_917_living_legend]
   A  Porsche 918 Spyder  [porsche_918_spyder]
@@ -413,12 +400,10 @@ none
   C  Porsche Mission R  [porsche_mission_r]
   C  Porsche Panamera Turbo S  [porsche_panamera_turbo_s]
   D  Porsche Taycan Turbo S  [porsche_taycan_turbo_s]
-  D  Praga R1  [praga_r1]
   B  Puritalia Berlinetta  [puritalia_berlinetta]
   S  Raesr Aglaia  [raesr_aglaia]
   S  Raesr Tachyon Speed  [raesr_tachyon_speed]
   C  Renault R.S. 01  [renault_rs_01]
-  D  Renault Trezor  [renault_trezor]
   C  Rezvani Beast X  [rezvani_beast_x]
   S  Rimac Concept S  [rimac_concept_s]
   S  Rimac Nevera  [rimac_nevera]

@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/G/Ginetta/g60.webp",
   "class": "D",
+  "garageOrder": 26,
   "brand": "Ginetta",
   "model": "G60",
   "normalizedKey": "ginetta_g60",

@@ -1,6 +1,6 @@
 [
   {
-    "garageOrder": 119,
+    "garageOrder": 121,
     "name": "Lamborghini Asterion",
     "normalizedKey": "lamborghini_asterion",
     "folder": "L/Lamborghini/B/Asterion"
@@ -12,13 +12,13 @@
     "folder": "L/Lamborghini/B/HuracanSTO"
   },
   {
-    "garageOrder": 130,
+    "garageOrder": 132,
     "name": "Porsche 911 GT3 RS (2023)",
     "normalizedKey": "porsche_911_gt3_rs_2023",
     "folder": "P/Porsche/B/911GT3RS2023"
   },
   {
-    "garageOrder": 131,
+    "garageOrder": 133,
     "name": "Arash AF8 Falcon Edition",
     "normalizedKey": "arash_af8_falcon_edition",
     "folder": "A/Arash/B/AF8FalconEdition"
@@ -30,7 +30,7 @@
     "folder": "C/Chevrolet/B/CorvetteGrandSport"
   },
   {
-    "garageOrder": 163,
+    "garageOrder": 160,
     "name": "Toyota Supra RZ Mark IV",
     "normalizedKey": "toyota_supra_rz_mark_iv",
     "folder": "T/Toyota/B/SupraRZMarkIV"

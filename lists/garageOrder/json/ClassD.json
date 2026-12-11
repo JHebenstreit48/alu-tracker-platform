@@ -120,6 +120,54 @@
     "folder": "L/Lamborghini/D/Countach25thAnniversary"
   },
   {
+    "garageOrder": 21,
+    "name": "Ford Shelby GT350R",
+    "normalizedKey": "ford_shelby_gt350r",
+    "folder": "F/Ford/D/ShelbyGT350R"
+  },
+  {
+    "garageOrder": 22,
+    "name": "Hyundai Ioniq 5 N",
+    "normalizedKey": "hyundai_ioniq_5_n",
+    "folder": "H/Hyundai/D/Ioniq5N"
+  },
+  {
+    "garageOrder": 23,
+    "name": "Porsche 911 Targa 4S",
+    "normalizedKey": "porsche_911_targa_4s",
+    "folder": "P/Porsche/D/911Targa4S"
+  },
+  {
+    "garageOrder": 24,
+    "name": "Lotus Emira",
+    "normalizedKey": "lotus_emira",
+    "folder": "L/Lotus/D/Emira"
+  },
+  {
+    "garageOrder": 25,
+    "name": "Praga R1",
+    "normalizedKey": "praga_r1",
+    "folder": "P/Praga/D/R1"
+  },
+  {
+    "garageOrder": 26,
+    "name": "Ginetta G60",
+    "normalizedKey": "ginetta_g60",
+    "folder": "G/Ginetta/D/G60"
+  },
+  {
+    "garageOrder": 27,
+    "name": "Renault Trezor",
+    "normalizedKey": "renault_trezor",
+    "folder": "R/Renault/D/Trezor"
+  },
+  {
+    "garageOrder": 28,
+    "name": "Nissan 370Z Neon Edition",
+    "normalizedKey": "nissan_370z_neon_edition",
+    "folder": "N/Nissan/D/370ZNeonEdition"
+  },
+  {
     "garageOrder": 30,
     "name": "Mazda RX-7 Spirit R",
     "normalizedKey": "mazda_rx_7_spirit_r",
