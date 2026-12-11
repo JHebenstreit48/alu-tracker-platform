@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/V/VLF/force1v10.webp",
   "class": "A",
+  "garageOrder": 214,
   "brand": "VLF",
   "model": "Force 1 V10",
   "normalizedKey": "vlf_force_1_v10",
@@ -13,15 +14,19 @@
   "country": ["United States of America"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
-        {
-          "name": "Soft Launch"
-        },
         {
           "area": "Daily Events",
           "section": "Exclusive",
-          "name": "Exclusive: VLF Force 1 V10 (every 2 weeks for 4 days, Cadillac Cien Concept bonus)"
+          "name": "Exclusive: VLF Force 1 V10 (weekly, Tuesday - Wednesday; Cadillac Cien Concept and BMW M4 GT3 bonus cars)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Ferrari Season",
+          "start": "2026-12-04",
+          "end": "2026-12-17"
         }
       ]
     },
@@ -38,24 +43,15 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
+        {
+          "name": "Soft Launch"
+        },
         {
           "area": "Daily Events",
           "section": "Exclusive",
-          "name": "Exclusive: VLF Force 1 V10 (weekly, Tuesday - Wednesday; Cadillac Cien Concept and BMW M4 GT3 bonus cars)"
-        }
-      ]
-    },
-    {
-      "status": "upcoming",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "Ferrari Season",
-          "start": "2026-12-04",
-          "end": "2026-12-17"
+          "name": "Exclusive: VLF Force 1 V10 (every 2 weeks for 4 days, Cadillac Cien Concept bonus)"
         }
       ]
     }

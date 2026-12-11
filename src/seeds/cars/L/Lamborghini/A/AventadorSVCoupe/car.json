@@ -2,6 +2,7 @@
   "id": 6,
   "image": "/images/cars/L/Lamborghini/aventadorsvcoupe.webp",
   "class": "A",
+  "garageOrder": 207,
   "brand": "Lamborghini",
   "model": "Aventador SV Coupé",
   "normalizedKey": "lamborghini_aventador_sv_coupe",
@@ -13,10 +14,13 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "name": "Soft Launch"
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 12 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -49,13 +53,10 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 12 (see Legend Store page: Credits dropdown)"
+          "name": "Soft Launch"
         }
       ]
     }

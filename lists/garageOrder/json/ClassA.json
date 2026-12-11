@@ -1,18 +1,72 @@
 [
   {
-    "garageOrder": 211,
+    "garageOrder": 206,
+    "name": "Pagani Zonda HP Barchetta",
+    "normalizedKey": "pagani_zonda_hp_barchetta",
+    "folder": "P/Pagani/A/ZondaHPBarchetta"
+  },
+  {
+    "garageOrder": 207,
+    "name": "Lamborghini Aventador SV Coupé",
+    "normalizedKey": "lamborghini_aventador_sv_coupe",
+    "folder": "L/Lamborghini/A/AventadorSVCoupe"
+  },
+  {
+    "garageOrder": 208,
     "name": "McMurtry Spéirling",
     "normalizedKey": "mcmurtry_speirling",
     "folder": "M/McMurtry/A/Speirling"
   },
   {
-    "garageOrder": 214,
+    "garageOrder": 209,
+    "name": "Ferrari 812 Superfast",
+    "normalizedKey": "ferrari_812_superfast",
+    "folder": "F/Ferrari/A/812Superfast"
+  },
+  {
+    "garageOrder": 210,
+    "name": "LEGO Technic McLaren Senna GTR",
+    "normalizedKey": "lego_technic_mclaren_senna_gtr",
+    "folder": "L/LegoTechnic/A/MclarenSennaGTR"
+  },
+  {
+    "garageOrder": 211,
     "name": "Chevrolet Corvette ZR1",
     "normalizedKey": "chevrolet_corvette_zr1",
     "folder": "C/Chevrolet/A/CorvetteZr1"
   },
   {
-    "garageOrder": 220,
+    "garageOrder": 212,
+    "name": "Jaguar C-X75",
+    "normalizedKey": "jaguar_c_x75",
+    "folder": "J/Jaguar/A/CX75"
+  },
+  {
+    "garageOrder": 213,
+    "name": "LEGO Technic Aston Martin Valkyrie",
+    "normalizedKey": "lego_technic_aston_martin_valkyrie",
+    "folder": "L/LegoTechnic/A/AstonMartinValkyrie"
+  },
+  {
+    "garageOrder": 214,
+    "name": "VLF Force 1 V10",
+    "normalizedKey": "vlf_force_1_v10",
+    "folder": "V/VLF/A/Force1V10"
+  },
+  {
+    "garageOrder": 215,
+    "name": "Ford GT Frankie Edition",
+    "normalizedKey": "ford_gt_frankie_edition",
+    "folder": "F/Ford/A/GTFrankieEdition"
+  },
+  {
+    "garageOrder": 216,
+    "name": "McLaren Senna GTR",
+    "normalizedKey": "mclaren_senna_gtr",
+    "folder": "M/McLaren/A/SennaGTR"
+  },
+  {
+    "garageOrder": 217,
     "name": "Formula E Gen 4",
     "normalizedKey": "formula_e_gen_4",
     "folder": "F/FormulaE/A/gen4"

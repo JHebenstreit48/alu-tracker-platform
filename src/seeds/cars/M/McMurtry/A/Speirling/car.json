@@ -1,27 +1,26 @@
 {
-  "id": 253,
+  "id": 1,
   "image": "/images/cars/M/McMurtry/speirling.webp",
   "class": "A",
-  "garageOrder": 211,
+  "garageOrder": 208,
   "brand": "McMurtry",
   "model": "Spéirling",
   "normalizedKey": "mcmurtry_speirling",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Asphalt Fandom Wiki", "Community spreadsheet"],
+  "sources": ["MEI", "Asphalt Fandom Wiki", "Community spreadsheet", "My own in-game research"],
   "rarity": "Epic",
   "stars": 5,
   "country": ["United Kingdom"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
           "area": "Daily Events",
-          "section": "Unleashed",
-          "name": "McMurtry Spéirling: Trial, Unleashed & Contest (Supercharged Summer Update - up to 30 blueprints)",
-          "start": "2024-07-10",
-          "end": "2024-07-24"
+          "section": "Cups",
+          "pack": "A",
+          "from": ["Class A Cup", "Open Class Cup"]
         }
       ]
     },
@@ -38,13 +37,14 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
           "area": "Daily Events",
-          "section": "Cups",
-          "pack": "A",
-          "from": ["Class A Cup", "Open Class Cup"]
+          "section": "Unleashed",
+          "name": "McMurtry Spéirling: Trial, Unleashed & Contest (Supercharged Summer Update - up to 30 blueprints)",
+          "start": "2024-07-10",
+          "end": "2024-07-24"
         }
       ]
     }
