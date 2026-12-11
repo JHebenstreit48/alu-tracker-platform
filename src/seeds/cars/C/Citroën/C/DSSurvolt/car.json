@@ -2,7 +2,7 @@
   "id": 1,
   "image": "/images/cars/C/Citroën/dssurvolt.webp",
   "class": "C",
-  "garageOrder": 58,
+  "garageOrder": 60,
   "brand": "Citroën",
   "model": "DS Survolt",
   "normalizedKey": "citroen_ds_survolt",
