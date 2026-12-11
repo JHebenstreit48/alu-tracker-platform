@@ -10,7 +10,7 @@
   "sources": ["My own in-game research", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "Germany",
+  "country": ["Germany"],
   "blueprints1Star": 25,
   "blueprints2Star": 30,
   "blueprints3Star": 35,

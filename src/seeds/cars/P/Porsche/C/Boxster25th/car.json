@@ -11,7 +11,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Uncommon",
   "stars": 3,
-  "country": "Germany",
+  "country": ["Germany"],
   "obtainableVia": [],
   "added": "Winterfest",
   "addedWith": "LP",

@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/H/Hyundai/nvision74concept.webp",
   "class": "S",
+  "garageOrder": 282,
   "brand": "Hyundai",
   "model": "N Vision 74 Concept",
   "normalizedKey": "hyundai_n_vision_74_concept",
@@ -11,7 +12,7 @@
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "South Korea",
+  "country": ["South Korea"],
   "obtainableVia": [
     {
       "status": "original",

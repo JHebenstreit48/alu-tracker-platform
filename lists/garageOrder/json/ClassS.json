@@ -1,15 +1,39 @@
 [
   {
-    "garageOrder": 284,
+    "garageOrder": 280,
+    "name": "Jaguar XJ220S TWR",
+    "normalizedKey": "jaguar_xj220s_twr",
+    "folder": "J/Jaguar/S/XJ220STWR"
+  },
+  {
+    "garageOrder": 281,
+    "name": "Lamborghini Egoista",
+    "normalizedKey": "lamborghini_egoista",
+    "folder": "L/Lamborghini/S/Egoista"
+  },
+  {
+    "garageOrder": 282,
+    "name": "Hyundai N Vision 74 Concept",
+    "normalizedKey": "hyundai_n_vision_74_concept",
+    "folder": "H/Hyundai/S/NVision74Concept"
+  },
+  {
+    "garageOrder": 283,
     "name": "Chrysler ME 412",
     "normalizedKey": "chrysler_me_412",
     "folder": "C/Chrysler/S/me412"
   },
   {
-    "garageOrder": 285,
+    "garageOrder": 284,
     "name": "Hennessey Venom GT",
     "normalizedKey": "hennessey_venom_gt",
     "folder": "H/Hennessey/S/VenomGT"
+  },
+  {
+    "garageOrder": 285,
+    "name": "Trion Nemesis",
+    "normalizedKey": "trion_nemesis",
+    "folder": "T/Trion/S/Nemesis"
   },
   {
     "garageOrder": 294,

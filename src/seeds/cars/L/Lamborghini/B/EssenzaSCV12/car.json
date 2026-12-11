@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/L/Lamborghini/essenzascv12.webp",
   "class": "B",
+  "garageOrder": 165,
   "brand": "Lamborghini",
   "model": "Essenza SCV12",
   "normalizedKey": "lamborghini_essenza_scv12",
@@ -11,8 +12,7 @@
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Italy",
-  "epics": 8,
+  "country": ["Italy"],
   "obtainableVia": [],
   "added": "Italian Season",
   "addedWith": "Grand Prix",
@@ -21,6 +21,5 @@
   "blueprints2Star": 26,
   "blueprints3Star": 34,
   "blueprints4Star": 40,
-  "blueprints5Star": 62,
-  "Tags": "Europe"
+  "blueprints5Star": 62
 }

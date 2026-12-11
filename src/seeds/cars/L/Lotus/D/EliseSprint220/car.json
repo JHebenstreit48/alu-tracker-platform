@@ -11,7 +11,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "United Kingdom",
+  "country": ["United Kingdom"],
   "epics": 4,
   "obtainableVia": ["Garage Level 5"],
   "added": "Community Update",

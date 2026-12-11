@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "Australia",
+  "country": ["Australia"],
   "epics": 4,
   "obtainableVia": ["Garage Level 43", "Showroom"],
   "added": "New Breed Rivals",

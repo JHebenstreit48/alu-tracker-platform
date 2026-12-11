@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "Germany",
+  "country": ["Germany"],
   "epics": 12,
   "obtainableVia": ["Garage Level 14"],
   "added": "Soft Launch",

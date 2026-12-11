@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Italy",
+  "country": ["Italy"],
   "epics": 16,
   "obtainableVia": ["VIP Store", "Garage Level 54"],
   "added": "Italian Season",

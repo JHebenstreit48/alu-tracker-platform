@@ -11,7 +11,7 @@
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Denmark",
+  "country": ["Denmark"],
   "obtainableVia": ["Grand Prix"],
   "added": "European Season",
   "addedWith": "Grand Prix",

@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "United Kingdom",
+  "country": ["United Kingdom"],
   "epics": 4,
   "obtainableVia": ["Legend Pass"],
   "added": "Speed Parade/Haunted Wheels",

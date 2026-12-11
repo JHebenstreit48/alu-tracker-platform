@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "Germany",
+  "country": ["Germany"],
   "obtainableVia": [""],
   "blueprints1Star": 55,
   "blueprints2Star": 35,

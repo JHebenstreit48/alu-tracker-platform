@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "Italy",
+  "country": ["Italy"],
   "epics": 4,
   "obtainableVia": ["Garage Level 8"],
   "added": "Soft Launch",

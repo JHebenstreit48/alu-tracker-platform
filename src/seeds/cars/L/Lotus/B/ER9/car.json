@@ -12,7 +12,7 @@
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "United Kingdom",
+  "country": ["United Kingdom"],
   "obtainableVia": [],
   "added": "Supercharged Summer",
   "addedWith": "Special Events",

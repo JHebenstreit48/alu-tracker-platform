@@ -10,7 +10,7 @@
   "sources": ["Asphalt Fandom Wiki", "MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "Germany",
+  "country": ["Germany"],
   "obtainableVia": ["Porsche of Legends Update"],
   "blueprints1Star": 50,
   "blueprints2Star": 29,

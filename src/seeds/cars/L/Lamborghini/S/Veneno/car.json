@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Italy",
+  "country": ["Italy"],
   "epics": 16,
   "obtainableVia": ["Career", "Garage Level 51"],
   "added": "Lamborghini Season",

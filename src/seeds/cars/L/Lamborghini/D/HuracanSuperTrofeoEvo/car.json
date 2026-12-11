@@ -12,7 +12,7 @@
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Italy",
+  "country": ["Italy"],
   "obtainableVia": [],
   "added": "Full Throttle",
   "addedWith": "GP",

@@ -2,6 +2,7 @@
   "id": 8,
   "image": "/images/cars/L/Lamborghini/invencible.webp",
   "class": "B",
+  "garageOrder": 171,
   "brand": "Lamborghini",
   "model": "Invencible",
   "normalizedKey": "lamborghini_invencible",

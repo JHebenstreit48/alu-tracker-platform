@@ -11,7 +11,7 @@
   "rarity": "Rare",
   "stars": 4,
   "keyCar": true,
-  "country": "Italy",
+  "country": ["Italy"],
   "epics": 4,
   "obtainableVia": ["Key Hunt"],
   "added": "Italian Season",

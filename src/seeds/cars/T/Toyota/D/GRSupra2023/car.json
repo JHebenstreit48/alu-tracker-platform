@@ -11,7 +11,7 @@
   "sources": ["MEI", "My own in-game research", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "Japan",
+  "country": ["Japan"],
   "obtainableVia": [
     {
       "status": "original",

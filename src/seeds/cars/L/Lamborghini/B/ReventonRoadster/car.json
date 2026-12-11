@@ -11,7 +11,7 @@
   "rarity": "Epic",
   "stars": 5,
   "keyCar": true,
-  "country": "Italy",
+  "country": ["Italy"],
   "obtainableVia": ["Special Events"],
   "added": "Raging Bull Season",
   "addedWith": "Grand Prix",

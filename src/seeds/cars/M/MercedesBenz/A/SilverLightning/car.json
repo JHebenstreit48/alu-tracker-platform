@@ -10,7 +10,7 @@
   "sources": ["Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Germany",
+  "country": ["Germany"],
   "obtainableVia": ["Drive Syndicate"],
   "blueprints1Star": 30,
   "blueprints2Star": 35,

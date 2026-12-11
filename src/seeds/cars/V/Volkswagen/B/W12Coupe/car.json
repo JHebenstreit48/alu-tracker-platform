@@ -12,7 +12,7 @@
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Germany",
+  "country": ["Germany"],
   "epics": 12,
   "obtainableVia": [
     {

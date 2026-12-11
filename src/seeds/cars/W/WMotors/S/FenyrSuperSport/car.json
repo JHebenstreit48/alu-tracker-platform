@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "United Arab Emirates",
+  "country": ["United Arab Emirates"],
   "epics": 16,
   "obtainableVia": [],
   "added": "Soft Launch",

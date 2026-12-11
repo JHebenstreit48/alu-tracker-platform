@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/J/Jaguar/xj220stwr.webp",
   "class": "S",
+  "garageOrder": 280,
   "brand": "Jaguar",
   "model": "XJ220S TWR",
   "normalizedKey": "jaguar_xj220s_twr",
@@ -14,55 +15,13 @@
   "country": ["United Kingdom"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Jaguar XJ220S TWR Grand Prix (British Tour Stop 3 - key)",
-          "start": "2022-03-11",
-          "end": "2022-03-22"
-        },
-        {
-          "area": "Daily Events",
-          "section": "Star Hunt",
-          "name": "Jaguar XJ220S TWR (British Tour Stop 3 - 8 blueprints)",
-          "start": "2022-03-11",
-          "end": "2022-03-21"
-        },
-        {
-          "area": "Special Events",
-          "section": "Passport Events",
-          "name": "Jaguar XJ220S TWR Passport Event (British Tour Stop 3 - 21 blueprints)",
-          "start": "2022-03-16",
-          "end": "2022-03-26"
-        },
-        {
-          "area": "Daily Events",
-          "section": "Epic Hunt",
-          "name": "Jaguar XJ220S TWR (British Tour Stop 3 - Epic Import Parts)",
-          "start": "2022-03-18",
-          "end": "2022-03-28"
-        },
-        {
-          "area": "Passes",
-          "section": "Season Pass",
-          "name": "British Tour Season Free Pass (1 blueprint)",
-          "start": "2022-02-10",
-          "end": "2022-04-07"
-        },
-        {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "British Tour Season (5 blueprints, in-app purchase)",
-          "start": "2022-02-10",
-          "end": "2022-04-07"
-        },
-        {
-          "area": "Login Rewards",
-          "name": "British Tour login gift (1 blueprint and 2 packs)",
-          "start": "2022-02-12",
-          "end": "2022-02-12"
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Trade Coins",
+          "name": "Unlocks in the Legend Store at Garage Level 60 (Collector Stage II) - 4,000 Trade Coins per blueprint"
         }
       ]
     },
@@ -117,13 +76,55 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Trade Coins",
-          "name": "Unlocks in the Legend Store at Garage Level 60 (Collector Stage II) - 4,000 Trade Coins per blueprint"
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Jaguar XJ220S TWR Grand Prix (British Tour Stop 3 - key)",
+          "start": "2022-03-11",
+          "end": "2022-03-22"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Star Hunt",
+          "name": "Jaguar XJ220S TWR (British Tour Stop 3 - 8 blueprints)",
+          "start": "2022-03-11",
+          "end": "2022-03-21"
+        },
+        {
+          "area": "Special Events",
+          "section": "Passport Events",
+          "name": "Jaguar XJ220S TWR Passport Event (British Tour Stop 3 - 21 blueprints)",
+          "start": "2022-03-16",
+          "end": "2022-03-26"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Epic Hunt",
+          "name": "Jaguar XJ220S TWR (British Tour Stop 3 - Epic Import Parts)",
+          "start": "2022-03-18",
+          "end": "2022-03-28"
+        },
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "British Tour Season Free Pass (1 blueprint)",
+          "start": "2022-02-10",
+          "end": "2022-04-07"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "British Tour Season (5 blueprints, in-app purchase)",
+          "start": "2022-02-10",
+          "end": "2022-04-07"
+        },
+        {
+          "area": "Login Rewards",
+          "name": "British Tour login gift (1 blueprint and 2 packs)",
+          "start": "2022-02-12",
+          "end": "2022-02-12"
         }
       ]
     }

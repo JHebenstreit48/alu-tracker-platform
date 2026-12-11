@@ -10,7 +10,7 @@
   "sources": ["Asphalt Fandom Wiki", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Germany",
+  "country": ["Germany"],
   "obtainableVia": [
     {
       "status": "original",

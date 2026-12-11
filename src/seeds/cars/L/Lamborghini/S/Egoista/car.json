@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/L/Lamborghini/egoista.webp",
   "class": "S",
+  "garageOrder": 281,
   "brand": "Lamborghini",
   "model": "Egoista",
   "normalizedKey": "lamborghini_egoista",
@@ -10,8 +11,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Italy",
-  "epics": 16,
+  "country": ["Italy"],
   "obtainableVia": ["Exclusive"],
   "added": "Soft Launch",
   "addedWith": null,
@@ -21,6 +21,5 @@
   "blueprints3Star": 16,
   "blueprints4Star": 25,
   "blueprints5Star": 38,
-  "blueprints6Star": 48,
-  "Tags": "Electric; Europe; Hyper"
+  "blueprints6Star": 48
 }

@@ -12,7 +12,7 @@
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
-  "country": "Sweden",
+  "country": ["Sweden"],
   "obtainableVia": [
     {
       "status": "original",

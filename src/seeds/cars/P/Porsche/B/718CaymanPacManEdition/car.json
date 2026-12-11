@@ -10,7 +10,7 @@
   "sources": ["Nox Fury Patch Notes Video", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 6,
-  "country": "Germany",
+  "country": ["Germany"],
   "obtainableVia": [
     {
       "status": "original",

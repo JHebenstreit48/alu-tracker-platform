@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/L/Lotus/evorasport410.webp",
   "class": "C",
+  "garageOrder": 53,
   "brand": "Lotus",
   "model": "Evora Sport 410",
   "normalizedKey": "lotus_evora_sport_410",

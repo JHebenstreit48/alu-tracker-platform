@@ -36,10 +36,34 @@
     "folder": "T/Toyota/B/SupraRZMarkIV"
   },
   {
-    "garageOrder": 165,
+    "garageOrder": 161,
+    "name": "Apollo N",
+    "normalizedKey": "apollo_n",
+    "folder": "A/Apollo/B/N"
+  },
+  {
+    "garageOrder": 162,
     "name": "BMW M Hybrid V8",
     "normalizedKey": "bmw_m_hybrid_v8",
     "folder": "B/BMW/B/MHybridV8"
+  },
+  {
+    "garageOrder": 163,
+    "name": "Mercedes-Benz SLR McLaren",
+    "normalizedKey": "mercedes_benz_slr_mclaren",
+    "folder": "M/MercedesBenz/B/SLRMcLaren"
+  },
+  {
+    "garageOrder": 164,
+    "name": "Aston Martin DBS Superleggera",
+    "normalizedKey": "aston_martin_dbs_superleggera",
+    "folder": "A/AstonMartin/B/DBSSuperleggera"
+  },
+  {
+    "garageOrder": 165,
+    "name": "Lamborghini Essenza SCV12",
+    "normalizedKey": "lamborghini_essenza_scv12",
+    "folder": "L/Lamborghini/B/EssenzaSCV12"
   },
   {
     "garageOrder": 166,
@@ -49,9 +73,33 @@
   },
   {
     "garageOrder": 167,
-    "name": "Aston Martin DBS Superleggera",
-    "normalizedKey": "aston_martin_dbs_superleggera",
-    "folder": "A/AstonMartin/B/DBSSuperleggera"
+    "name": "McLaren 600LT Spider",
+    "normalizedKey": "mclaren_600lt_spider",
+    "folder": "M/McLaren/B/600LTSpider"
+  },
+  {
+    "garageOrder": 168,
+    "name": "Puritalia Berlinetta",
+    "normalizedKey": "puritalia_berlinetta",
+    "folder": "P/Puritalia/B/Berlinetta"
+  },
+  {
+    "garageOrder": 169,
+    "name": "McLaren Solus GT",
+    "normalizedKey": "mclaren_solus_gt",
+    "folder": "M/McLaren/B/SolusGT"
+  },
+  {
+    "garageOrder": 170,
+    "name": "Toyota GR Super Sport Concept",
+    "normalizedKey": "toyota_gr_super_sport_concept",
+    "folder": "T/Toyota/B/GRSuperSportConcept"
+  },
+  {
+    "garageOrder": 171,
+    "name": "Lamborghini Invencible",
+    "normalizedKey": "lamborghini_invencible",
+    "folder": "L/Lamborghini/B/Invencible"
   },
   {
     "garageOrder": 172,

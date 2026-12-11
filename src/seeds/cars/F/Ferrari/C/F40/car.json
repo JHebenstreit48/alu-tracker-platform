@@ -10,7 +10,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "Italy",
+  "country": ["Italy"],
   "epics": 8,
   "obtainableVia": ["Car Hunt"],
   "added": "Ferrari Season",

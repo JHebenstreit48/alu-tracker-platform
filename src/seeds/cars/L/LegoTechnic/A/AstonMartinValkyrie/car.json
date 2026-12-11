@@ -10,7 +10,7 @@
   "sources": ["Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet"],
   "rarity": "Epic",
   "stars": 5,
-  "country": "United Kingdom",
+  "country": ["United Kingdom"],
   "obtainableVia": [],
   "blueprints1Star": 30,
   "blueprints2Star": 35,
