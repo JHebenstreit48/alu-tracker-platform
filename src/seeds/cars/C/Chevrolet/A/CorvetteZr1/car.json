@@ -2,7 +2,7 @@
   "id": 1,
   "image": "/images/cars/C/Chevrolet/corvettezr1.webp",
   "class": "A",
-  "garageOrder": 214,
+  "garageOrder": 211,
   "brand": "Chevrolet",
   "model": "Corvette ZR1",
   "normalizedKey": "chevrolet_corvette_zr1",
@@ -13,18 +13,6 @@
   "stars": 5,
   "country": ["United States of America"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Drive Syndicate",
-          "name": "Drive Syndicate 2: Rimac C_Two, now Nevera (Stalwart Monkey chapters - 10 blueprints, plus the Corvette ZR1 Card Pack in the Syndicate Store)",
-          "start": "2019-12-13",
-          "end": "2020-01-24"
-        }
-      ]
-    },
     {
       "status": "inactive",
       "methods": [
@@ -72,6 +60,18 @@
           "name": "EVO Special Event: Ferrari SF90 Stradale (up to 15 blueprints, Phantom Riders Update)",
           "start": "2025-10-16",
           "end": "2025-10-27"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 2: Rimac C_Two, now Nevera (Stalwart Monkey chapters - 10 blueprints, plus the Corvette ZR1 Card Pack in the Syndicate Store)",
+          "start": "2019-12-13",
+          "end": "2020-01-24"
         }
       ]
     }

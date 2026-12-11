@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/M/McLaren/sennagtr.webp",
   "class": "A",
+  "garageOrder": 216,
   "brand": "McLaren",
   "model": "Senna GTR",
   "normalizedKey": "mclaren_senna_gtr",
@@ -11,7 +12,6 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["United Kingdom"],
-  "epics": 12,
   "obtainableVia": ["Garage Level 29"],
   "added": "British Tour",
   "addedWith": "Tour",
@@ -20,6 +20,5 @@
   "blueprints2Star": 23,
   "blueprints3Star": 27,
   "blueprints4Star": 36,
-  "blueprints5Star": 51,
-  "Tags": "Europe"
+  "blueprints5Star": 51
 }

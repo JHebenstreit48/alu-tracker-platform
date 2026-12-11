@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/C/Citroën/gtbycitroen.webp",
   "class": "A",
+  "garageOrder": 231,
   "brand": "Citroën",
   "model": "GT by Citroën",
   "normalizedKey": "citroen_gt_by_citroen",
@@ -13,12 +14,13 @@
   "country": ["France"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Drive Syndicate",
-          "name": "Drive Syndicate 3 (Full Throttle Update - 30 blueprints, plus 10 in the Syndicate Market at 675,000 Syndicate Points)"
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 33 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -45,13 +47,12 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 33 (see Legend Store page: Credits dropdown)"
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 3 (Full Throttle Update - 30 blueprints, plus 10 in the Syndicate Market at 675,000 Syndicate Points)"
         }
       ]
     }

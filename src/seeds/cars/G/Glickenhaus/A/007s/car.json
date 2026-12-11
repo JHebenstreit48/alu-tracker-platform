@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/G/Glickenhaus/007s.webp",
   "class": "A",
+  "garageOrder": 230,
   "brand": "Glickenhaus",
   "model": "007S",
   "normalizedKey": "glickenhaus_007s",
@@ -12,19 +13,18 @@
   "stars": 6,
   "keyCar": true,
   "country": ["United States of America"],
-  "epics": 16,
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Grand Prix (Festive Season)"]
+      "status": "current",
+      "methods": ["Prototype Racing Spotlight (Audi Season)"]
     },
     {
       "status": "inactive",
       "methods": ["Grand Prix Rerun", "Special Hunt", "My Hero Academia Special Event", "Multiplayer - (Festive Fury Update)", "Spotlight"]
     },
     {
-      "status": "current",
-      "methods": ["Prototype Racing Spotlight (Audi Season)"]
+      "status": "original",
+      "methods": ["Grand Prix (Festive Season)"]
     }
   ],
   "addedDate": "16/12/2021",

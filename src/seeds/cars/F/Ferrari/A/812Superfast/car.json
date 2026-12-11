@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/F/Ferrari/812superfast.webp",
   "class": "A",
+  "garageOrder": 209,
   "brand": "Ferrari",
   "model": "812 Superfast",
   "normalizedKey": "ferrari_812_superfast",
@@ -11,7 +12,6 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["Italy"],
-  "epics": 12,
   "obtainableVia": ["Trade Credits"],
   "added": "Summer",
   "addedWith": "DS",
@@ -20,6 +20,5 @@
   "blueprints2Star": 23,
   "blueprints3Star": 27,
   "blueprints4Star": 36,
-  "blueprints5Star": 51,
-  "Tags": "Europe"
+  "blueprints5Star": 51
 }

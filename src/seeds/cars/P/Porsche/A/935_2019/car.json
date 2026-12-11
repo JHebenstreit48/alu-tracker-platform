@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/P/Porsche/9352019.webp",
   "class": "A",
+  "garageOrder": 232,
   "brand": "Porsche",
   "model": "935 (2019)",
   "normalizedKey": "porsche_935_2019",
@@ -14,12 +15,12 @@
   "country": ["Germany"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Grand Prix (Wanderlust and Fifth Anniversary Season Update)"]
-    },
-    {
       "status": "inactive",
       "methods": ["Grand Prix", "Grand Prix Rerun (Festive Sparks and Dragon Race Update)", "Special Hunt (Oct 7-22, 2025)"]
+    },
+    {
+      "status": "original",
+      "methods": ["Grand Prix (Wanderlust and Fifth Anniversary Season Update)"]
     }
   ],
   "addedDate": "31/05/2023",
