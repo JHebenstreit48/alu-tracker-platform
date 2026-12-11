@@ -2,7 +2,7 @@
   "id": 1,
   "image": "/images/cars/C/Chrysler/me412.webp",
   "class": "S",
-  "garageOrder": 284,
+  "garageOrder": 283,
   "brand": "Chrysler",
   "model": "ME 412",
   "normalizedKey": "chrysler_me_412",
@@ -14,14 +14,12 @@
   "country": ["United States of America"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "name": "Chrysler ME412 Special Event",
-          "start": "2023-01-12",
-          "end": "2023-02-02",
-          "objective": "Stage 1 required the Winterfest Legend Pass"
+          "area": "Cups",
+          "pack": "Class S Pack",
+          "from": ["Class S Cup", "Miscellaneous Events"]
         }
       ]
     },
@@ -45,12 +43,14 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Cups",
-          "pack": "Class S Pack",
-          "from": ["Class S Cup"]
+          "area": "Special Events",
+          "name": "Chrysler ME412 Special Event",
+          "start": "2023-01-12",
+          "end": "2023-02-02",
+          "objective": "Stage 1 required the Winterfest Legend Pass"
         }
       ]
     }
