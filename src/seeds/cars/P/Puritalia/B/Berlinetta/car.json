@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/P/Puritalia/berlinetta.webp",
   "class": "B",
+  "garageOrder": 168,
   "brand": "Puritalia",
   "model": "Berlinetta",
   "normalizedKey": "puritalia_berlinetta",

@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/D/Donkervoort/d8gtoindividualseries.webp",
   "class": "C",
+  "garageOrder": 59,
   "brand": "Donkervoort",
   "model": "D8 GTO Individual Series",
   "normalizedKey": "donkervoort_d8_gto_individual_series",

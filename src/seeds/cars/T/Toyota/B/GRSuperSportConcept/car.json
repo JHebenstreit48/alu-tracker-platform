@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/T/Toyota/grsupersportconcept.webp",
   "class": "B",
+  "garageOrder": 170,
   "brand": "Toyota",
   "model": "GR Super Sport Concept",
   "normalizedKey": "toyota_gr_super_sport_concept",

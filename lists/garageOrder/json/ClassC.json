@@ -24,6 +24,48 @@
     "folder": "C/Chevrolet/C/CamaroZl150thEdition"
   },
   {
+    "garageOrder": 53,
+    "name": "Lotus Evora Sport 410",
+    "normalizedKey": "lotus_evora_sport_410",
+    "folder": "L/Lotus/C/EvoraSport410"
+  },
+  {
+    "garageOrder": 54,
+    "name": "Mercedes-Benz AMG GT S",
+    "normalizedKey": "mercedes_benz_amg_gt_s",
+    "folder": "M/MercedesBenz/C/AmgGtS"
+  },
+  {
+    "garageOrder": 55,
+    "name": "BMW M4 GTS",
+    "normalizedKey": "bmw_m4_gts",
+    "folder": "B/BMW/C/M4GTS"
+  },
+  {
+    "garageOrder": 56,
+    "name": "Rezvani Beast X",
+    "normalizedKey": "rezvani_beast_x",
+    "folder": "R/Rezvani/C/BeastX"
+  },
+  {
+    "garageOrder": 57,
+    "name": "Jaguar XKR-S GT",
+    "normalizedKey": "jaguar_xkr_s_gt",
+    "folder": "J/Jaguar/C/XKRSGT"
+  },
+  {
+    "garageOrder": 58,
+    "name": "Aston Martin V12 Speedster",
+    "normalizedKey": "aston_martin_v12_speedster",
+    "folder": "A/AstonMartin/C/V12Speedster"
+  },
+  {
+    "garageOrder": 59,
+    "name": "Donkervoort D8 GTO Individual Series",
+    "normalizedKey": "donkervoort_d8_gto_individual_series",
+    "folder": "D/Donkervoort/C/D8GTOIndividualSeries"
+  },
+  {
     "garageOrder": 60,
     "name": "Citroën DS Survolt",
     "normalizedKey": "citroen_ds_survolt",
