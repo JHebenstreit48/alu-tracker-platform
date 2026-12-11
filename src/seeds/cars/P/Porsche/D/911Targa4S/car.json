@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/P/Porsche/911targa4s.webp",
   "class": "D",
+  "garageOrder": 23,
   "brand": "Porsche",
   "model": "911 Targa 4S",
   "normalizedKey": "porsche_911_targa_4s",

@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/V/Volkswagen/w12coupe.webp",
   "class": "B",
+  "garageOrder": 189,
   "brand": "Volkswagen",
   "model": "W12 Coupé",
   "normalizedKey": "volkswagen_w12_coupe",

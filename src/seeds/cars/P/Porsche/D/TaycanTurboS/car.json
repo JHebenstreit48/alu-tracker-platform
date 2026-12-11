@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/P/Porsche/taycanturbos.webp",
   "class": "D",
+  "garageOrder": 31,
   "brand": "Porsche",
   "model": "Taycan Turbo S",
   "normalizedKey": "porsche_taycan_turbo_s",

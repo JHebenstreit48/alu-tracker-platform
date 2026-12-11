@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/D/DSAutomobiles/dsetenseperformance.webp",
   "class": "D",
+  "garageOrder": 43,
   "brand": "DS Automobiles",
   "model": "DS E-Tense Performance",
   "normalizedKey": "ds_automobiles_ds_e_tense_performance",

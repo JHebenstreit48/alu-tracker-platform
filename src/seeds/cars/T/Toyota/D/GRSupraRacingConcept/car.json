@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/T/Toyota/grsupraracingconcept.webp",
   "class": "D",
+  "garageOrder": 37,
   "brand": "Toyota",
   "model": "GR Supra Racing Concept",
   "normalizedKey": "toyota_gr_supra_racing_concept",

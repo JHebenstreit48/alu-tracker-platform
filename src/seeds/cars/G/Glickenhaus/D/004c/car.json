@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/G/Glickenhaus/004c.webp",
   "class": "D",
+  "garageOrder": 42,
   "brand": "Glickenhaus",
   "model": "004C",
   "normalizedKey": "glickenhaus_004c",

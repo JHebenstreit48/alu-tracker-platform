@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/T/TVR/griffith.webp",
   "class": "D",
+  "garageOrder": 32,
   "brand": "TVR",
   "model": "Griffith",
   "normalizedKey": "tvr_griffith",

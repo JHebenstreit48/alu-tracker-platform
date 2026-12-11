@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/B/BMW/30cslhommage.webp",
   "class": "C",
+  "garageOrder": 50,
   "brand": "BMW",
   "model": "3.0 CSL Hommage",
   "normalizedKey": "bmw_30_csl_hommage",

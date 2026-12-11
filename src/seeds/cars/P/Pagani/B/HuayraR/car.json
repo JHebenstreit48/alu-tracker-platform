@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/P/Pagani/huayrar.webp",
   "class": "B",
+  "garageOrder": 190,
   "brand": "Pagani",
   "model": "Huayra R",
   "normalizedKey": "pagani_huayra_r",

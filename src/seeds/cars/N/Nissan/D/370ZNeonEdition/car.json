@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/N/Nissan/370zneonedition.webp",
   "class": "D",
+  "garageOrder": 28,
   "brand": "Nissan",
   "model": "370Z Neon Edition",
   "normalizedKey": "nissan_370z_neon_edition",

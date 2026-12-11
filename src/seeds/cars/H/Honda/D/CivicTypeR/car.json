@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/H/Honda/civictyper.webp",
   "class": "D",
+  "garageOrder": 29,
   "brand": "Honda",
   "model": "Civic Type-R",
   "normalizedKey": "honda_civic_type_r",

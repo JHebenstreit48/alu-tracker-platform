@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/L/Lotus/emira.webp",
   "class": "D",
+  "garageOrder": 24,
   "brand": "Lotus",
   "model": "Emira",
   "normalizedKey": "lotus_emira",
@@ -10,8 +11,7 @@
   "sources": ["MEI", "Community spreadsheet"],
   "rarity": "Rare",
   "stars": 4,
-  "country": "United Kingdom",
-  "epics": 4,
+  "country": ["United Kingdom"],
   "obtainableVia": ["Showroom", "Garage Level 22"],
   "added": "British Tour",
   "addedWith": "Car Hunt",
@@ -19,6 +19,5 @@
   "blueprints1Star": 30,
   "blueprints2Star": 23,
   "blueprints3Star": 33,
-  "blueprints4Star": 42,
-  "Tags": "Europe; Super Car"
+  "blueprints4Star": 42
 }

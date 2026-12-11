@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/P/Praga/r1.webp",
   "class": "D",
+  "garageOrder": 25,
   "brand": "Praga",
   "model": "R1",
   "normalizedKey": "praga_r1",
