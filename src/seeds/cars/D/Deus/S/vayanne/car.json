@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/D/Deus/vayanne.webp",
   "class": "S",
+  "garageOrder": 348,
   "brand": "Deus",
   "model": "Vayanne",
   "normalizedKey": "deus_vayanne",

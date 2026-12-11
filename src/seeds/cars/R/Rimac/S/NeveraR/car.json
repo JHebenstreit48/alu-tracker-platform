@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/R/Rimac/neverar.webp",
   "class": "S",
+  "garageOrder": 346,
   "brand": "Rimac",
   "model": "Nevera R",
   "normalizedKey": "rimac_nevera_r",

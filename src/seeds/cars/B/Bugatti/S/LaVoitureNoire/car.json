@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/B/Bugatti/lavoiturenoire.webp",
   "class": "S",
+  "garageOrder": 343,
   "brand": "Bugatti",
   "model": "La Voiture Noire",
   "normalizedKey": "bugatti_la_voiture_noire",

@@ -2,6 +2,7 @@
   "id": 8,
   "image": "/images/cars/K/Koenigsegg/oneTo1.webp",
   "class": "S",
+  "garageOrder": 347,
   "brand": "Koenigsegg",
   "model": "One:1",
   "normalizedKey": "koenigsegg_one1",
