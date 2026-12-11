@@ -24,6 +24,12 @@
     "folder": "N/Nissan/D/LeafNismoRC"
   },
   {
+    "garageOrder": 5,
+    "name": "Nissan 370Z Nismo",
+    "normalizedKey": "nissan_370z_nismo",
+    "folder": "N/Nissan/D/370ZNismo"
+  },
+  {
     "garageOrder": 6,
     "name": "KTM X-Bow GTX",
     "normalizedKey": "ktm_x_bow_gtx",
@@ -66,10 +72,52 @@
     "folder": "B/BMW/D/i8Roadster"
   },
   {
+    "garageOrder": 13,
+    "name": "Peugeot SR1",
+    "normalizedKey": "peugeot_sr1",
+    "folder": "P/Peugeot/D/SR1"
+  },
+  {
+    "garageOrder": 14,
+    "name": "Porsche 911 Carrera RS 3.8",
+    "normalizedKey": "porsche_911_carrera_rs_38",
+    "folder": "P/Porsche/D/911CarreraRS38"
+  },
+  {
+    "garageOrder": 15,
+    "name": "Porsche 718 Cayman",
+    "normalizedKey": "porsche_718_cayman",
+    "folder": "P/Porsche/D/718Cayman"
+  },
+  {
+    "garageOrder": 16,
+    "name": "Infiniti Project Black S",
+    "normalizedKey": "infiniti_project_black_s",
+    "folder": "I/Infiniti/D/ProjectBlackS"
+  },
+  {
+    "garageOrder": 17,
+    "name": "Lotus Elise Sprint 220",
+    "normalizedKey": "lotus_elise_sprint_220",
+    "folder": "L/Lotus/D/EliseSprint220"
+  },
+  {
     "garageOrder": 18,
     "name": "Lotus Emeya",
     "normalizedKey": "lotus_emeya",
     "folder": "L/Lotus/D/Emeya"
+  },
+  {
+    "garageOrder": 19,
+    "name": "Toyota GR Supra 2023",
+    "normalizedKey": "toyota_gr_supra_2023",
+    "folder": "T/Toyota/D/GRSupra2023"
+  },
+  {
+    "garageOrder": 20,
+    "name": "Lamborghini Countach 25th Anniversary",
+    "normalizedKey": "lamborghini_countach_25th_anniversary",
+    "folder": "L/Lamborghini/D/Countach25thAnniversary"
   },
   {
     "garageOrder": 30,

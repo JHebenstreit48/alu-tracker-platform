@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/I/Infiniti/projectblacks.webp",
   "class": "D",
+  "garageOrder": 16,
   "brand": "Infiniti",
   "model": "Project Black S",
   "normalizedKey": "infiniti_project_black_s",

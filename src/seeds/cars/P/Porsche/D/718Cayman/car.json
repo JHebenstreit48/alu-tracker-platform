@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/P/Porsche/718cayman.webp",
   "class": "D",
+  "garageOrder": 15,
   "brand": "Porsche",
   "model": "718 Cayman",
   "normalizedKey": "porsche_718_cayman",

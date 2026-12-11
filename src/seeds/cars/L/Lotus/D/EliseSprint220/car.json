@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/L/Lotus/elisesprint220.webp",
   "class": "D",
+  "garageOrder": 17,
   "brand": "Lotus",
   "model": "Elise Sprint 220",
   "normalizedKey": "lotus_elise_sprint_220",

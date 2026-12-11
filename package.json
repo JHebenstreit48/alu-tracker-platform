@@ -28,7 +28,7 @@
 
     "list:cars": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/listCars.ts",
     "list:carNames": "ts-node -r tsconfig-paths/register src/scripts/listCarNames.ts",
-    "list:garage-order": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/listGarageOrder.ts",
+    "list:garage-order": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/garageOrder/listGarageOrder.ts",
 
     "format:car-json": "ts-node -r tsconfig-paths/register src/scripts/maintenance/expandCarJson.ts",
     "format:brands": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/Brands/formatBrandFiles.ts",

@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/N/Nissan/370znismo.webp",
   "class": "D",
+  "garageOrder": 5,
   "brand": "Nissan",
   "model": "370Z Nismo",
   "normalizedKey": "nissan_370z_nismo",
