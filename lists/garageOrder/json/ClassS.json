@@ -114,10 +114,46 @@
     "folder": "T/Tushek/S/AeonE"
   },
   {
+    "garageOrder": 352,
+    "name": "Hennessey Venom F5",
+    "normalizedKey": "hennessey_venom_f5",
+    "folder": "H/Hennessey/S/VenomF5"
+  },
+  {
+    "garageOrder": 353,
+    "name": "Koenigsegg CC850",
+    "normalizedKey": "koenigsegg_cc850",
+    "folder": "K/Koenigsegg/S/cc850"
+  },
+  {
     "garageOrder": 354,
     "name": "Ferrante Design Elytron",
     "normalizedKey": "ferrante_design_elytron",
     "folder": "F/FerranteDesign/S/Elytron"
+  },
+  {
+    "garageOrder": 355,
+    "name": "Mosler Super GT",
+    "normalizedKey": "mosler_super_gt",
+    "folder": "M/Mosler/S/SuperGT"
+  },
+  {
+    "garageOrder": 356,
+    "name": "Bugatti Bolide",
+    "normalizedKey": "bugatti_bolide",
+    "folder": "B/Bugatti/S/Bolide"
+  },
+  {
+    "garageOrder": 357,
+    "name": "Koenigsegg Jesko Absolut",
+    "normalizedKey": "koenigsegg_jesko_absolut",
+    "folder": "K/Koenigsegg/S/jeskoAbsolut"
+  },
+  {
+    "garageOrder": 358,
+    "name": "Koenigsegg Chimera",
+    "normalizedKey": "koenigsegg_chimera",
+    "folder": "K/Koenigsegg/S/chimera"
   },
   {
     "garageOrder": 359,

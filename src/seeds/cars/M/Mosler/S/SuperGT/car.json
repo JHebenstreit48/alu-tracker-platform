@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/M/Mosler/supergt.webp",
   "class": "S",
+  "garageOrder": 355,
   "brand": "Mosler",
   "model": "Super GT",
   "normalizedKey": "mosler_super_gt",

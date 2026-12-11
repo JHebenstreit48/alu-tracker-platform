@@ -1,14 +1,14 @@
-GARAGE ORDER — generated 12/10/2026, 11:52:56 PM
-Cars in database: 364 · with garageOrder: 131 · without: 233
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 236
+GARAGE ORDER — generated 12/11/2026, 12:16:57 AM
+Cars in database: 364 · with garageOrder: 137 · without: 227
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 230
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 98 · 🔄 need a new number: 33 · ☐ still to add: 233
+✅ correct: 104 · 🔄 need a new number: 33 · ☐ still to add: 227
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 16 · 🔄 0 · ☐ 49
   Class B: ✅ 17 · 🔄 2 · ☐ 64
   Class A: ✅ 3 · 🔄 19 · ☐ 53
-  Class S: ✅ 14 · 🔄 12 · ☐ 67
+  Class S: ✅ 20 · 🔄 12 · ☐ 61
 
 ── Need a new number (33): correct number, then what the file says ──
  162  B  BMW M Hybrid V8  (file: 165)
@@ -175,7 +175,13 @@ Problems in correctGarageOrder.ts: none
  345  S  TVR Cerbera Speed 12
  350  S  Zenvo Aurora Tur
  351  S  Tushek Aeon E
+ 352  S  Hennessey Venom F5
+ 353  S  Koenigsegg CC850
  354  S  Ferrante Design Elytron
+ 355  S  Mosler Super GT
+ 356  S  Bugatti Bolide
+ 357  S  Koenigsegg Jesko Absolut
+ 358  S  Koenigsegg Chimera
  359  S  Devel Sixteen
  360  S  Tushek Aeon R
  361  S  Raesr Tartarus
@@ -184,7 +190,7 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-53-59, 61-67, 69-77, 79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 161-164, 168-171, 173-183, 185-188, 197-210, 212-213, 215-219, 221-225, 227-234, 237-238, 241-243, 245-250, 252, 255-256, 261-265, 267, 270, 272-283, 286-293, 296-300, 302-306, 308-311, 313-316, 318, 322-329, 331-333, 335-336, 338-340, 342-344, 346-349, 352-353, 355-358
+53-59, 61-67, 69-77, 79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 161-164, 168-171, 173-183, 185-188, 197-210, 212-213, 215-219, 221-225, 227-234, 237-238, 241-243, 245-250, 252, 255-256, 261-265, 267, 270, 272-283, 286-293, 296-300, 302-306, 308-311, 313-316, 318, 322-329, 331-333, 335-336, 338-340, 342-344, 346-349
 
 ── Out of range (not 1–364) ──
 none
@@ -194,7 +200,7 @@ none
 266: Ferrari 499P Modificata · Lamborghini Manifesto
 312: Ajlani Drakuma · Ferrari F80
 
-── Without garageOrder (233) ──
+── Without garageOrder (227) ──
   B  Apex AP-0  [apex_ap_0]
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
@@ -222,7 +228,6 @@ none
   B  BMW M4 GT3  [bmw_m4_gt3]
   C  BMW M4 GTS  [bmw_m4_gts]
   C  Bolwell MK X Nagari 500  [bolwell_mk_x_nagari_500]
-  S  Bugatti Bolide  [bugatti_bolide]
   S  Bugatti Centodieci  [bugatti_centodieci]
   S  Bugatti Chiron  [bugatti_chiron]
   S  Bugatti Chiron Pur Sport  [bugatti_chiron_pur_sport]
@@ -281,7 +286,6 @@ none
   A  Genty Akylone  [genty_akylone]
   B  Glickenhaus 003S  [glickenhaus_003s]
   A  Glickenhaus 007S  [glickenhaus_007s]
-  S  Hennessey Venom F5  [hennessey_venom_f5]
   S  HTT Locus Pléthore LC750  [htt_locus_plethore_lc750]
   S  Hyundai N Vision 74 Concept  [hyundai_n_vision_74_concept]
   S  Icona Vulcano Spyder  [icona_vulcano_spyder]
@@ -298,12 +302,9 @@ none
   C  Jaguar XKR-S GT  [jaguar_xkr_s_gt]
   B  Kepler Motion  [kepler_motion]
   S  Koenigsegg Agera RS  [koenigsegg_agera_rs]
-  S  Koenigsegg CC850  [koenigsegg_cc850]
   S  Koenigsegg CCXR  [koenigsegg_ccxr]
-  S  Koenigsegg Chimera  [koenigsegg_chimera]
   S  Koenigsegg Gemera  [koenigsegg_gemera]
   S  Koenigsegg Jesko  [koenigsegg_jesko]
-  S  Koenigsegg Jesko Absolut  [koenigsegg_jesko_absolut]
   S  Koenigsegg One:1  [koenigsegg_one1]
   S  Koenigsegg Regera  [koenigsegg_regera]
   S  Lamborghini Autentica  [lamborghini_autentica]
@@ -365,7 +366,6 @@ none
   C  Mercedes-Benz CLK-GTR  [mercedes_benz_clk_gtr]
   A  Mercedes-Benz Silver Lightning  [mercedes_benz_silver_lightning]
   B  Mercedes-Benz SLR McLaren  [mercedes_benz_slr_mclaren]
-  S  Mosler Super GT  [mosler_super_gt]
   S  Naran Hyper Coupe  [naran_hyper_coupe]
   A  Nio EP9  [nio_ep9]
   S  Nissan GT-R Neon Edition  [nissan_gt_r_neon_edition]
