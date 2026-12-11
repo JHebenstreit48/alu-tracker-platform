@@ -2,6 +2,7 @@
   "id": 6,
   "image": "/images/cars/B/Bugatti/centodieci.webp",
   "class": "S",
+  "garageOrder": 329,
   "brand": "Bugatti",
   "model": "Centodieci",
   "normalizedKey": "bugatti_centodieci",

@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/W/WMotors/lykanneonedition.webp",
   "class": "S",
+  "garageOrder": 330,
   "brand": "W Motors",
   "model": "Lykan Neon Edition",
   "normalizedKey": "w_motors_lykan_neon_edition",

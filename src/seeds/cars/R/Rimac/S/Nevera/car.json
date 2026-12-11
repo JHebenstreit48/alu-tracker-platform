@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/R/Rimac/nevera.webp",
   "class": "S",
+  "garageOrder": 336,
   "brand": "Rimac",
   "model": "Nevera",
   "normalizedKey": "rimac_nevera",
@@ -22,6 +23,5 @@
   "blueprints3Star": 45,
   "blueprints4Star": 60,
   "blueprints5Star": 70,
-  "blueprints6Star": 85,
-  "Tags": "Electric; Europe"
+  "blueprints6Star": 85
 }

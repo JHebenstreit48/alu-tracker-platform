@@ -72,22 +72,70 @@
     "folder": "T/Tushek/S/TS900RacerPro"
   },
   {
-    "garageOrder": 330,
+    "garageOrder": 328,
     "name": "Rimac Nevera Time Attack",
     "normalizedKey": "rimac_nevera_time_attack",
     "folder": "R/Rimac/S/NeveraTimeAttack"
   },
   {
-    "garageOrder": 334,
+    "garageOrder": 329,
+    "name": "Bugatti Centodieci",
+    "normalizedKey": "bugatti_centodieci",
+    "folder": "B/Bugatti/S/Centodieci"
+  },
+  {
+    "garageOrder": 330,
+    "name": "W Motors Lykan Neon Edition",
+    "normalizedKey": "w_motors_lykan_neon_edition",
+    "folder": "W/WMotors/S/LykanNeonEdition"
+  },
+  {
+    "garageOrder": 331,
+    "name": "Bugatti Mistral",
+    "normalizedKey": "bugatti_mistral",
+    "folder": "B/Bugatti/S/Mistral"
+  },
+  {
+    "garageOrder": 332,
     "name": "Aspark Owl",
     "normalizedKey": "aspark_owl",
     "folder": "A/Aspark/S/Owl"
   },
   {
-    "garageOrder": 337,
+    "garageOrder": 333,
+    "name": "Icona Vulcano Spyder",
+    "normalizedKey": "icona_vulcano_spyder",
+    "folder": "I/Icona/S/VulcanoSpyder"
+  },
+  {
+    "garageOrder": 334,
+    "name": "Raesr Aglaia",
+    "normalizedKey": "raesr_aglaia",
+    "folder": "R/Raesr/S/Aglaia"
+  },
+  {
+    "garageOrder": 335,
     "name": "Audi R8 LMP1 2000",
     "normalizedKey": "audi_r8_lmp1_2000",
     "folder": "A/Audi/S/R8LMP12000"
+  },
+  {
+    "garageOrder": 336,
+    "name": "Rimac Nevera",
+    "normalizedKey": "rimac_nevera",
+    "folder": "R/Rimac/S/Nevera"
+  },
+  {
+    "garageOrder": 337,
+    "name": "Koenigsegg Agera RS",
+    "normalizedKey": "koenigsegg_agera_rs",
+    "folder": "K/Koenigsegg/S/ageraRS"
+  },
+  {
+    "garageOrder": 338,
+    "name": "HTT Locus Pléthore LC750",
+    "normalizedKey": "htt_locus_plethore_lc750",
+    "folder": "H/HTT/S/LocusPlethoreLC750"
   },
   {
     "garageOrder": 339,

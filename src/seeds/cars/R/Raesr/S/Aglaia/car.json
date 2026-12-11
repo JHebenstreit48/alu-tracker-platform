@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/R/Raesr/aglaia.webp",
   "class": "S",
+  "garageOrder": 334,
   "brand": "Raesr",
   "model": "Aglaia",
   "normalizedKey": "raesr_aglaia",
