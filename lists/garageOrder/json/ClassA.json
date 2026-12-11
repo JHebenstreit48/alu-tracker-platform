@@ -78,6 +78,36 @@
     "folder": "A/AstonMartin/A/DBSGTZagato"
   },
   {
+    "garageOrder": 230,
+    "name": "Glickenhaus 007S",
+    "normalizedKey": "glickenhaus_007s",
+    "folder": "G/Glickenhaus/A/007s"
+  },
+  {
+    "garageOrder": 231,
+    "name": "Citroën GT by Citroën",
+    "normalizedKey": "citroen_gt_by_citroen",
+    "folder": "C/Citroën/A/GTByCitroen"
+  },
+  {
+    "garageOrder": 232,
+    "name": "Porsche 935 (2019)",
+    "normalizedKey": "porsche_935_2019",
+    "folder": "P/Porsche/A/935_2019"
+  },
+  {
+    "garageOrder": 233,
+    "name": "Bentley Speed 8",
+    "normalizedKey": "bentley_speed_8",
+    "folder": "B/Bentley/A/Speed8"
+  },
+  {
+    "garageOrder": 234,
+    "name": "Aston Martin Victor",
+    "normalizedKey": "aston_martin_victor",
+    "folder": "A/AstonMartin/A/Victor"
+  },
+  {
     "garageOrder": 235,
     "name": "Bentley Batur",
     "normalizedKey": "bentley_batur",
@@ -85,24 +115,36 @@
   },
   {
     "garageOrder": 236,
-    "name": "Bentley Speed 8",
-    "normalizedKey": "bentley_speed_8",
-    "folder": "B/Bentley/A/Speed8"
-  },
-  {
-    "garageOrder": 239,
     "name": "Porsche 911 GT2 RS Clubsport",
     "normalizedKey": "porsche_911_gt2_rs_clubsport",
     "folder": "P/Porsche/A/911GT2RSClubsport"
   },
   {
-    "garageOrder": 240,
+    "garageOrder": 237,
     "name": "Pagani Huayra BC",
     "normalizedKey": "pagani_huayra_bc",
     "folder": "P/Pagani/A/HuayraBC"
   },
   {
-    "garageOrder": 244,
+    "garageOrder": 238,
+    "name": "McLaren 650S GT3",
+    "normalizedKey": "mclaren_650s_gt3",
+    "folder": "M/McLaren/A/650SGT3"
+  },
+  {
+    "garageOrder": 239,
+    "name": "Lamborghini SC18",
+    "normalizedKey": "lamborghini_sc18",
+    "folder": "L/Lamborghini/A/SC18"
+  },
+  {
+    "garageOrder": 240,
+    "name": "Ferrari SF90 XX Stradale",
+    "normalizedKey": "ferrari_sf90_xx_stradale",
+    "folder": "F/Ferrari/A/SF90XXStradale"
+  },
+  {
+    "garageOrder": 241,
     "name": "Mercedes-Benz Mercedes-AMG One",
     "normalizedKey": "mercedes_benz_mercedes_amg_one",
     "folder": "M/MercedesBenz/A/MercedesAmgOne"

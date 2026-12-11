@@ -1,32 +1,84 @@
+
 {
   "id": 1,
   "image": "/images/cars/M/McLaren/650sgt3.webp",
   "class": "A",
+  "garageOrder": 238,
   "brand": "McLaren",
   "model": "650S GT3",
   "normalizedKey": "mclaren_650s_gt3",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Asphalt Fandom Wiki", "Community spreadsheet"],
+  "sources": [
+    "MEI",
+    "Asphalt Fandom Wiki",
+    "Community spreadsheet",
+    "Official patch notes"
+  ],
   "rarity": "Epic",
   "stars": 6,
-  "country": ["United Kingdom"],
+  "country": [
+    "United Kingdom"
+  ],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Clash Store (Winterfest Update - Dec 12, 2022)"]
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "IMSA Endurance Mode Spotlight (Support Car)",
+          "start": "2026-09-15",
+          "end": "2026-10-14"
+        },
+        {
+          "area": "Special Events",
+          "section": "Mayhem",
+          "name": "Mayhem Event: Ares Panther (Support Car)",
+          "start": "2026-05-05",
+          "end": "2026-05-28"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Pininfarina B95 Special Event (Support Car - up to 5 blueprints and an Epic Import Part)",
+          "start": "2025-11-13",
+          "end": "2025-11-26"
+        },
+        {
+          "area": "Shop",
+          "section": "Nintendo Switch Bundle",
+          "name": "Asphalt Legends - McLaren Pack (70 blueprints)",
+          "start": "2025-10-28"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Speed Festival Spotlight",
+          "start": "2025-05-08",
+          "end": "2025-05-19"
+        }
+      ]
     },
     {
       "status": "obsolete",
-      "methods": ["Clash Store"]
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Clash Store",
+          "name": "Clash Store"
+        }
+      ]
     },
     {
-      "status": "inactive",
-      "methods": ["Speed Festival Spotlight (May 8 - 19, 2025)", "Special Event (Pininfarina B95 - Nov 13-26, 2025)"]
-    },
-    {
-      "status": "current",
-      "methods": ["IMSA Endurance (Sep 15 - Oct 14, 2026)", "Nintendo Switch Bundle"]
+      "status": "original",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Clash Store",
+          "name": "Clash Store (Winterfest Update - Dec 12, 2022)"
+        }
+      ]
     }
   ],
   "addedDate": "11/12/2022",

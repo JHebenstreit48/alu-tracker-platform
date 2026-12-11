@@ -2,7 +2,7 @@
   "id": 2,
   "image": "/images/cars/M/MercedesBenz/mercedesamgone.webp",
   "class": "A",
-  "garageOrder": 244,
+  "garageOrder": 241,
   "brand": "Mercedes-Benz",
   "model": "Mercedes-AMG One",
   "normalizedKey": "mercedes_benz_mercedes_amg_one",
@@ -14,18 +14,6 @@
   "keyCar": true,
   "country": ["Germany"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Mercedes-AMG ONE Grand Prix (Pinnacle of Speed Update - key)",
-          "start": "2025-05-30",
-          "end": "2025-06-16"
-        }
-      ]
-    },
     {
       "status": "inactive",
       "methods": [
@@ -56,6 +44,18 @@
           "name": "Mini-Mayhem Event: Cerbera Speed 12 (Brawl of the Deep Update - support car, 73 blueprints, key at Stage 6)",
           "start": "2026-11-17",
           "end": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Mercedes-AMG ONE Grand Prix (Pinnacle of Speed Update - key)",
+          "start": "2025-05-30",
+          "end": "2025-06-16"
         }
       ]
     }

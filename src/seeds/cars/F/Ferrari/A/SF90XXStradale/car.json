@@ -2,50 +2,75 @@
   "id": 4,
   "image": "/images/cars/F/Ferrari/sf90xxstradale.webp",
   "class": "A",
+  "garageOrder": 240,
   "brand": "Ferrari",
   "model": "SF90 XX Stradale",
   "normalizedKey": "ferrari_sf90_xx_stradale",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Asphalt Fandom Wiki", "Nox Fury Patch Notes Video", "My own in-game research", "Community spreadsheet"],
+  "sources": [
+    "MEI",
+    "Asphalt Fandom Wiki",
+    "Nox Fury Patch Notes Video",
+    "My own in-game research",
+    "Community spreadsheet",
+    "Official Patch Notes"
+  ],
   "rarity": "Epic",
   "stars": 6,
-  "country": ["Italy"],
+  "country": [
+    "Italy"
+  ],
   "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Ferrari 849 Testarossa Special Event (Support Car - event packs in Shop)",
+          "start": "2026-11-11",
+          "end": "2026-11-26"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Ultimate Pass",
+          "name": "Ferrari Season (Ultimate Pass car)",
+          "start": "2026-11-11",
+          "end": "2026-12-09"
+        },
+        {
+          "area": "Special Events",
+          "section": "Mayhem",
+          "name": "Ferrari 499P Modificata Mayhem Event (Support Car - up to 115 blueprints and an Epic Import Part)",
+          "start": "2026-03-25",
+          "end": "2026-04-06"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Pininfarina B95 Special Event (Support Car - up to 5 blueprints and an Epic Import Part)",
+          "start": "2025-11-13",
+          "end": "2025-11-26"
+        },
+        {
+          "area": "Special Events",
+          "section": "Mayhem",
+          "name": "Ferrari 499P Modificata Mayhem Event (Support Car - up to 115 blueprints and an Epic Import Part)",
+          "start": "2025-03-06",
+          "end": "2025-03-26"
+        }
+      ]
+    },
     {
       "status": "original",
       "methods": [
         {
           "area": "Special Events",
           "section": "Drive Syndicate",
-          "name": "Drive Syndicate 9: Rebels Unite (support car - 35 blueprints at 450,000 and 10 at 629,000 Syndicate Points, plus Syndicate Store)"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Mayhem",
-          "name": "Ferrari 499P Modificata Mayhem Event (Carnival Rush Update - up to 115 blueprints and an Epic Import Part)"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
-        {
-          "area": "Passes",
-          "section": "Ultimate Pass",
-          "name": "Ferrari Season (Ultimate Pass car)"
-        },
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Ferrari 849 Testarossa (support car, event packs in Shop - Ferrari Season)",
-          "start": "2026-11-11",
-          "end": "2026-11-26"
+          "name": "Drive Syndicate 9: Rebels Unite (Support Car - 35 blueprints at 450,000 and 10 at 629,000 Syndicate Points, plus Syndicate Store)",
+          "start": "2024-07-24",
+          "end": "2024-09-03"
         }
       ]
     }

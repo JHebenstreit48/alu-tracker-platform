@@ -1,21 +1,17 @@
-GARAGE ORDER — generated 12/11/2026, 1:36:29 PM
-Cars in database: 364 · with garageOrder: 182 · without: 182
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 185
+GARAGE ORDER — generated 12/11/2026, 4:21:47 PM
+Cars in database: 364 · with garageOrder: 189 · without: 175
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 178
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 161 · 🔄 need a new number: 21 · ☐ still to add: 182
+✅ correct: 172 · 🔄 need a new number: 17 · ☐ still to add: 175
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 23 · 🔄 0 · ☐ 42
   Class B: ✅ 27 · 🔄 0 · ☐ 56
-  Class A: ✅ 15 · 🔄 16 · ☐ 44
+  Class A: ✅ 26 · 🔄 12 · ☐ 37
   Class S: ✅ 48 · 🔄 5 · ☐ 40
 
-── Need a new number (21): correct number, then what the file says ──
+── Need a new number (17): correct number, then what the file says ──
  223  A  Aston Martin DBS GT Zagato  (file: 226)
- 233  A  Bentley Speed 8  (file: 236)
- 236  A  Porsche 911 GT2 RS Clubsport  (file: 239)
- 237  A  Pagani Huayra BC  (file: 240)
- 241  A  Mercedes-Benz Mercedes-AMG One  (file: 244)
  248  A  Chevrolet Corvette Grand Sport 4th of July Edition  (file: 251)
  250  A  FV Frangivento Asfanè  (file: 253)
  252  A  Toyota GT-One Road Version (TS020)  (file: 254)
@@ -150,11 +146,18 @@ Problems in correctGarageOrder.ts: none
  216  A  McLaren Senna GTR
  217  A  Formula E Gen 4
  226  A  Aston Martin DBS GT Zagato
+ 230  A  Glickenhaus 007S
+ 231  A  Citroën GT by Citroën
+ 232  A  Porsche 935 (2019)
+ 233  A  Bentley Speed 8
+ 234  A  Aston Martin Victor
  235  A  Bentley Batur
- 236  A  Bentley Speed 8
- 239  A  Porsche 911 GT2 RS Clubsport
- 240  A  Pagani Huayra BC
- 244  A  Mercedes-Benz Mercedes-AMG One
+ 236  A  Porsche 911 GT2 RS Clubsport
+ 237  A  Pagani Huayra BC
+ 238  A  McLaren 650S GT3
+ 239  A  Lamborghini SC18
+ 240  A  Ferrari SF90 XX Stradale
+ 241  A  Mercedes-Benz Mercedes-AMG One
  251  A  Chevrolet Corvette Grand Sport 4th of July Edition
  251  A  Ford GT MK IV TMNT Edition
  253  A  FV Frangivento Asfanè
@@ -223,7 +226,7 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-61-67, 69-77, 79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 173-183, 185-188, 197-205, 218-225, 227-234, 237-238, 241-243, 245-250, 252, 255-256, 261-265, 267, 270, 272-279, 286-293, 296-300, 302-306, 308-311, 313-316, 318, 322-327
+61-67, 69-77, 79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 173-183, 185-188, 197-205, 218-225, 227-229, 242-250, 252, 255-256, 261-265, 267, 270, 272-279, 286-293, 296-300, 302-306, 308-311, 313-316, 318, 322-327
 
 ── Out of range (not 1–364) ──
 none
@@ -233,7 +236,7 @@ none
 266: Ferrari 499P Modificata · Lamborghini Manifesto
 312: Ajlani Drakuma · Ferrari F80
 
-── Without garageOrder (182) ──
+── Without garageOrder (175) ──
   B  Apex AP-0  [apex_ap_0]
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
@@ -249,7 +252,6 @@ none
   S  Aston Martin Valkyrie  [aston_martin_valkyrie]
   B  Aston Martin Valour  [aston_martin_valour]
   B  Aston Martin Vantage GT12  [aston_martin_vantage_gt12]
-  A  Aston Martin Victor  [aston_martin_victor]
   A  Aston Martin Vulcan  [aston_martin_vulcan]
   C  ATS Automobili Corsa RRTurbo  [ats_automobili_corsa_rrturbo]
   S  ATS Automobili GT  [ats_automobili_gt]
@@ -265,7 +267,6 @@ none
   S  BXR Bailey Blade GT1  [bxr_bailey_blade_gt1]
   B  Cadillac Cien Concept  [cadillac_cien_concept]
   C  Chevrolet Corvette Stingray  [chevrolet_corvette_stingray]
-  A  Citroën GT by Citroën  [citroen_gt_by_citroen]
   A  De Tomaso P72  [de_tomaso_p72]
   C  De Tomaso P900  [de_tomaso_p900]
   C  Dodge Viper ACR  [dodge_viper_acr]
@@ -291,7 +292,6 @@ none
   C  Ferrari Monza SP1  [ferrari_monza_sp1]
   B  Ferrari Roma  [ferrari_roma]
   S  Ferrari SF90 Stradale  [ferrari_sf90_stradale]
-  A  Ferrari SF90 XX Stradale  [ferrari_sf90_xx_stradale]
   B  Ford GT  [ford_gt]
   B  Ford GT MK II  [ford_gt_mk_ii]
   B  Ford GT MK IV  [ford_gt_mk_iv]
@@ -306,7 +306,6 @@ none
   S  FV Frangivento Sorpasso GT3  [fv_frangivento_sorpasso_gt3]
   A  Genty Akylone  [genty_akylone]
   B  Glickenhaus 003S  [glickenhaus_003s]
-  A  Glickenhaus 007S  [glickenhaus_007s]
   S  Icona Vulcano Titanium  [icona_vulcano_titanium]
   S  Inferno Automobili Inferno  [inferno_automobili_inferno]
   S  Inferno Automobili Settimo Cerchio  [inferno_automobili_settimo_cerchio]
@@ -329,7 +328,6 @@ none
   C  Lamborghini Miura Concept  [lamborghini_miura_concept]
   B  Lamborghini Murciélago LP 640 Roadster  [lamborghini_murcielago_lp_640_roadster]
   B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
-  A  Lamborghini SC18  [lamborghini_sc18]
   A  Lamborghini SC20  [lamborghini_sc20]
   B  Lamborghini Sesto Elemento  [lamborghini_sesto_elemento]
   S  Lamborghini Sián FKP 37  [lamborghini_sian_fkp_37]
@@ -349,7 +347,6 @@ none
   C  Maserati MC20 GT2  [maserati_mc20_gt2]
   S  Mazzanti Evantra Millecavalli  [mazzanti_evantra_millecavalli]
   A  McLaren 570S Spider  [mclaren_570s_spider]
-  A  McLaren 650S GT3  [mclaren_650s_gt3]
   B  McLaren 750S Coupé  [mclaren_750s_coupe]
   B  McLaren 765LT  [mclaren_765lt]
   B  McLaren Artura  [mclaren_artura]
@@ -393,7 +390,6 @@ none
   A  Porsche 918 Spyder  [porsche_918_spyder]
   S  Porsche 918 Spyder Asphalt Edition  [porsche_918_spyder_asphalt_edition]
   A  Porsche 919 Street  [porsche_919_street]
-  A  Porsche 935 (2019)  [porsche_935_2019]
   A  Porsche 935 Dragonforce Edition  [porsche_935_dragonforce_edition]
   B  Porsche Carrera GT  [porsche_carrera_gt]
   C  Porsche Mission R  [porsche_mission_r]
