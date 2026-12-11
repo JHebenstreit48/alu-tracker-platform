@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/K/Koenigsegg/cc850.webp",
   "class": "S",
+  "garageOrder": 353,
   "brand": "Koenigsegg",
   "model": "CC850",
   "normalizedKey": "koenigsegg_cc850",

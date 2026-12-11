@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/K/Koenigsegg/jeskoabsolut.webp",
   "class": "S",
+  "garageOrder": 357,
   "brand": "Koenigsegg",
   "model": "Jesko Absolut",
   "normalizedKey": "koenigsegg_jesko_absolut",

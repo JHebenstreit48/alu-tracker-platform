@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/B/Bugatti/bolide.webp",
   "class": "S",
+  "garageOrder": 356,
   "brand": "Bugatti",
   "model": "Bolide",
   "normalizedKey": "bugatti_bolide",

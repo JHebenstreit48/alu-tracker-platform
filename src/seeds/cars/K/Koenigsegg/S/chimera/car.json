@@ -2,6 +2,7 @@
   "id": 9,
   "image": "/images/cars/K/Koenigsegg/chimera.webp",
   "class": "S",
+  "garageOrder": 358,
   "brand": "Koenigsegg",
   "model": "Chimera",
   "normalizedKey": "koenigsegg_chimera",
