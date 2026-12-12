@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/K/Koenigsegg/regera.webp",
   "class": "S",
+  "garageOrder": 306,
   "brand": "Koenigsegg",
   "model": "Regera",
   "normalizedKey": "koenigsegg_regera",
@@ -13,21 +14,13 @@
   "country": ["Sweden"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Koenigsegg Regera (Road Kings Update - 17 stages: up to 124 blueprints, 77 from solo and 47 from club rewards)",
-          "start": "2019-02-01",
-          "end": "2019-02-21"
-        },
-        {
           "area": "Shop",
-          "section": "Limited Time Packs",
-          "name": "Regera packs during its Special Event (Road Kings Update)",
-          "start": "2019-02-01",
-          "end": "2019-02-21"
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 18 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -82,13 +75,21 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Koenigsegg Regera (Road Kings Update - 17 stages: up to 124 blueprints, 77 from solo and 47 from club rewards)",
+          "start": "2019-02-01",
+          "end": "2019-02-21"
+        },
+        {
           "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 18 (see Legend Store page: Credits dropdown)"
+          "section": "Limited Time Packs",
+          "name": "Regera packs during its Special Event (Road Kings Update)",
+          "start": "2019-02-01",
+          "end": "2019-02-21"
         }
       ]
     }

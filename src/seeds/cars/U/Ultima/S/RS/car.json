@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/U/Ultima/rs.webp",
   "class": "S",
+  "garageOrder": 308,
   "brand": "Ultima",
   "model": "RS",
   "normalizedKey": "ultima_rs",
@@ -13,31 +14,6 @@
   "keyCar": true,
   "country": ["United Kingdom"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "British Tour Season Update - Mar 18 - Apr 7, 2022"
-        },
-        {
-          "area": "Special Events",
-          "section": "Passport Events",
-          "name": "British Tour Season Update"
-        },
-        {
-          "area": "Shop",
-          "section": "Limited-Time Pack",
-          "name": "British Tour Season Update - Mar 18 - Apr 7, 2022"
-        },
-        {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "British Tour Season (1 free, 5 via in-app purchase)"
-        }
-      ]
-    },
     {
       "status": "inactive",
       "methods": [
@@ -65,6 +41,31 @@
           "area": "Special Events",
           "section": "Special Hunt",
           "name": "Touge Masters Update - Sep 28 - Oct 13, 2026"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "British Tour Season Update - Mar 18 - Apr 7, 2022"
+        },
+        {
+          "area": "Special Events",
+          "section": "Passport Events",
+          "name": "British Tour Season Update"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited-Time Pack",
+          "name": "British Tour Season Update - Mar 18 - Apr 7, 2022"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "British Tour Season (1 free, 5 via in-app purchase)"
         }
       ]
     }

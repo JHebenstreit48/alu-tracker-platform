@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/N/Naran/hypercoupe.webp",
   "class": "S",
+  "garageOrder": 303,
   "brand": "Naran",
   "model": "Hyper Coupe",
   "normalizedKey": "naran_hyper_coupe",
@@ -12,38 +13,6 @@
   "stars": 6,
   "country": ["United Kingdom"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Naran Hyper Coupe (Festive Season Update)"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Multiplayer",
-          "section": "League Card Packs",
-          "name": "Platinum & Legend League Packs, plus Epic Import Parts Pack (Carnival Rush Update, 6 months)"
-        },
-        {
-          "area": "Passes",
-          "section": "Ultimate Pass",
-          "name": "Audi Season"
-        },
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Audi R8 LMP1 2000 (support car, event packs in Shop)",
-          "start": "2026-06-17",
-          "end": "2026-07-02"
-        }
-      ]
-    },
     {
       "status": "current",
       "methods": [
@@ -75,6 +44,38 @@
           "section": "Legend Store",
           "currency": "Credits",
           "name": "From Garage Level 58 (see Legend Store page: Credits dropdown)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Platinum & Legend League Packs, plus Epic Import Parts Pack (Carnival Rush Update, 6 months)"
+        },
+        {
+          "area": "Passes",
+          "section": "Ultimate Pass",
+          "name": "Audi Season"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Audi R8 LMP1 2000 (support car, event packs in Shop)",
+          "start": "2026-06-17",
+          "end": "2026-07-02"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Naran Hyper Coupe (Festive Season Update)"
         }
       ]
     }
