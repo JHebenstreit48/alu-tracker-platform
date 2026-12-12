@@ -2,6 +2,7 @@
   "id": 8,
   "image": "/images/cars/B/Bugatti/chiron.webp",
   "class": "S",
+  "garageOrder": 316,
   "brand": "Bugatti",
   "model": "Chiron",
   "normalizedKey": "bugatti_chiron",
@@ -11,16 +12,13 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["France"],
-  "epics": 16,
   "obtainableVia": ["Garage Level 20"],
   "added": "Soft Launch",
-  "addedWith": null,
   "addedDate": "26/02/2018",
   "blueprints1Star": 60,
   "blueprints2Star": 13,
   "blueprints3Star": 16,
   "blueprints4Star": 25,
   "blueprints5Star": 38,
-  "blueprints6Star": 48,
-  "Tags": "Europe; Hyper"
+  "blueprints6Star": 48
 }
