@@ -1,19 +1,16 @@
-GARAGE ORDER — generated 12/12/2026, 12:08:50 PM
-Cars in database: 364 · with garageOrder: 217 · without: 147
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 147
+GARAGE ORDER — generated 12/12/2026, 12:24:15 PM
+Cars in database: 364 · with garageOrder: 218 · without: 146
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 146
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 210 · 🔄 need a new number: 7 · ☐ still to add: 147
+✅ correct: 214 · 🔄 need a new number: 4 · ☐ still to add: 146
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 39 · 🔄 0 · ☐ 26
   Class B: ✅ 27 · 🔄 0 · ☐ 56
-  Class A: ✅ 41 · 🔄 3 · ☐ 31
+  Class A: ✅ 45 · 🔄 0 · ☐ 30
   Class S: ✅ 55 · 🔄 4 · ☐ 34
 
-── Need a new number (7): correct number, then what the file says ──
- 267  A  Mercedes-Benz Vision One-Eleven  (file: 268)
- 268  A  Automobili Pininfarina B95  (file: 269)
- 270  A  Nissan Skyline GT-R R34  (file: 271)
+── Need a new number (4): correct number, then what the file says ──
  293  S  Audi R18 e-tron quattro 2012  (file: 295)
  299  S  Nilu27 Nilu  (file: 301)
  305  S  Faraday Future FFZERO1  (file: 307)
@@ -180,9 +177,10 @@ Problems in correctGarageOrder.ts: none
  264  A  Ferrari 499P Modificata
  265  A  De Tomaso P72
  266  A  Lamborghini Manifesto
- 268  A  Mercedes-Benz Vision One-Eleven
- 269  A  Automobili Pininfarina B95
- 271  A  Nissan Skyline GT-R R34
+ 267  A  Mercedes-Benz Vision One-Eleven
+ 268  A  Automobili Pininfarina B95
+ 269  A  Mercedes-Benz Silver Lightning
+ 270  A  Nissan Skyline GT-R R34
  280  S  Jaguar XJ220S TWR
  281  S  Lamborghini Egoista
  282  S  Hyundai N Vision 74 Concept
@@ -244,7 +242,7 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 267, 270, 272-279, 286-293, 296-300, 302-306, 308, 310-311, 313-316, 318
+79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 271-279, 286-293, 296-300, 302-306, 308, 310-311, 313-316, 318
 
 ── Out of range (not 1–364) ──
 none
@@ -252,7 +250,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (147) ──
+── Without garageOrder (146) ──
   B  Apex AP-0  [apex_ap_0]
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
@@ -359,7 +357,6 @@ none
   C  Mercedes-Benz C 63 AMG DTM  [mercedes_benz_c_63_amg_dtm]
   S  Mercedes-Benz C11  [mercedes_benz_c11]
   C  Mercedes-Benz CLK-GTR  [mercedes_benz_clk_gtr]
-  A  Mercedes-Benz Silver Lightning  [mercedes_benz_silver_lightning]
   S  Naran Hyper Coupe  [naran_hyper_coupe]
   A  Nio EP9  [nio_ep9]
   S  Nissan GT-R Neon Edition  [nissan_gt_r_neon_edition]

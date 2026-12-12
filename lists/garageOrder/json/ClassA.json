@@ -246,19 +246,25 @@
     "folder": "L/Lamborghini/A/Manifesto"
   },
   {
-    "garageOrder": 268,
+    "garageOrder": 267,
     "name": "Mercedes-Benz Vision One-Eleven",
     "normalizedKey": "mercedes_benz_vision_one_eleven",
     "folder": "M/MercedesBenz/A/VisionOneEleven"
   },
   {
-    "garageOrder": 269,
+    "garageOrder": 268,
     "name": "Automobili Pininfarina B95",
     "normalizedKey": "automobili_pininfarina_b95",
     "folder": "A/AutomobiliPininfarina/A/B95"
   },
   {
-    "garageOrder": 271,
+    "garageOrder": 269,
+    "name": "Mercedes-Benz Silver Lightning",
+    "normalizedKey": "mercedes_benz_silver_lightning",
+    "folder": "M/MercedesBenz/A/SilverLightning"
+  },
+  {
+    "garageOrder": 270,
     "name": "Nissan Skyline GT-R R34",
     "normalizedKey": "nissan_skyline_gt_r_r34",
     "folder": "N/Nissan/A/SkylineGTRR34"
