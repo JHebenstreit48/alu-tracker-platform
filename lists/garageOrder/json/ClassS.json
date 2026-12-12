@@ -90,10 +90,46 @@
     "folder": "R/Rimac/S/ConceptS"
   },
   {
-    "garageOrder": 307,
+    "garageOrder": 302,
+    "name": "Automobili Pininfarina Battista",
+    "normalizedKey": "automobili_pininfarina_battista",
+    "folder": "A/AutomobiliPininfarina/S/Battista"
+  },
+  {
+    "garageOrder": 303,
+    "name": "Naran Hyper Coupe",
+    "normalizedKey": "naran_hyper_coupe",
+    "folder": "N/Naran/S/HyperCoupe"
+  },
+  {
+    "garageOrder": 304,
+    "name": "McLaren Speedtail",
+    "normalizedKey": "mclaren_speedtail",
+    "folder": "M/McLaren/S/Speedtail"
+  },
+  {
+    "garageOrder": 305,
     "name": "Faraday Future FFZERO1",
     "normalizedKey": "faraday_future_ffzero1",
     "folder": "F/FaradayFuture/S/FFZero1"
+  },
+  {
+    "garageOrder": 306,
+    "name": "Koenigsegg Regera",
+    "normalizedKey": "koenigsegg_regera",
+    "folder": "K/Koenigsegg/S/Regera"
+  },
+  {
+    "garageOrder": 307,
+    "name": "Saleen S7 Twin Turbo",
+    "normalizedKey": "saleen_s7_twin_turbo",
+    "folder": "S/Saleen/S/S7TwinTurbo"
+  },
+  {
+    "garageOrder": 308,
+    "name": "Ultima RS",
+    "normalizedKey": "ultima_rs",
+    "folder": "U/Ultima/S/RS"
   },
   {
     "garageOrder": 309,
@@ -102,16 +138,58 @@
     "folder": "F/Ferrari/S/F80"
   },
   {
+    "garageOrder": 310,
+    "name": "Lamborghini Sián FKP 37",
+    "normalizedKey": "lamborghini_sian_fkp_37",
+    "folder": "L/Lamborghini/S/SianFkp37"
+  },
+  {
+    "garageOrder": 311,
+    "name": "Ford Mustang RTR Spec 5-FD",
+    "normalizedKey": "ford_mustang_rtr_spec_5_fd",
+    "folder": "F/Ford/S/MustangRTRSpec5FD"
+  },
+  {
     "garageOrder": 312,
     "name": "Ajlani Drakuma",
     "normalizedKey": "ajlani_drakuma",
     "folder": "A/Ajlani/S/Drakuma"
   },
   {
-    "garageOrder": 317,
+    "garageOrder": 313,
+    "name": "Inferno Automobili Inferno",
+    "normalizedKey": "inferno_automobili_inferno",
+    "folder": "I/InfernoAutomobili/S/Inferno"
+  },
+  {
+    "garageOrder": 314,
+    "name": "Porsche 918 Spyder Asphalt Edition",
+    "normalizedKey": "porsche_918_spyder_asphalt_edition",
+    "folder": "P/Porsche/S/918SpyderAsphaltEdition"
+  },
+  {
+    "garageOrder": 315,
     "name": "Torino Design Super Sport",
     "normalizedKey": "torino_design_super_sport",
     "folder": "T/TorinoDesign/S/SuperSport"
+  },
+  {
+    "garageOrder": 316,
+    "name": "Bugatti Chiron",
+    "normalizedKey": "bugatti_chiron",
+    "folder": "B/Bugatti/S/Chiron"
+  },
+  {
+    "garageOrder": 317,
+    "name": "LEGO Technic Bugatti Chiron Pur Sport",
+    "normalizedKey": "lego_technic_bugatti_chiron_pur_sport",
+    "folder": "L/LegoTechnic/S/BugattiChironPurSport"
+  },
+  {
+    "garageOrder": 318,
+    "name": "BXR Bailey Blade GT1",
+    "normalizedKey": "bxr_bailey_blade_gt1",
+    "folder": "B/BXR/S/BaileyBladeGT1"
   },
   {
     "garageOrder": 319,

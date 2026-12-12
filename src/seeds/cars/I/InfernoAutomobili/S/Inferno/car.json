@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/I/InfernoAutomobili/inferno.webp",
   "class": "S",
+  "garageOrder": 313,
   "brand": "Inferno Automobili",
   "model": "Inferno",
   "normalizedKey": "inferno_automobili_inferno",
@@ -13,14 +14,12 @@
   "country": ["Mexico"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "removed",
+      "removedDate": "2023-07-24",
+      "reason": "Licensing issues",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Inferno Automobili Inferno (Fire and Lightning Update)",
-          "start": "2021-02-12",
-          "end": "2021-03-12"
+          "name": "Delisted from the garage for players who don't own it (Racing Through Fire & Hall of Flames Update) - blueprints and Epic Import Parts no longer in events or offers. Owners can star it up with existing blueprints, Class S Wild Cards or Class S Ultimate Star-Up Cards, and max it out with existing Epic Import Parts or Epic Wild Cards"
         }
       ]
     },
@@ -42,12 +41,14 @@
       ]
     },
     {
-      "status": "removed",
-      "removedDate": "2023-07-24",
-      "reason": "Licensing issues",
+      "status": "original",
       "methods": [
         {
-          "name": "Delisted from the garage for players who don't own it (Racing Through Fire & Hall of Flames Update) - blueprints and Epic Import Parts no longer in events or offers. Owners can star it up with existing blueprints, Class S Wild Cards or Class S Ultimate Star-Up Cards, and max it out with existing Epic Import Parts or Epic Wild Cards"
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Inferno Automobili Inferno (Fire and Lightning Update)",
+          "start": "2021-02-12",
+          "end": "2021-03-12"
         }
       ]
     }

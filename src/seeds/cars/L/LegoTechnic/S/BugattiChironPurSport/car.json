@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/L/LegoTechnic/bugattichironpursport.webp",
   "class": "S",
+  "garageOrder": 317,
   "brand": "LEGO Technic",
   "model": "Bugatti Chiron Pur Sport",
   "normalizedKey": "lego_technic_bugatti_chiron_pur_sport",

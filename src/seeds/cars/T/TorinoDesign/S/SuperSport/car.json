@@ -2,7 +2,7 @@
   "id": 1,
   "image": "/images/cars/T/TorinoDesign/supersport.webp",
   "class": "S",
-  "garageOrder": 317,
+  "garageOrder": 315,
   "brand": "Torino Design",
   "model": "Super Sport",
   "normalizedKey": "torino_design_super_sport",
@@ -15,14 +15,13 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "TORINO DESIGN Super Sport (City of Lights Update - up to 84 blueprints, key at 500 conditions; Stage 2 needs the Legend Pass)",
-          "start": "2023-03-09",
-          "end": "2023-04-06"
+          "area": "Shop",
+          "section": "Gauntlet Market",
+          "currency": "Gauntlet Tokens",
+          "name": "Blueprints at 2,000 each, key at 80,000 (since the Korean Spring Update)"
         }
       ]
     },
@@ -49,13 +48,14 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Shop",
-          "section": "Gauntlet Market",
-          "currency": "Gauntlet Tokens",
-          "name": "Blueprints at 2,000 each, key at 80,000 (since the Korean Spring Update)"
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "TORINO DESIGN Super Sport (City of Lights Update - up to 84 blueprints, key at 500 conditions; Stage 2 needs the Legend Pass)",
+          "start": "2023-03-09",
+          "end": "2023-04-06"
         }
       ]
     }
