@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/M/MercedesBenz/c11.webp",
   "class": "S",
+  "garageOrder": 298,
   "brand": "Mercedes-Benz",
   "model": "C11",
   "normalizedKey": "mercedes_benz_c11",

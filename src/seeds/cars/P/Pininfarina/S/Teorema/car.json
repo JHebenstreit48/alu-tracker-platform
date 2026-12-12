@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/P/Pininfarina/teorema.webp",
   "class": "S",
+  "garageOrder": 295,
   "brand": "Pininfarina",
   "model": "Teorema",
   "normalizedKey": "pininfarina_teorema",

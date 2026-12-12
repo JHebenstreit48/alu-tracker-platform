@@ -2,7 +2,7 @@
   "id": 1,
   "image": "/images/cars/N/Nilu27/nilu.webp",
   "class": "S",
-  "garageOrder": 301,
+  "garageOrder": 299,
   "brand": "Nilu27",
   "model": "Nilu",
   "normalizedKey": "nilu27_nilu",
@@ -13,6 +13,16 @@
   "stars": 6,
   "country": ["United States of America"],
   "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Spotlight"
+        }
+      ]
+    },
     {
       "status": "original",
       "methods": [
@@ -48,16 +58,6 @@
           "from": ["Epic Blueprints available through the rotating market inventory"],
           "start": "2026-02-03",
           "end": "2026-03-03"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "name": "Spotlight"
         }
       ]
     }

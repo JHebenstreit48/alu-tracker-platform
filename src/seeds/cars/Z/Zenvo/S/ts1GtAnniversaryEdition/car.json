@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/Z/Zenvo/ts1gtanniversaryedition.webp",
   "class": "S",
+  "garageOrder": 300,
   "brand": "Zenvo",
   "model": "TS1 GT Anniversary Edition",
   "normalizedKey": "zenvo_ts1_gt_anniversary_edition",
@@ -12,17 +13,6 @@
   "stars": 6,
   "country": ["Denmark"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Multiplayer",
-          "section": "League Card Packs",
-          "name": "League packs (Road Kings Update - replaced by the W Motors Fenyr SuperSport, except Classic Multiplayer Season)",
-          "end": "2021-04-23"
-        }
-      ]
-    },
     {
       "status": "inactive",
       "methods": [
@@ -53,6 +43,17 @@
           "name": "TS1 GT Anniversary (Touge Masters Update)",
           "start": "2026-10-12",
           "end": "2026-10-18"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "League packs (Road Kings Update - replaced by the W Motors Fenyr SuperSport, except Classic Multiplayer Season)",
+          "end": "2021-04-23"
         }
       ]
     }
