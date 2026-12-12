@@ -1,12 +1,12 @@
-GARAGE ORDER — generated 12/12/2026, 12:24:15 PM
-Cars in database: 364 · with garageOrder: 218 · without: 146
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 146
+GARAGE ORDER — generated 12/12/2026, 1:21:30 PM
+Cars in database: 364 · with garageOrder: 220 · without: 144
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 144
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 214 · 🔄 need a new number: 4 · ☐ still to add: 146
+✅ correct: 216 · 🔄 need a new number: 4 · ☐ still to add: 144
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 39 · 🔄 0 · ☐ 26
-  Class B: ✅ 27 · 🔄 0 · ☐ 56
+  Class B: ✅ 29 · 🔄 0 · ☐ 54
   Class A: ✅ 45 · 🔄 0 · ☐ 30
   Class S: ✅ 55 · 🔄 4 · ☐ 34
 
@@ -114,6 +114,8 @@ Problems in correctGarageOrder.ts: none
  132  B  Porsche 911 GT3 RS (2023)
  133  B  Arash AF8 Falcon Edition
  148  B  Chevrolet Corvette Grand Sport
+ 149  B  Lamborghini Murciélago LP 640 Roadster
+ 150  B  Apex AP-0
  160  B  Toyota Supra RZ Mark IV
  161  B  Apollo N
  162  B  BMW M Hybrid V8
@@ -242,7 +244,7 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 271-279, 286-293, 296-300, 302-306, 308, 310-311, 313-316, 318
+79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 151-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 271-279, 286-293, 296-300, 302-306, 308, 310-311, 313-316, 318
 
 ── Out of range (not 1–364) ──
 none
@@ -250,8 +252,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (146) ──
-  B  Apex AP-0  [apex_ap_0]
+── Without garageOrder (144) ──
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
   B  Arash AF10  [arash_af10]
@@ -325,7 +326,6 @@ none
   C  Lamborghini Gallardo LP 560-4  [lamborghini_gallardo_lp_560_4]
   B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
   C  Lamborghini Miura Concept  [lamborghini_miura_concept]
-  B  Lamborghini Murciélago LP 640 Roadster  [lamborghini_murcielago_lp_640_roadster]
   B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
   A  Lamborghini SC20  [lamborghini_sc20]
   B  Lamborghini Sesto Elemento  [lamborghini_sesto_elemento]

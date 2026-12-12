@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/Apex/ap0.webp",
   "class": "B",
+  "garageOrder": 150,
   "brand": "Apex",
   "model": "AP-0",
   "normalizedKey": "apex_ap_0",
