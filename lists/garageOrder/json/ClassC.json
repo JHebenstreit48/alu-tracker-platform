@@ -150,6 +150,30 @@
     "folder": "M/MercedesBenz/C/2022ShowcarVisionAmg"
   },
   {
+    "garageOrder": 74,
+    "name": "Ferrari Monza SP1",
+    "normalizedKey": "ferrari_monza_sp1",
+    "folder": "F/Ferrari/C/MonzaSP1"
+  },
+  {
+    "garageOrder": 75,
+    "name": "ATS Automobili Corsa RRTurbo",
+    "normalizedKey": "ats_automobili_corsa_rrturbo",
+    "folder": "A/ATSAutomobili/C/CorsaRRTurbo"
+  },
+  {
+    "garageOrder": 76,
+    "name": "Formula E Gen 2 Asphalt Edition",
+    "normalizedKey": "formula_e_gen_2_asphalt_edition",
+    "folder": "F/FormulaE/C/Gen2AsphaltEdition"
+  },
+  {
+    "garageOrder": 77,
+    "name": "Jaguar XE SV Project 8",
+    "normalizedKey": "jaguar_xe_sv_project_8",
+    "folder": "J/Jaguar/C/XESVProject8"
+  },
+  {
     "garageOrder": 78,
     "name": "Dodge Charger SRT® Hellcat Redeye Widebody",
     "normalizedKey": "dodge_charger_srt_hellcat_redeye_widebody",

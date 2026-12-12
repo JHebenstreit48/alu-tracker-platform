@@ -234,6 +234,12 @@
     "folder": "F/Ferrari/A/499PModificata"
   },
   {
+    "garageOrder": 265,
+    "name": "De Tomaso P72",
+    "normalizedKey": "de_tomaso_p72",
+    "folder": "D/DeTomaso/A/P72"
+  },
+  {
     "garageOrder": 266,
     "name": "Lamborghini Manifesto",
     "normalizedKey": "lamborghini_manifesto",

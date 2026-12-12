@@ -1,13 +1,13 @@
-GARAGE ORDER — generated 12/12/2026, 10:01:13 AM
-Cars in database: 364 · with garageOrder: 212 · without: 152
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 152
+GARAGE ORDER — generated 12/12/2026, 12:08:50 PM
+Cars in database: 364 · with garageOrder: 217 · without: 147
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 147
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 205 · 🔄 need a new number: 7 · ☐ still to add: 152
+✅ correct: 210 · 🔄 need a new number: 7 · ☐ still to add: 147
   Class D: ✅ 48 · 🔄 0 · ☐ 0
-  Class C: ✅ 35 · 🔄 0 · ☐ 30
+  Class C: ✅ 39 · 🔄 0 · ☐ 26
   Class B: ✅ 27 · 🔄 0 · ☐ 56
-  Class A: ✅ 40 · 🔄 3 · ☐ 32
+  Class A: ✅ 41 · 🔄 3 · ☐ 31
   Class S: ✅ 55 · 🔄 4 · ☐ 34
 
 ── Need a new number (7): correct number, then what the file says ──
@@ -98,6 +98,10 @@ Problems in correctGarageOrder.ts: none
   71  C  Jaguar XJR-15
   72  C  Porsche Mission R
   73  C  Mercedes-Benz 2022 Showcar Vision AMG
+  74  C  Ferrari Monza SP1
+  75  C  ATS Automobili Corsa RRTurbo
+  76  C  Formula E Gen 2 Asphalt Edition
+  77  C  Jaguar XE SV Project 8
   78  C  Dodge Charger SRT® Hellcat Redeye Widebody
   81  C  Praga Bohema
   84  C  Acura NSX GT3 Evo
@@ -174,6 +178,7 @@ Problems in correctGarageOrder.ts: none
  259  A  Pagani Imola
  260  A  Ford Team Fordzilla P1
  264  A  Ferrari 499P Modificata
+ 265  A  De Tomaso P72
  266  A  Lamborghini Manifesto
  268  A  Mercedes-Benz Vision One-Eleven
  269  A  Automobili Pininfarina B95
@@ -239,7 +244,7 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-74-77, 79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 265, 267, 270, 272-279, 286-293, 296-300, 302-306, 308, 310-311, 313-316, 318
+79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 267, 270, 272-279, 286-293, 296-300, 302-306, 308, 310-311, 313-316, 318
 
 ── Out of range (not 1–364) ──
 none
@@ -247,7 +252,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (152) ──
+── Without garageOrder (147) ──
   B  Apex AP-0  [apex_ap_0]
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
@@ -263,7 +268,6 @@ none
   B  Aston Martin Valour  [aston_martin_valour]
   B  Aston Martin Vantage GT12  [aston_martin_vantage_gt12]
   A  Aston Martin Vulcan  [aston_martin_vulcan]
-  C  ATS Automobili Corsa RRTurbo  [ats_automobili_corsa_rrturbo]
   S  ATS Automobili GT  [ats_automobili_gt]
   S  Automobili Pininfarina Battista  [automobili_pininfarina_battista]
   A  Automobili Pininfarina Battista Edizione Nino Farina  [automobili_pininfarina_battista_edizione_nino_farina]
@@ -275,7 +279,6 @@ none
   S  BXR Bailey Blade GT1  [bxr_bailey_blade_gt1]
   B  Cadillac Cien Concept  [cadillac_cien_concept]
   C  Chevrolet Corvette Stingray  [chevrolet_corvette_stingray]
-  A  De Tomaso P72  [de_tomaso_p72]
   C  De Tomaso P900  [de_tomaso_p900]
   A  Dodge Viper GTS  [dodge_viper_gts]
   B  Drako GTE  [drako_gte]
@@ -296,7 +299,6 @@ none
   A  Ferrari J50  [ferrari_j50]
   A  Ferrari LaFerrari  [ferrari_laferrari]
   A  Ferrari LaFerrari Aperta  [ferrari_laferrari_aperta]
-  C  Ferrari Monza SP1  [ferrari_monza_sp1]
   B  Ferrari Roma  [ferrari_roma]
   S  Ferrari SF90 Stradale  [ferrari_sf90_stradale]
   B  Ford GT  [ford_gt]
@@ -304,7 +306,6 @@ none
   B  Ford GT MK IV  [ford_gt_mk_iv]
   B  Ford Mustang RTR Spec 5 10th Anniversary  [ford_mustang_rtr_spec_5_10th_anniversary]
   S  Ford Mustang RTR Spec 5-FD  [ford_mustang_rtr_spec_5_fd]
-  C  Formula E Gen 2 Asphalt Edition  [formula_e_gen_2_asphalt_edition]
   B  Formula E Gen 3 Evo Championship Edition  [formula_e_gen_3_evo_championship_edition]
   B  FV Frangivento GT65  [fv_frangivento_gt65]
   S  FV Frangivento Sorpasso GT3  [fv_frangivento_sorpasso_gt3]
@@ -314,7 +315,6 @@ none
   S  Inferno Automobili Inferno  [inferno_automobili_inferno]
   B  Italdesign Zerouno  [italdesign_zerouno]
   B  Jaguar F-Type SVR  [jaguar_f_type_svr]
-  C  Jaguar XE SV Project 8  [jaguar_xe_sv_project_8]
   A  Jaguar XJR-9  [jaguar_xjr_9]
   B  Kepler Motion  [kepler_motion]
   S  Koenigsegg Regera  [koenigsegg_regera]
