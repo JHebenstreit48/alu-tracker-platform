@@ -30,6 +30,18 @@
     "folder": "C/Chevrolet/B/CorvetteGrandSport"
   },
   {
+    "garageOrder": 149,
+    "name": "Lamborghini Murciélago LP 640 Roadster",
+    "normalizedKey": "lamborghini_murcielago_lp_640_roadster",
+    "folder": "L/Lamborghini/B/MurcielagoLP640Roadster"
+  },
+  {
+    "garageOrder": 150,
+    "name": "Apex AP-0",
+    "normalizedKey": "apex_ap_0",
+    "folder": "A/Apex/B/AP0"
+  },
+  {
     "garageOrder": 160,
     "name": "Toyota Supra RZ Mark IV",
     "normalizedKey": "toyota_supra_rz_mark_iv",

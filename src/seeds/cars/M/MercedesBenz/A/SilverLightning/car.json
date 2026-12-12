@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/M/MercedesBenz/silverlightning.webp",
   "class": "A",
+  "garageOrder": 269,
   "brand": "Mercedes-Benz",
   "model": "Silver Lightning",
   "normalizedKey": "mercedes_benz_silver_lightning",

@@ -15,16 +15,6 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Alfa Romeo Giulia GTAm (Italian Revolution Update - key)"
-        }
-      ]
-    },
-    {
       "status": "inactive",
       "methods": [
         {
@@ -61,6 +51,16 @@
           "name": "20th Pass (Tier 2: 5 blueprints, paid)",
           "start": "2025-07-24",
           "end": "2025-08-20"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Alfa Romeo Giulia GTAm (Italian Revolution Update - key)"
         }
       ]
     }

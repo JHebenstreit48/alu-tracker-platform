@@ -2,6 +2,7 @@
   "id": 7,
   "image": "/images/cars/L/Lamborghini/murcielagolp640roadster.webp",
   "class": "B",
+  "garageOrder": 149,
   "brand": "Lamborghini",
   "model": "Murciélago LP 640 Roadster",
   "normalizedKey": "lamborghini_murcielago_lp_640_roadster",
@@ -13,12 +14,13 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Italian Season (Tier 1)"
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 27 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -38,13 +40,12 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 27 (see Legend Store page: Credits dropdown)"
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Italian Season (Tier 1)"
         }
       ]
     }

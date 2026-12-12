@@ -2,7 +2,7 @@
   "id": 2,
   "image": "/images/cars/A/AutomobiliPininfarina/b95.webp",
   "class": "A",
-  "garageOrder": 269,
+  "garageOrder": 268,
   "brand": "Automobili Pininfarina",
   "model": "B95",
   "normalizedKey": "automobili_pininfarina_b95",
@@ -13,25 +13,6 @@
   "stars": 6,
   "country": ["Italy"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Automobili Pininfarina B95 Special Event (Phantom Riders Update - main car, 52 blueprints from stages and progression)",
-          "start": "2025-11-13",
-          "end": "2025-11-26"
-        },
-        {
-          "area": "Passes",
-          "section": "Ultimate Pass",
-          "name": "2025 Black Friday Season Ultimate Legend Pass (Phantom Riders Update - instant reward)",
-          "start": "2025-11-13",
-          "end": "2025-12-11"
-        }
-      ]
-    },
     {
       "status": "inactive",
       "methods": [
@@ -55,6 +36,25 @@
           "name": "Automobili Pininfarina B95 Special Event rerun #2 (Brawl of the Deep Update)",
           "start": "2026-10-14",
           "end": "2026-10-29"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Automobili Pininfarina B95 Special Event (Phantom Riders Update - main car, 52 blueprints from stages and progression)",
+          "start": "2025-11-13",
+          "end": "2025-11-26"
+        },
+        {
+          "area": "Passes",
+          "section": "Ultimate Pass",
+          "name": "2025 Black Friday Season Ultimate Legend Pass (Phantom Riders Update - instant reward)",
+          "start": "2025-11-13",
+          "end": "2025-12-11"
         }
       ]
     }

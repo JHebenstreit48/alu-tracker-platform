@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/F/Ferrari/monzasp1.webp",
   "class": "C",
+  "garageOrder": 74,
   "brand": "Ferrari",
   "model": "Monza SP1",
   "normalizedKey": "ferrari_monza_sp1",
@@ -13,12 +14,18 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Mini Ferrari Season (Bring the Heat Update - Tier 1)"
+          "area": "Special Events",
+          "section": "Showroom",
+          "name": "Ferrari Monza SP1 Max-Out Event (from New Tech and Black Friday Update - playable until all 165 blueprints are collected)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 45 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -45,34 +52,23 @@
           "name": "Vencer Sarthe (support car, Brawl of the Deep Update)",
           "start": "2026-10-14",
           "end": "2026-11-11"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Showroom",
-          "name": "Ferrari Monza SP1 Max-Out Event (from New Tech and Black Friday Update - playable until all 165 blueprints are collected)"
         },
-        {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 45 (see Legend Store page: Credits dropdown)"
-        }
-      ]
-    },
-    {
-      "status": "upcoming",
-      "methods": [
         {
           "area": "Special Events",
           "section": "Special Event",
           "name": "McLaren 750S Coupé (support car, event packs in Shop - Ferrari Season)",
           "start": "2026-11-13",
           "end": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Mini Ferrari Season (Bring the Heat Update - Tier 1)"
         }
       ]
     }
