@@ -1,13 +1,13 @@
 OBTAINABLE VIA REPORT
 Current update: December 2026
-Generated: 12/11/2026, 9:16:43 PM
+Generated: 12/12/2026, 11:49:57 AM
 
 ALL CARS
   Total:       364
-  New format:  203
+  New format:  204
   Partial:     47
-  Old format:  76
-  Missing:     39
+  Old format:  75
+  Missing:     38
 
 STATUS KEY
 [NEW FORMAT]  Uses the new grouped structure. This does not mean acquisition research is complete.
@@ -23,9 +23,9 @@ not by when their acquisition events become available.
 
 MAIN LIST
   Total:       356
-  New format:  197
+  New format:  198
   Partial:     47
-  Old format:  76
+  Old format:  75
   Missing:     36
 
 MAIN LIST CARS (ALPHABETICAL)
@@ -94,7 +94,7 @@ MAIN LIST CARS (ALPHABETICAL)
 
 [NEW FORMAT] [A] Aston Martin Vulcan
 
-[OLD FORMAT] [C] ATS Automobili Corsa RRTurbo
+[NEW FORMAT] [C] ATS Automobili Corsa RRTurbo
 
 [OLD FORMAT] [S] ATS Automobili GT
 

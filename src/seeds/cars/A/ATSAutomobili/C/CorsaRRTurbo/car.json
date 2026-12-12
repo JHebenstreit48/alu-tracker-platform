@@ -8,14 +8,69 @@
   "normalizedKey": "ats_automobili_corsa_rrturbo",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": [
+    "MEI",
+    "Community spreadsheet",
+    "Official patch notes",
+    "Asphalt Fandom Wiki",
+    "Browser AI overview"
+  ],
   "rarity": "Rare",
   "stars": 4,
   "keyCar": true,
   "country": ["Italy"],
-  "obtainableVia": ["Key Hunt"],
-  "added": "Italian Season",
-  "addedWith": "Unleashed",
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Key Hunt",
+          "name": "ATS Automobili Corsa RRTurbo Key Hunt (Electric Season Update)",
+          "start": "2021-11-12",
+          "end": "2021-11-19"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Key Hunt Riot",
+          "name": "ATS Automobili Corsa RRTurbo Key Hunt Riot (Electric Season Update)",
+          "start": "2021-11-19",
+          "end": "2021-11-22"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Key Hunt",
+          "name": "ATS Automobili Corsa RRTurbo Key Hunt (Festive Fury Update)",
+          "start": "2024-12-25",
+          "end": "2025-01-02"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Key Hunt Riot",
+          "name": "ATS Automobili Corsa RRTurbo Key Hunt Riot (Festive Fury Update)",
+          "start": "2025-01-02",
+          "end": "2025-01-06"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Nissan Z GT4 (2026 Special Event Rerun)",
+          "start": "2026-06-26",
+          "end": "2026-07-11"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "ATS Automobili Corsa RRTurbo Unleashed (Italian Season Update)"
+        }
+      ]
+    }
+  ],
   "addedDate": "08/04/2021",
   "blueprints1Star": 0,
   "blueprints2Star": 25,
