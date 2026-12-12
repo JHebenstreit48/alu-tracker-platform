@@ -96,6 +96,42 @@
     "folder": "T/Tushek/S/TS900RacerPro"
   },
   {
+    "garageOrder": 322,
+    "name": "SSC Ultimate Aero TT",
+    "normalizedKey": "ssc_ultimate_aero_tt",
+    "folder": "S/SSC/S/UltimateAeroTT"
+  },
+  {
+    "garageOrder": 323,
+    "name": "Mazzanti Evantra Millecavalli",
+    "normalizedKey": "mazzanti_evantra_millecavalli",
+    "folder": "M/Mazzanti/S/EvantraMillecavalli"
+  },
+  {
+    "garageOrder": 324,
+    "name": "Toroidion 1MW",
+    "normalizedKey": "toroidion_1mw",
+    "folder": "T/Toroidion/S/1MW"
+  },
+  {
+    "garageOrder": 325,
+    "name": "Inferno Automobili Settimo Cerchio",
+    "normalizedKey": "inferno_automobili_settimo_cerchio",
+    "folder": "I/InfernoAutomobili/S/SettimoCerchio"
+  },
+  {
+    "garageOrder": 326,
+    "name": "Bugatti Chiron Pur Sport",
+    "normalizedKey": "bugatti_chiron_pur_sport",
+    "folder": "B/Bugatti/S/ChironPurSport"
+  },
+  {
+    "garageOrder": 327,
+    "name": "Koenigsegg Jesko",
+    "normalizedKey": "koenigsegg_jesko",
+    "folder": "K/Koenigsegg/S/jesko"
+  },
+  {
     "garageOrder": 328,
     "name": "Rimac Nevera Time Attack",
     "normalizedKey": "rimac_nevera_time_attack",

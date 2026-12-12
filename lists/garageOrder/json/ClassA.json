@@ -72,7 +72,7 @@
     "folder": "F/FormulaE/A/gen4"
   },
   {
-    "garageOrder": 226,
+    "garageOrder": 223,
     "name": "Aston Martin DBS GT Zagato",
     "normalizedKey": "aston_martin_dbs_gt_zagato",
     "folder": "A/AstonMartin/A/DBSGTZagato"
@@ -150,22 +150,28 @@
     "folder": "M/MercedesBenz/A/MercedesAmgOne"
   },
   {
-    "garageOrder": 251,
+    "garageOrder": 248,
     "name": "Chevrolet Corvette Grand Sport 4th of July Edition",
     "normalizedKey": "chevrolet_corvette_grand_sport_4th_of_july_edition",
     "folder": "C/Chevrolet/A/CorvetteGrandSport4thOfJulyEdition"
+  },
+  {
+    "garageOrder": 249,
+    "name": "Ford Shelby Super Snake",
+    "normalizedKey": "ford_shelby_super_snake",
+    "folder": "F/Ford/A/ShelbySuperSnake"
+  },
+  {
+    "garageOrder": 250,
+    "name": "FV Frangivento Asfanè",
+    "normalizedKey": "fv_frangivento_asfane",
+    "folder": "F/FVFrangivento/A/Asfane"
   },
   {
     "garageOrder": 251,
     "name": "Ford GT MK IV TMNT Edition",
     "normalizedKey": "ford_gt_mk_iv_tmnt_edition",
     "folder": "F/Ford/A/GtMkIVTMNTEdition"
-  },
-  {
-    "garageOrder": 253,
-    "name": "FV Frangivento Asfanè",
-    "normalizedKey": "fv_frangivento_asfane",
-    "folder": "F/FVFrangivento/A/Asfane"
   },
   {
     "garageOrder": 254,

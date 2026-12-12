@@ -1,19 +1,16 @@
-GARAGE ORDER — generated 12/11/2026, 4:21:47 PM
-Cars in database: 364 · with garageOrder: 189 · without: 175
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 178
+GARAGE ORDER — generated 12/11/2026, 10:26:23 PM
+Cars in database: 364 · with garageOrder: 205 · without: 159
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 161
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 172 · 🔄 need a new number: 17 · ☐ still to add: 175
+✅ correct: 191 · 🔄 need a new number: 14 · ☐ still to add: 159
   Class D: ✅ 48 · 🔄 0 · ☐ 0
-  Class C: ✅ 23 · 🔄 0 · ☐ 42
+  Class C: ✅ 32 · 🔄 0 · ☐ 33
   Class B: ✅ 27 · 🔄 0 · ☐ 56
-  Class A: ✅ 26 · 🔄 12 · ☐ 37
-  Class S: ✅ 48 · 🔄 5 · ☐ 40
+  Class A: ✅ 30 · 🔄 9 · ☐ 36
+  Class S: ✅ 54 · 🔄 5 · ☐ 34
 
-── Need a new number (17): correct number, then what the file says ──
- 223  A  Aston Martin DBS GT Zagato  (file: 226)
- 248  A  Chevrolet Corvette Grand Sport 4th of July Edition  (file: 251)
- 250  A  FV Frangivento Asfanè  (file: 253)
+── Need a new number (14): correct number, then what the file says ──
  252  A  Toyota GT-One Road Version (TS020)  (file: 254)
  255  A  Rimac Concept_One  (file: 257)
  256  A  Aston Martin Valhalla Concept Car  (file: 258)
@@ -95,7 +92,16 @@ Problems in correctGarageOrder.ts: none
   58  C  Aston Martin V12 Speedster
   59  C  Donkervoort D8 GTO Individual Series
   60  C  Citroën DS Survolt
+  61  C  Dodge Viper ACR
+  62  C  Bolwell MK X Nagari 500
+  63  C  Ford Shelby GR-1
+  64  C  Pininfarina H2 Speed
+  65  C  TVR Sagaris
+  66  C  Artega Scalo Superelletra
+  67  C  Saleen S1
   68  C  Acura 2017 NSX
+  69  C  Maserati Alfieri
+  70  C  Porsche 911 50 Years Porsche Design
   78  C  Dodge Charger SRT® Hellcat Redeye Widebody
   81  C  Praga Bohema
   84  C  Acura NSX GT3 Evo
@@ -145,7 +151,7 @@ Problems in correctGarageOrder.ts: none
  215  A  Ford GT Frankie Edition
  216  A  McLaren Senna GTR
  217  A  Formula E Gen 4
- 226  A  Aston Martin DBS GT Zagato
+ 223  A  Aston Martin DBS GT Zagato
  230  A  Glickenhaus 007S
  231  A  Citroën GT by Citroën
  232  A  Porsche 935 (2019)
@@ -158,9 +164,10 @@ Problems in correctGarageOrder.ts: none
  239  A  Lamborghini SC18
  240  A  Ferrari SF90 XX Stradale
  241  A  Mercedes-Benz Mercedes-AMG One
- 251  A  Chevrolet Corvette Grand Sport 4th of July Edition
+ 248  A  Chevrolet Corvette Grand Sport 4th of July Edition
+ 249  A  Ford Shelby Super Snake
+ 250  A  FV Frangivento Asfanè
  251  A  Ford GT MK IV TMNT Edition
- 253  A  FV Frangivento Asfanè
  254  A  Toyota GT-One Road Version (TS020)
  257  A  Rimac Concept_One
  258  A  Aston Martin Valhalla Concept Car
@@ -187,6 +194,12 @@ Problems in correctGarageOrder.ts: none
  319  S  Aston Martin Valkyrie AMR Pro
  320  S  Bugatti Divo
  321  S  Tushek TS 900 Racer Pro
+ 322  S  SSC Ultimate Aero TT
+ 323  S  Mazzanti Evantra Millecavalli
+ 324  S  Toroidion 1MW
+ 325  S  Inferno Automobili Settimo Cerchio
+ 326  S  Bugatti Chiron Pur Sport
+ 327  S  Koenigsegg Jesko
  328  S  Rimac Nevera Time Attack
  329  S  Bugatti Centodieci
  330  S  W Motors Lykan Neon Edition
@@ -226,17 +239,16 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-61-67, 69-77, 79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 173-183, 185-188, 197-205, 218-225, 227-229, 242-250, 252, 255-256, 261-265, 267, 270, 272-279, 286-293, 296-300, 302-306, 308-311, 313-316, 318, 322-327
+71-77, 79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 252-253, 255-256, 261-265, 267, 270, 272-279, 286-293, 296-300, 302-306, 308-311, 313-316, 318
 
 ── Out of range (not 1–364) ──
 none
 
 ── Duplicates ──
-251: Chevrolet Corvette Grand Sport 4th of July Edition · Ford GT MK IV TMNT Edition
 266: Ferrari 499P Modificata · Lamborghini Manifesto
 312: Ajlani Drakuma · Ferrari F80
 
-── Without garageOrder (175) ──
+── Without garageOrder (159) ──
   B  Apex AP-0  [apex_ap_0]
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
@@ -244,7 +256,6 @@ none
   C  Ares S1  [ares_s1]
   C  Arrinera Hussarya 33  [arrinera_hussarya_33]
   C  Art Machines by Jannarelly Aella-60  [art_machines_by_jannarelly_aella_60]
-  C  Artega Scalo Superelletra  [artega_scalo_superelletra]
   B  Aston Martin DB11  [aston_martin_db11]
   B  Aston Martin DB12  [aston_martin_db12]
   C  Aston Martin DBS 770 Ultimate  [aston_martin_dbs_770_ultimate]
@@ -259,9 +270,7 @@ none
   A  Automobili Pininfarina Battista Edizione Nino Farina  [automobili_pininfarina_battista_edizione_nino_farina]
   A  Bentley Continental GT Speed  [bentley_continental_gt_speed]
   B  BMW M4 GT3  [bmw_m4_gt3]
-  C  Bolwell MK X Nagari 500  [bolwell_mk_x_nagari_500]
   S  Bugatti Chiron  [bugatti_chiron]
-  S  Bugatti Chiron Pur Sport  [bugatti_chiron_pur_sport]
   C  Bugatti EB110  [bugatti_eb110]
   S  Bugatti Veyron 16.4 Grand Sport Vitesse  [bugatti_veyron_164_grand_sport_vitesse]
   S  BXR Bailey Blade GT1  [bxr_bailey_blade_gt1]
@@ -269,7 +278,6 @@ none
   C  Chevrolet Corvette Stingray  [chevrolet_corvette_stingray]
   A  De Tomaso P72  [de_tomaso_p72]
   C  De Tomaso P900  [de_tomaso_p900]
-  C  Dodge Viper ACR  [dodge_viper_acr]
   A  Dodge Viper GTS  [dodge_viper_gts]
   B  Drako GTE  [drako_gte]
   B  Exotic Rides W70  [exotic_rides_w70]
@@ -297,8 +305,6 @@ none
   B  Ford GT MK IV  [ford_gt_mk_iv]
   B  Ford Mustang RTR Spec 5 10th Anniversary  [ford_mustang_rtr_spec_5_10th_anniversary]
   S  Ford Mustang RTR Spec 5-FD  [ford_mustang_rtr_spec_5_fd]
-  C  Ford Shelby GR-1  [ford_shelby_gr_1]
-  A  Ford Shelby Super Snake  [ford_shelby_super_snake]
   A  Ford Team Fordzilla P1  [ford_team_fordzilla_p1]
   C  Formula E Gen 2 Asphalt Edition  [formula_e_gen_2_asphalt_edition]
   B  Formula E Gen 3 Evo Championship Edition  [formula_e_gen_3_evo_championship_edition]
@@ -308,14 +314,12 @@ none
   B  Glickenhaus 003S  [glickenhaus_003s]
   S  Icona Vulcano Titanium  [icona_vulcano_titanium]
   S  Inferno Automobili Inferno  [inferno_automobili_inferno]
-  S  Inferno Automobili Settimo Cerchio  [inferno_automobili_settimo_cerchio]
   B  Italdesign Zerouno  [italdesign_zerouno]
   B  Jaguar F-Type SVR  [jaguar_f_type_svr]
   C  Jaguar XE SV Project 8  [jaguar_xe_sv_project_8]
   C  Jaguar XJR-15  [jaguar_xjr_15]
   A  Jaguar XJR-9  [jaguar_xjr_9]
   B  Kepler Motion  [kepler_motion]
-  S  Koenigsegg Jesko  [koenigsegg_jesko]
   S  Koenigsegg Regera  [koenigsegg_regera]
   S  Lamborghini Autentica  [lamborghini_autentica]
   A  Lamborghini Aventador J  [lamborghini_aventador_j]
@@ -341,11 +345,9 @@ none
   A  Lexus Electrified Sport Concept  [lexus_electrified_sport_concept]
   C  Lexus LFA Nürburgring Package  [lexus_lfa_nurburgring_package]
   B  Lotus Evija  [lotus_evija]
-  C  Maserati Alfieri  [maserati_alfieri]
   C  Maserati MC12  [maserati_mc12]
   B  Maserati MC20  [maserati_mc20]
   C  Maserati MC20 GT2  [maserati_mc20_gt2]
-  S  Mazzanti Evantra Millecavalli  [mazzanti_evantra_millecavalli]
   A  McLaren 570S Spider  [mclaren_570s_spider]
   B  McLaren 750S Coupé  [mclaren_750s_coupe]
   B  McLaren 765LT  [mclaren_765lt]
@@ -376,11 +378,9 @@ none
   A  Pagani Zonda R  [pagani_zonda_r]
   A  Peugeot 9X8  [peugeot_9x8]
   A  Peugeot Onyx  [peugeot_onyx]
-  C  Pininfarina H2 Speed  [pininfarina_h2_speed]
   S  Pininfarina Teorema  [pininfarina_teorema]
   C  Porsche 718 Cayman GT4 Clubsport  [porsche_718_cayman_gt4_clubsport]
   B  Porsche 718 Cayman Pac-Man Edition  [porsche_718_cayman_pac_man_edition]
-  C  Porsche 911 50 Years Porsche Design  [porsche_911_50_years_porsche_design]
   B  Porsche 911 GT1 Evolution  [porsche_911_gt1_evolution]
   C  Porsche 911 GT3 R Rennsport  [porsche_911_gt3_r_rennsport]
   B  Porsche 911 GT3 RS  [porsche_911_gt3_rs]
@@ -397,14 +397,10 @@ none
   S  Raesr Tachyon Speed  [raesr_tachyon_speed]
   C  Renault R.S. 01  [renault_rs_01]
   S  Rimac Concept S  [rimac_concept_s]
-  C  Saleen S1  [saleen_s1]
   S  Saleen S7 Twin Turbo  [saleen_s7_twin_turbo]
   B  SIN R1 550  [sin_r1_550]
   S  Spania GTA 2015 GTA Spano  [spania_gta_2015_gta_spano]
-  S  SSC Ultimate Aero TT  [ssc_ultimate_aero_tt]
   A  Techrules AT96 Track Version  [techrules_at96_track_version]
-  S  Toroidion 1MW  [toroidion_1mw]
-  C  TVR Sagaris  [tvr_sagaris]
   S  Ultima RS  [ultima_rs]
   A  Vanda Electrics Dendrobium  [vanda_electrics_dendrobium]
   C  Vencer Sarthe  [vencer_sarthe]

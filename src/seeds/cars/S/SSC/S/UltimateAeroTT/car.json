@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/S/SSC/ultimateaerott.webp",
   "class": "S",
+  "garageOrder": 322,
   "brand": "SSC",
   "model": "Ultimate Aero TT",
   "normalizedKey": "ssc_ultimate_aero_tt",
@@ -13,12 +14,12 @@
   "country": ["United States of America"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Racing Around the World Spotlight (Pinnacle of Speed Update)"]
-    },
-    {
       "status": "current",
       "methods": ["Sonic 35th Anniversary Spotlight (Audi Season - Jun 18 - Jul 21)"]
+    },
+    {
+      "status": "original",
+      "methods": ["Racing Around the World Spotlight (Pinnacle of Speed Update)"]
     }
   ],
   "blueprints1Star": 35,
