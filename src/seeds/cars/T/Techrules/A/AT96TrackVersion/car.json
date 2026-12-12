@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/T/Techrules/at96trackversion.webp",
   "class": "A",
+  "garageOrder": 253,
   "brand": "Techrules",
   "model": "AT96 Track Version",
   "normalizedKey": "techrules_at96_track_version",
@@ -12,7 +13,6 @@
   "stars": 6,
   "keyCar": true,
   "country": ["China"],
-  "epics": 16,
   "obtainableVia": ["Grand Prix"],
   "added": "Grand Prix",
   "addedWith": "Grand Prix",
@@ -22,6 +22,5 @@
   "blueprints3Star": 40,
   "blueprints4Star": 50,
   "blueprints5Star": 65,
-  "blueprints6Star": 80,
-  "Tags": "Asia; Electric"
+  "blueprints6Star": 80
 }

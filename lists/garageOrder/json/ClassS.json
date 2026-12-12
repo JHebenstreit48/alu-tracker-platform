@@ -60,16 +60,16 @@
     "folder": "F/FaradayFuture/S/FFZero1"
   },
   {
+    "garageOrder": 309,
+    "name": "Ferrari F80",
+    "normalizedKey": "ferrari_f80",
+    "folder": "F/Ferrari/S/F80"
+  },
+  {
     "garageOrder": 312,
     "name": "Ajlani Drakuma",
     "normalizedKey": "ajlani_drakuma",
     "folder": "A/Ajlani/S/Drakuma"
-  },
-  {
-    "garageOrder": 312,
-    "name": "Ferrari F80",
-    "normalizedKey": "ferrari_f80",
-    "folder": "F/Ferrari/S/F80"
   },
   {
     "garageOrder": 317,
