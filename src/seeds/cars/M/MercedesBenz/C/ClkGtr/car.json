@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/M/MercedesBenz/clkgtr.webp",
   "class": "C",
+  "garageOrder": 83,
   "brand": "Mercedes-Benz",
   "model": "CLK-GTR",
   "normalizedKey": "mercedes_benz_clk_gtr",
@@ -12,16 +13,6 @@
   "stars": 5,
   "country": ["Germany"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Fifth Anniversary Season (direct unlock)"
-        }
-      ]
-    },
     {
       "status": "current",
       "methods": [
@@ -45,7 +36,7 @@
       ]
     },
     {
-      "status": "upcoming",
+      "status": "inactive",
       "methods": [
         {
           "area": "Daily Events",
@@ -60,6 +51,16 @@
           "name": "Ferrari Season",
           "start": "2026-11-29",
           "end": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Fifth Anniversary Season (direct unlock)"
         }
       ]
     }

@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/L/Lexus/lfanurburgringpackage.webp",
   "class": "C",
+  "garageOrder": 85,
   "brand": "Lexus",
   "model": "LFA Nürburgring Package",
   "normalizedKey": "lexus_lfa_nurburgring_package",
