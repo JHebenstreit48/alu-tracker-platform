@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/F/FormulaE/gen2asphaltedition.webp",
   "class": "C",
+  "garageOrder": 76,
   "brand": "Formula E",
   "model": "Gen 2 Asphalt Edition",
   "normalizedKey": "formula_e_gen_2_asphalt_edition",
@@ -13,14 +14,19 @@
   "country": ["France"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Tour",
-          "name": "Osaka Tour (Italian Revolution Update)",
-          "start": "2024-03-28",
-          "end": "2024-04-06"
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C+",
+          "from": ["Class C Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Shop",
+          "section": "VIP Market",
+          "currency": "Tokens",
+          "name": "VIP Level 3"
         }
       ]
     },
@@ -47,35 +53,25 @@
           "name": "Groundhog Day (up to 5 blueprints, plus event packs)",
           "start": "2025-02-02",
           "end": "2025-02-04"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "C+",
-          "from": ["Class C Cup", "Deluxe Class Cup"]
         },
-        {
-          "area": "Shop",
-          "section": "VIP Market",
-          "currency": "Tokens",
-          "name": "VIP Level 3"
-        }
-      ]
-    },
-    {
-      "status": "upcoming",
-      "methods": [
         {
           "area": "Daily Events",
           "section": "TLE",
           "name": "Singles Day (Ferrari Season)",
           "start": "2026-11-11",
           "end": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Tour",
+          "name": "Osaka Tour (Italian Revolution Update)",
+          "start": "2024-03-28",
+          "end": "2024-04-06"
         }
       ]
     }

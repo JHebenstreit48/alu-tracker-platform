@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/J/Jaguar/xesvproject8.webp",
   "class": "C",
+  "garageOrder": 77,
   "brand": "Jaguar",
   "model": "XE SV Project 8",
   "normalizedKey": "jaguar_xe_sv_project_8",
@@ -13,12 +14,24 @@
   "country": ["United Kingdom"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Around the World Season (Tier 1)"
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C+",
+          "from": ["Class C Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "C+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
+          "area": "Special Events",
+          "pack": "C+",
+          "name": "Events with Class C support cars"
         }
       ]
     },
@@ -42,24 +55,12 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "C+",
-          "from": ["Class C Cup", "Deluxe Class Cup"]
-        },
-        {
-          "area": "Daily Events",
-          "section": "TLE",
-          "pack": "C+",
-          "name": "Club, Solo & Rank rewards"
-        },
-        {
-          "area": "Special Events",
-          "pack": "C+",
-          "name": "Events with Class C support cars"
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Around the World Season (Tier 1)"
         }
       ]
     }

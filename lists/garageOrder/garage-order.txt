@@ -1,11 +1,11 @@
-GARAGE ORDER — generated 12/11/2026, 11:02:55 PM
-Cars in database: 364 · with garageOrder: 209 · without: 155
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 155
+GARAGE ORDER — generated 12/12/2026, 10:01:13 AM
+Cars in database: 364 · with garageOrder: 212 · without: 152
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 152
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 202 · 🔄 need a new number: 7 · ☐ still to add: 155
+✅ correct: 205 · 🔄 need a new number: 7 · ☐ still to add: 152
   Class D: ✅ 48 · 🔄 0 · ☐ 0
-  Class C: ✅ 32 · 🔄 0 · ☐ 33
+  Class C: ✅ 35 · 🔄 0 · ☐ 30
   Class B: ✅ 27 · 🔄 0 · ☐ 56
   Class A: ✅ 40 · 🔄 3 · ☐ 32
   Class S: ✅ 55 · 🔄 4 · ☐ 34
@@ -95,6 +95,9 @@ Problems in correctGarageOrder.ts: none
   68  C  Acura 2017 NSX
   69  C  Maserati Alfieri
   70  C  Porsche 911 50 Years Porsche Design
+  71  C  Jaguar XJR-15
+  72  C  Porsche Mission R
+  73  C  Mercedes-Benz 2022 Showcar Vision AMG
   78  C  Dodge Charger SRT® Hellcat Redeye Widebody
   81  C  Praga Bohema
   84  C  Acura NSX GT3 Evo
@@ -236,7 +239,7 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-71-77, 79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 265, 267, 270, 272-279, 286-293, 296-300, 302-306, 308, 310-311, 313-316, 318
+74-77, 79-80, 82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 149-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 265, 267, 270, 272-279, 286-293, 296-300, 302-306, 308, 310-311, 313-316, 318
 
 ── Out of range (not 1–364) ──
 none
@@ -244,7 +247,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (155) ──
+── Without garageOrder (152) ──
   B  Apex AP-0  [apex_ap_0]
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
@@ -312,7 +315,6 @@ none
   B  Italdesign Zerouno  [italdesign_zerouno]
   B  Jaguar F-Type SVR  [jaguar_f_type_svr]
   C  Jaguar XE SV Project 8  [jaguar_xe_sv_project_8]
-  C  Jaguar XJR-15  [jaguar_xjr_15]
   A  Jaguar XJR-9  [jaguar_xjr_9]
   B  Kepler Motion  [kepler_motion]
   S  Koenigsegg Regera  [koenigsegg_regera]
@@ -354,7 +356,6 @@ none
   A  McLaren Sabre  [mclaren_sabre]
   S  McLaren Senna  [mclaren_senna]
   S  McLaren Speedtail  [mclaren_speedtail]
-  C  Mercedes-Benz 2022 Showcar Vision AMG  [mercedes_benz_2022_showcar_vision_amg]
   C  Mercedes-Benz C 63 AMG DTM  [mercedes_benz_c_63_amg_dtm]
   S  Mercedes-Benz C11  [mercedes_benz_c11]
   C  Mercedes-Benz CLK-GTR  [mercedes_benz_clk_gtr]
@@ -385,7 +386,6 @@ none
   A  Porsche 919 Street  [porsche_919_street]
   A  Porsche 935 Dragonforce Edition  [porsche_935_dragonforce_edition]
   B  Porsche Carrera GT  [porsche_carrera_gt]
-  C  Porsche Mission R  [porsche_mission_r]
   C  Porsche Panamera Turbo S  [porsche_panamera_turbo_s]
   S  Raesr Tachyon Speed  [raesr_tachyon_speed]
   C  Renault R.S. 01  [renault_rs_01]

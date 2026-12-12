@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/ATSAutomobili/corsarrturbo.webp",
   "class": "C",
+  "garageOrder": 75,
   "brand": "ATS Automobili",
   "model": "Corsa RRTurbo",
   "normalizedKey": "ats_automobili_corsa_rrturbo",
@@ -12,7 +13,6 @@
   "stars": 4,
   "keyCar": true,
   "country": ["Italy"],
-  "epics": 4,
   "obtainableVia": ["Key Hunt"],
   "added": "Italian Season",
   "addedWith": "Unleashed",
@@ -20,6 +20,5 @@
   "blueprints1Star": 0,
   "blueprints2Star": 25,
   "blueprints3Star": 38,
-  "blueprints4Star": 52,
-  "Tags": "Europe"
+  "blueprints4Star": 52
 }

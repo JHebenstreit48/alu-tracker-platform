@@ -132,6 +132,24 @@
     "folder": "P/Porsche/C/91150YearsPorscheDesign"
   },
   {
+    "garageOrder": 71,
+    "name": "Jaguar XJR-15",
+    "normalizedKey": "jaguar_xjr_15",
+    "folder": "J/Jaguar/C/XJR15"
+  },
+  {
+    "garageOrder": 72,
+    "name": "Porsche Mission R",
+    "normalizedKey": "porsche_mission_r",
+    "folder": "P/Porsche/C/MissionR"
+  },
+  {
+    "garageOrder": 73,
+    "name": "Mercedes-Benz 2022 Showcar Vision AMG",
+    "normalizedKey": "mercedes_benz_2022_showcar_vision_amg",
+    "folder": "M/MercedesBenz/C/2022ShowcarVisionAmg"
+  },
+  {
     "garageOrder": 78,
     "name": "Dodge Charger SRT® Hellcat Redeye Widebody",
     "normalizedKey": "dodge_charger_srt_hellcat_redeye_widebody",
