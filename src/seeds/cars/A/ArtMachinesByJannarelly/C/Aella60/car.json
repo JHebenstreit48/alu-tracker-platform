@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/ArtMachinesByJannarelly/aella60.webp",
   "class": "C",
+  "garageOrder": 93,
   "brand": "Art Machines by Jannarelly",
   "model": "Aella-60",
   "normalizedKey": "art_machines_by_jannarelly_aella_60",
