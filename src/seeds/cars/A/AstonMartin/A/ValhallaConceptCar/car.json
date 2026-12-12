@@ -2,7 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/AstonMartin/valhallaconceptcar.webp",
   "class": "A",
-  "garageOrder": 258,
+  "garageOrder": 256,
   "brand": "Aston Martin",
   "model": "Valhalla Concept Car",
   "normalizedKey": "aston_martin_valhalla_concept_car",
@@ -14,14 +14,37 @@
   "country": ["United Kingdom"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "A+",
+          "from": ["Class A Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "A+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
           "area": "Special Events",
-          "section": "Special Event",
-          "name": "Aston Martin Valhalla Concept Car (British Season Update)",
-          "start": "2020-08-29",
-          "end": "2020-09-18"
+          "pack": "A+",
+          "name": "Events with Class A support cars"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 38 (see Legend Store page: Credits dropdown)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Hunt",
+          "name": "Aston Martin Valhalla Concept Car Special Hunt (Ferrari Season Update)",
+          "start": "2026-12-03",
+          "end": "2026-12-18"
         }
       ]
     },
@@ -55,37 +78,14 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "A+",
-          "from": ["Class A Cup", "Deluxe Class Cup"]
-        },
-        {
-          "area": "Daily Events",
-          "section": "TLE",
-          "pack": "A+",
-          "name": "Club, Solo & Rank rewards"
-        },
-        {
           "area": "Special Events",
-          "pack": "A+",
-          "name": "Events with Class A support cars"
-        },
-        {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 38 (see Legend Store page: Credits dropdown)"
-        },
-        {
-          "area": "Special Events",
-          "section": "Special Hunt",
-          "name": "Aston Martin Valhalla Concept Car Special Hunt (Ferrari Season Update)",
-          "start": "2026-12-03",
-          "end": "2026-12-18"
+          "section": "Special Event",
+          "name": "Aston Martin Valhalla Concept Car (British Season Update)",
+          "start": "2020-08-29",
+          "end": "2020-09-18"
         }
       ]
     }

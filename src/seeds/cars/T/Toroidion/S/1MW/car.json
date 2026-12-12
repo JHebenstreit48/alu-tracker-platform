@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/T/Toroidion/1mw.webp",
   "class": "S",
+  "garageOrder": 324,
   "brand": "Toroidion",
   "model": "1MW",
   "normalizedKey": "toroidion_1mw",
@@ -12,6 +13,16 @@
   "stars": 6,
   "country": ["Finland"],
   "obtainableVia": [
+    {
+      "status": "removed",
+      "removedDate": "2022-03-03",
+      "reason": "Manufacturer bankruptcy (Toroidion Ltd.)",
+      "methods": [
+        {
+          "name": "Never returned in any events, card packs or in-app purchases after its Electric Season Special Event and Legend Pass. Still listed in the garage, but can't be obtained"
+        }
+      ]
+    },
     {
       "status": "original",
       "methods": [
@@ -41,16 +52,6 @@
           "area": "Shop",
           "section": "Limited Time Packs",
           "name": "Limited-time card packs and in-app purchases (Electric Season)"
-        }
-      ]
-    },
-    {
-      "status": "removed",
-      "removedDate": "2022-03-03",
-      "reason": "Manufacturer bankruptcy (Toroidion Ltd.)",
-      "methods": [
-        {
-          "name": "Never returned in any events, card packs or in-app purchases after its Electric Season Special Event and Legend Pass. Still listed in the garage, but can't be obtained"
         }
       ]
     }

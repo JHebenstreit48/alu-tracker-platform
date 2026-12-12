@@ -72,7 +72,7 @@
     "folder": "F/FormulaE/A/gen4"
   },
   {
-    "garageOrder": 226,
+    "garageOrder": 223,
     "name": "Aston Martin DBS GT Zagato",
     "normalizedKey": "aston_martin_dbs_gt_zagato",
     "folder": "A/AstonMartin/A/DBSGTZagato"
@@ -150,10 +150,22 @@
     "folder": "M/MercedesBenz/A/MercedesAmgOne"
   },
   {
-    "garageOrder": 251,
+    "garageOrder": 248,
     "name": "Chevrolet Corvette Grand Sport 4th of July Edition",
     "normalizedKey": "chevrolet_corvette_grand_sport_4th_of_july_edition",
     "folder": "C/Chevrolet/A/CorvetteGrandSport4thOfJulyEdition"
+  },
+  {
+    "garageOrder": 249,
+    "name": "Ford Shelby Super Snake",
+    "normalizedKey": "ford_shelby_super_snake",
+    "folder": "F/Ford/A/ShelbySuperSnake"
+  },
+  {
+    "garageOrder": 250,
+    "name": "FV Frangivento Asfanè",
+    "normalizedKey": "fv_frangivento_asfane",
+    "folder": "F/FVFrangivento/A/Asfane"
   },
   {
     "garageOrder": 251,
@@ -162,43 +174,61 @@
     "folder": "F/Ford/A/GtMkIVTMNTEdition"
   },
   {
-    "garageOrder": 253,
-    "name": "FV Frangivento Asfanè",
-    "normalizedKey": "fv_frangivento_asfane",
-    "folder": "F/FVFrangivento/A/Asfane"
-  },
-  {
-    "garageOrder": 254,
+    "garageOrder": 252,
     "name": "Toyota GT-One Road Version (TS020)",
     "normalizedKey": "toyota_gt_one_road_version_ts020",
     "folder": "T/Toyota/A/GTOneRoadVersionTS020"
   },
   {
-    "garageOrder": 257,
+    "garageOrder": 253,
+    "name": "Techrules AT96 Track Version",
+    "normalizedKey": "techrules_at96_track_version",
+    "folder": "T/Techrules/A/AT96TrackVersion"
+  },
+  {
+    "garageOrder": 254,
+    "name": "Noble M600 Speedster",
+    "normalizedKey": "noble_m600_speedster",
+    "folder": "N/Noble/A/M600Speedster"
+  },
+  {
+    "garageOrder": 255,
     "name": "Rimac Concept_One",
     "normalizedKey": "rimac_concept_one",
     "folder": "R/Rimac/A/ConceptOne"
   },
   {
-    "garageOrder": 258,
+    "garageOrder": 256,
     "name": "Aston Martin Valhalla Concept Car",
     "normalizedKey": "aston_martin_valhalla_concept_car",
     "folder": "A/AstonMartin/A/ValhallaConceptCar"
   },
   {
-    "garageOrder": 259,
+    "garageOrder": 257,
     "name": "Zenvo Aurora Agil",
     "normalizedKey": "zenvo_aurora_agil",
     "folder": "Z/Zenvo/A/AuroraAgil"
   },
   {
-    "garageOrder": 260,
+    "garageOrder": 258,
     "name": "Ferrari 849 Testarossa",
     "normalizedKey": "ferrari_849_testarossa",
     "folder": "F/Ferrari/A/849Testarossa"
   },
   {
-    "garageOrder": 266,
+    "garageOrder": 259,
+    "name": "Pagani Imola",
+    "normalizedKey": "pagani_imola",
+    "folder": "P/Pagani/A/Imola"
+  },
+  {
+    "garageOrder": 260,
+    "name": "Ford Team Fordzilla P1",
+    "normalizedKey": "ford_team_fordzilla_p1",
+    "folder": "F/Ford/A/TeamFordzillaP1"
+  },
+  {
+    "garageOrder": 264,
     "name": "Ferrari 499P Modificata",
     "normalizedKey": "ferrari_499p_modificata",
     "folder": "F/Ferrari/A/499PModificata"

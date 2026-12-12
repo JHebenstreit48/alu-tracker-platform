@@ -72,10 +72,64 @@
     "folder": "C/Citroën/C/DSSurvolt"
   },
   {
+    "garageOrder": 61,
+    "name": "Dodge Viper ACR",
+    "normalizedKey": "dodge_viper_acr",
+    "folder": "D/Dodge/C/ViperACR"
+  },
+  {
+    "garageOrder": 62,
+    "name": "Bolwell MK X Nagari 500",
+    "normalizedKey": "bolwell_mk_x_nagari_500",
+    "folder": "B/Bolwell/C/MKXNagari500"
+  },
+  {
+    "garageOrder": 63,
+    "name": "Ford Shelby GR-1",
+    "normalizedKey": "ford_shelby_gr_1",
+    "folder": "F/Ford/C/ShelbyGR1"
+  },
+  {
+    "garageOrder": 64,
+    "name": "Pininfarina H2 Speed",
+    "normalizedKey": "pininfarina_h2_speed",
+    "folder": "P/Pininfarina/C/H2Speed"
+  },
+  {
+    "garageOrder": 65,
+    "name": "TVR Sagaris",
+    "normalizedKey": "tvr_sagaris",
+    "folder": "T/TVR/C/Sagaris"
+  },
+  {
+    "garageOrder": 66,
+    "name": "Artega Scalo Superelletra",
+    "normalizedKey": "artega_scalo_superelletra",
+    "folder": "A/Artega/C/ScaloSuperelletra"
+  },
+  {
+    "garageOrder": 67,
+    "name": "Saleen S1",
+    "normalizedKey": "saleen_s1",
+    "folder": "S/Saleen/C/S1"
+  },
+  {
     "garageOrder": 68,
     "name": "Acura 2017 NSX",
     "normalizedKey": "acura_2017_nsx",
     "folder": "A/Acura/C/NSX2017"
+  },
+  {
+    "garageOrder": 69,
+    "name": "Maserati Alfieri",
+    "normalizedKey": "maserati_alfieri",
+    "folder": "M/Maserati/C/Alfieri"
+  },
+  {
+    "garageOrder": 70,
+    "name": "Porsche 911 50 Years Porsche Design",
+    "normalizedKey": "porsche_911_50_years_porsche_design",
+    "folder": "P/Porsche/C/91150YearsPorscheDesign"
   },
   {
     "garageOrder": 78,

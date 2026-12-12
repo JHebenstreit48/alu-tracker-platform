@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/K/Koenigsegg/jesko.webp",
   "class": "S",
+  "garageOrder": 327,
   "brand": "Koenigsegg",
   "model": "Jesko",
   "normalizedKey": "koenigsegg_jesko",
@@ -14,16 +15,16 @@
   "country": ["Sweden"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Drive Syndicate 1 (Summer Update - Jul 26 - Sep 2, 2019)"]
-    },
-    {
       "status": "obsolete",
       "methods": ["Clash Store"]
     },
     {
       "status": "inactive",
       "methods": ["Drive Syndicate", "Grand Prix (May 18 - Jun 5, 2020)", "Heatwave: Afterburn Special Event", "Heatwave: Afterburn Packs", "RAESR Aglaia Special Event (Support Car - May 19 - Jun 3, 2026)", "Limited-Time Token Packs", "Multi-Bundle (Real Money Shop)"]
+    },
+    {
+      "status": "original",
+      "methods": ["Drive Syndicate 1 (Summer Update - Jul 26 - Sep 2, 2019)"]
     }
   ],
   "addedDate": "18/06/2019",

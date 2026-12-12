@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/M/Mazzanti/evantramillecavalli.webp",
   "class": "S",
+  "garageOrder": 323,
   "brand": "Mazzanti",
   "model": "Evantra Millecavalli",
   "normalizedKey": "mazzanti_evantra_millecavalli",
@@ -12,6 +13,16 @@
   "stars": 6,
   "country": ["Italy"],
   "obtainableVia": [
+    {
+      "status": "removed",
+      "removedDate": "2023-07-24",
+      "reason": "Licensing issues",
+      "methods": [
+        {
+          "name": "Delisted from the garage for players who don't own it (Racing Through Fire & Hall of Flames Update) - blueprints and Epic Import Parts no longer in events or offers. Owners can star it up with existing blueprints, Class S Wild Cards or Ultimate Star-Up Cards, and max it out with existing Epic Import Parts or Epic Wild Cards"
+        }
+      ]
+    },
     {
       "status": "original",
       "methods": [
@@ -26,16 +37,6 @@
           "area": "Passes",
           "section": "Legend Pass",
           "name": "Italian Season (early access to its blueprints)"
-        }
-      ]
-    },
-    {
-      "status": "removed",
-      "removedDate": "2023-07-24",
-      "reason": "Licensing issues",
-      "methods": [
-        {
-          "name": "Delisted from the garage for players who don't own it (Racing Through Fire & Hall of Flames Update) - blueprints and Epic Import Parts no longer in events or offers. Owners can star it up with existing blueprints, Class S Wild Cards or Ultimate Star-Up Cards, and max it out with existing Epic Import Parts or Epic Wild Cards"
         }
       ]
     }

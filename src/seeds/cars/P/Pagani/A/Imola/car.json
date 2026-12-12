@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/P/Pagani/imola.webp",
   "class": "A",
+  "garageOrder": 259,
   "brand": "Pagani",
   "model": "Imola",
   "normalizedKey": "pagani_imola",
@@ -11,7 +12,6 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["Italy"],
-  "epics": 16,
   "obtainableVia": ["VIP Store", "Garage Level 54"],
   "added": "Italian Season",
   "addedWith": "Special Events",
@@ -21,6 +21,5 @@
   "blueprints3Star": 27,
   "blueprints4Star": 36,
   "blueprints5Star": 52,
-  "blueprints6Star": 59,
-  "Tags": "Europe"
+  "blueprints6Star": 59
 }

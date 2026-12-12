@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/F/Ford/shelbysupersnake.webp",
   "class": "A",
+  "garageOrder": 249,
   "brand": "Ford",
   "model": "Shelby Super Snake",
   "normalizedKey": "ford_shelby_super_snake",

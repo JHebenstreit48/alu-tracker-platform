@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/B/Bugatti/chironpursport.webp",
   "class": "S",
+  "garageOrder": 326,
   "brand": "Bugatti",
   "model": "Chiron Pur Sport",
   "normalizedKey": "bugatti_chiron_pur_sport",
@@ -13,16 +14,6 @@
   "country": ["France"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Bugatti Chiron Pur Sport (Asphalt Legends Unite Expansion Update, dates pending)"
-        }
-      ]
-    },
-    {
       "status": "inactive",
       "methods": [
         {
@@ -31,6 +22,16 @@
           "name": "Easter Eggstravaganza (Korean Spring Update - main car; 11 blueprints for finishing races, plus Easter Market: 2, 3 or 5 blueprints and an Epic Import Part each refresh)",
           "start": "2025-04-14",
           "end": "2025-04-28"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Chiron Pur Sport (Asphalt Legends Unite Expansion Update, dates pending)"
         }
       ]
     }

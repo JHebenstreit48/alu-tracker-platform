@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/F/Ford/teamfordzillap1.webp",
   "class": "A",
+  "garageOrder": 260,
   "brand": "Ford",
   "model": "Team Fordzilla P1",
   "normalizedKey": "ford_team_fordzilla_p1",
@@ -13,12 +14,24 @@
   "country": ["United States of America"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "A+",
+          "from": ["Class A Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "A+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
           "area": "Special Events",
-          "section": "Special Event",
-          "name": "Team Fordzilla P1 (Festive Sparks and Dragon Race Update)"
+          "pack": "A+",
+          "name": "Events with Class A support cars"
         }
       ]
     },
@@ -52,24 +65,12 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "A+",
-          "from": ["Class A Cup", "Deluxe Class Cup"]
-        },
-        {
-          "area": "Daily Events",
-          "section": "TLE",
-          "pack": "A+",
-          "name": "Club, Solo & Rank rewards"
-        },
-        {
           "area": "Special Events",
-          "pack": "A+",
-          "name": "Events with Class A support cars"
+          "section": "Special Event",
+          "name": "Team Fordzilla P1 (Festive Sparks and Dragon Race Update)"
         }
       ]
     }

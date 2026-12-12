@@ -2,7 +2,7 @@
   "id": 2,
   "image": "/images/cars/F/Ferrari/f80.webp",
   "class": "S",
-  "garageOrder": 312,
+  "garageOrder": 309,
   "brand": "Ferrari",
   "model": "F80",
   "normalizedKey": "ferrari_f80",
@@ -14,7 +14,7 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
           "area": "Special Events",

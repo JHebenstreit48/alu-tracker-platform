@@ -2,7 +2,7 @@
   "id": 2,
   "image": "/images/cars/F/Ferrari/849testarossa.webp",
   "class": "A",
-  "garageOrder": 260,
+  "garageOrder": 258,
   "brand": "Ferrari",
   "model": "849 Testarossa",
   "normalizedKey": "ferrari_849_testarossa",
