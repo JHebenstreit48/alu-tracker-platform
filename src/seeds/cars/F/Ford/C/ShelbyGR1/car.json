@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/F/Ford/shelbygr1.webp",
   "class": "C",
+  "garageOrder": 63,
   "brand": "Ford",
   "model": "Shelby GR-1",
   "normalizedKey": "ford_shelby_gr_1",
@@ -12,26 +13,6 @@
   "stars": 4,
   "country": ["United States of America"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Drive Syndicate",
-          "name": "Rimac Nevera (Godly Beasts Update - Charging Boar tier)"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Shop",
-          "section": "Card Packs",
-          "name": "Stars and Stripes pack (750)"
-        }
-      ]
-    },
     {
       "status": "current",
       "methods": [
@@ -52,6 +33,26 @@
           "section": "Legend Store",
           "currency": "Trade Coins",
           "name": "See Legend Store page: Trade Coins dropdown"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Stars and Stripes pack (750)"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Rimac Nevera (Godly Beasts Update - Charging Boar tier)"
         }
       ]
     }

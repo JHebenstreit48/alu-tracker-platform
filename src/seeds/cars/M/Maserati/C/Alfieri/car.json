@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/M/Maserati/alfieri.webp",
   "class": "C",
+  "garageOrder": 69,
   "brand": "Maserati",
   "model": "Alfieri",
   "normalizedKey": "maserati_alfieri",
@@ -13,12 +14,19 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Bugatti Chiron (Slipstream Update)"
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C",
+          "from": ["Class C Cup", "Open Class Cup"]
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 11 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -61,19 +69,12 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "C",
-          "from": ["Class C Cup", "Open Class Cup"]
-        },
-        {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 11 (see Legend Store page: Credits dropdown)"
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Chiron (Slipstream Update)"
         }
       ]
     }

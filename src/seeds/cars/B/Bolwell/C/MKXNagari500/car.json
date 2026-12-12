@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/B/Bolwell/mkxnagari500.webp",
   "class": "C",
+  "garageOrder": 62,
   "brand": "Bolwell",
   "model": "MK X Nagari 500",
   "normalizedKey": "bolwell_mk_x_nagari_500",
@@ -11,7 +12,6 @@
   "rarity": "Rare",
   "stars": 4,
   "country": ["Australia"],
-  "epics": 4,
   "obtainableVia": ["Garage Level 43", "Showroom"],
   "added": "New Breed Rivals",
   "addedWith": "Car Hunt/MP2",
@@ -19,6 +19,5 @@
   "blueprints1Star": 50,
   "blueprints2Star": 29,
   "blueprints3Star": 38,
-  "blueprints4Star": 48,
-  "Tags": "Super Car"
+  "blueprints4Star": 48
 }
