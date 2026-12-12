@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/AstonMartin/valkyrie.webp",
   "class": "S",
+  "garageOrder": 297,
   "brand": "Aston Martin",
   "model": "Valkyrie",
   "normalizedKey": "aston_martin_valkyrie",
@@ -13,14 +14,13 @@
   "country": ["United Kingdom"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Aston Martin Valkyrie (European Season Update)",
-          "start": "2021-07-02",
-          "end": "2021-07-30"
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 40 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -43,22 +43,23 @@
           "area": "Multiplayer",
           "section": "World League Card Packs",
           "name": "Platinum & Legend League Packs, World League and Season Series (Carnival Rush Update)"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
+        },
         {
           "area": "Multiplayer",
           "section": "Season Series",
           "name": "Season Series Card Packs (random, from Korean Spring Update)"
-        },
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
         {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 40 (see Legend Store page: Credits dropdown)"
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Aston Martin Valkyrie (European Season Update)",
+          "start": "2021-07-02",
+          "end": "2021-07-30"
         }
       ]
     }

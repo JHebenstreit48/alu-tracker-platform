@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/R/Rimac/concepts.webp",
   "class": "S",
+  "garageOrder": 301,
   "brand": "Rimac",
   "model": "Concept S",
   "normalizedKey": "rimac_concept_s",
@@ -11,7 +12,6 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["Croatia"],
-  "epics": 16,
   "obtainableVia": [
     {
       "status": "original",

@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/W/WMotors/fenyrsupersport.webp",
   "class": "S",
+  "garageOrder": 296,
   "brand": "W Motors",
   "model": "Fenyr SuperSport",
   "normalizedKey": "w_motors_fenyr_supersport",
@@ -11,16 +12,13 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["United Arab Emirates"],
-  "epics": 16,
   "obtainableVia": [],
   "added": "Soft Launch",
-  "addedWith": null,
   "addedDate": "26/02/2018",
   "blueprints1Star": 60,
   "blueprints2Star": 13,
   "blueprints3Star": 16,
   "blueprints4Star": 25,
   "blueprints5Star": 38,
-  "blueprints6Star": 48,
-  "Tags": "Asia; Hyper"
+  "blueprints6Star": 48
 }

@@ -180,6 +180,18 @@
     "folder": "D/Dodge/C/ChargerSRTHellcatRedeyeWidebody"
   },
   {
+    "garageOrder": 79,
+    "name": "Ferrari F40",
+    "normalizedKey": "ferrari_f40",
+    "folder": "F/Ferrari/C/F40"
+  },
+  {
+    "garageOrder": 80,
+    "name": "Porsche 911 GT3 R Rennsport",
+    "normalizedKey": "porsche_911_gt3_r_rennsport",
+    "folder": "P/Porsche/C/911GT3RRennsport"
+  },
+  {
     "garageOrder": 81,
     "name": "Praga Bohema",
     "normalizedKey": "praga_bohema",

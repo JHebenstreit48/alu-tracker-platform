@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/F/Ferrari/f40.webp",
   "class": "C",
+  "garageOrder": 79,
   "brand": "Ferrari",
   "model": "F40",
   "normalizedKey": "ferrari_f40",
@@ -20,6 +21,5 @@
   "blueprints2Star": 15,
   "blueprints3Star": 21,
   "blueprints4Star": 28,
-  "blueprints5Star": 35,
-  "Tags": "Europe"
+  "blueprints5Star": 35
 }

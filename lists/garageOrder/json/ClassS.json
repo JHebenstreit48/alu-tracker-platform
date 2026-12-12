@@ -36,6 +36,12 @@
     "folder": "T/Trion/S/Nemesis"
   },
   {
+    "garageOrder": 293,
+    "name": "Audi R18 e-tron quattro 2012",
+    "normalizedKey": "audi_r18_e_tron_quattro_2012",
+    "folder": "A/Audi/S/R18EtronQuattro2012"
+  },
+  {
     "garageOrder": 294,
     "name": "Vision 1789",
     "normalizedKey": "vision_1789",
@@ -43,15 +49,45 @@
   },
   {
     "garageOrder": 295,
-    "name": "Audi R18 e-tron quattro 2012",
-    "normalizedKey": "audi_r18_e_tron_quattro_2012",
-    "folder": "A/Audi/S/R18EtronQuattro2012"
+    "name": "Pininfarina Teorema",
+    "normalizedKey": "pininfarina_teorema",
+    "folder": "P/Pininfarina/S/Teorema"
   },
   {
-    "garageOrder": 301,
+    "garageOrder": 296,
+    "name": "W Motors Fenyr SuperSport",
+    "normalizedKey": "w_motors_fenyr_supersport",
+    "folder": "W/WMotors/S/FenyrSuperSport"
+  },
+  {
+    "garageOrder": 297,
+    "name": "Aston Martin Valkyrie",
+    "normalizedKey": "aston_martin_valkyrie",
+    "folder": "A/AstonMartin/S/Valkyrie"
+  },
+  {
+    "garageOrder": 298,
+    "name": "Mercedes-Benz C11",
+    "normalizedKey": "mercedes_benz_c11",
+    "folder": "M/MercedesBenz/S/C11"
+  },
+  {
+    "garageOrder": 299,
     "name": "Nilu27 Nilu",
     "normalizedKey": "nilu27_nilu",
     "folder": "N/Nilu27/S/Nilu"
+  },
+  {
+    "garageOrder": 300,
+    "name": "Zenvo TS1 GT Anniversary Edition",
+    "normalizedKey": "zenvo_ts1_gt_anniversary_edition",
+    "folder": "Z/Zenvo/S/ts1GtAnniversaryEdition"
+  },
+  {
+    "garageOrder": 301,
+    "name": "Rimac Concept S",
+    "normalizedKey": "rimac_concept_s",
+    "folder": "R/Rimac/S/ConceptS"
   },
   {
     "garageOrder": 307,
