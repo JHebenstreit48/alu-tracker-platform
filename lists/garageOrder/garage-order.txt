@@ -1,11 +1,11 @@
-GARAGE ORDER — generated 12/12/2026, 3:26:13 PM
-Cars in database: 364 · with garageOrder: 241 · without: 123
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 123
+GARAGE ORDER — generated 12/12/2026, 3:59:36 PM
+Cars in database: 364 · with garageOrder: 247 · without: 117
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 117
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 241 · 🔄 need a new number: 0 · ☐ still to add: 123
+✅ correct: 247 · 🔄 need a new number: 0 · ☐ still to add: 117
   Class D: ✅ 48 · 🔄 0 · ☐ 0
-  Class C: ✅ 41 · 🔄 0 · ☐ 24
+  Class C: ✅ 47 · 🔄 0 · ☐ 18
   Class B: ✅ 29 · 🔄 0 · ☐ 54
   Class A: ✅ 45 · 🔄 0 · ☐ 30
   Class S: ✅ 78 · 🔄 0 · ☐ 15
@@ -100,9 +100,15 @@ Problems in correctGarageOrder.ts: none
   79  C  Ferrari F40
   80  C  Porsche 911 GT3 R Rennsport
   81  C  Praga Bohema
+  82  C  Renault R.S. 01
+  83  C  Mercedes-Benz CLK-GTR
   84  C  Acura NSX GT3 Evo
+  85  C  Lexus LFA Nürburgring Package
   86  C  Audi R8 Coupé V10 Performance Quattro
+  87  C  Vencer Sarthe
+  88  C  Maserati MC12
   89  C  Bentley Mulliner Bacalar
+  90  C  De Tomaso P900
   96  C  Brabham BT62
  101  C  Ferrari Amalfi
  109  C  Mitsubishi Lancer Evolution X Tekken Edition
@@ -262,7 +268,7 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-82-83, 85, 87-88, 90-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 151-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 271-279, 286-292
+91-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 151-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 271-279, 286-292
 
 ── Out of range (not 1–364) ──
 none
@@ -270,7 +276,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (123) ──
+── Without garageOrder (117) ──
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
   B  Arash AF10  [arash_af10]
@@ -292,7 +298,6 @@ none
   S  Bugatti Veyron 16.4 Grand Sport Vitesse  [bugatti_veyron_164_grand_sport_vitesse]
   B  Cadillac Cien Concept  [cadillac_cien_concept]
   C  Chevrolet Corvette Stingray  [chevrolet_corvette_stingray]
-  C  De Tomaso P900  [de_tomaso_p900]
   A  Dodge Viper GTS  [dodge_viper_gts]
   B  Drako GTE  [drako_gte]
   B  Exotic Rides W70  [exotic_rides_w70]
@@ -346,9 +351,7 @@ none
   A  LEGO Technic Ferrari FXXK  [lego_technic_ferrari_fxxk]
   B  LEGO Technic Lamborghini Revuelto  [lego_technic_lamborghini_revuelto]
   A  Lexus Electrified Sport Concept  [lexus_electrified_sport_concept]
-  C  Lexus LFA Nürburgring Package  [lexus_lfa_nurburgring_package]
   B  Lotus Evija  [lotus_evija]
-  C  Maserati MC12  [maserati_mc12]
   B  Maserati MC20  [maserati_mc20]
   C  Maserati MC20 GT2  [maserati_mc20_gt2]
   A  McLaren 570S Spider  [mclaren_570s_spider]
@@ -362,7 +365,6 @@ none
   A  McLaren Sabre  [mclaren_sabre]
   S  McLaren Senna  [mclaren_senna]
   C  Mercedes-Benz C 63 AMG DTM  [mercedes_benz_c_63_amg_dtm]
-  C  Mercedes-Benz CLK-GTR  [mercedes_benz_clk_gtr]
   A  Nio EP9  [nio_ep9]
   S  Nissan GT-R Neon Edition  [nissan_gt_r_neon_edition]
   A  Nissan GT-R Nismo  [nissan_gt_r_nismo]
@@ -387,10 +389,8 @@ none
   B  Porsche Carrera GT  [porsche_carrera_gt]
   C  Porsche Panamera Turbo S  [porsche_panamera_turbo_s]
   S  Raesr Tachyon Speed  [raesr_tachyon_speed]
-  C  Renault R.S. 01  [renault_rs_01]
   B  SIN R1 550  [sin_r1_550]
   S  Spania GTA 2015 GTA Spano  [spania_gta_2015_gta_spano]
   A  Vanda Electrics Dendrobium  [vanda_electrics_dendrobium]
-  C  Vencer Sarthe  [vencer_sarthe]
   S  W Motors Lykan HyperSport  [w_motors_lykan_hypersport]
   B  Zenvo TSR-S  [zenvo_tsr_s]

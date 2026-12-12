@@ -198,10 +198,28 @@
     "folder": "P/Praga/C/Bohema"
   },
   {
+    "garageOrder": 82,
+    "name": "Renault R.S. 01",
+    "normalizedKey": "renault_rs_01",
+    "folder": "R/Renault/C/RS01"
+  },
+  {
+    "garageOrder": 83,
+    "name": "Mercedes-Benz CLK-GTR",
+    "normalizedKey": "mercedes_benz_clk_gtr",
+    "folder": "M/MercedesBenz/C/ClkGtr"
+  },
+  {
     "garageOrder": 84,
     "name": "Acura NSX GT3 Evo",
     "normalizedKey": "acura_nsx_gt3_evo",
     "folder": "A/Acura/C/NSXGT3Evo"
+  },
+  {
+    "garageOrder": 85,
+    "name": "Lexus LFA Nürburgring Package",
+    "normalizedKey": "lexus_lfa_nurburgring_package",
+    "folder": "L/Lexus/C/LFANurburgringPackage"
   },
   {
     "garageOrder": 86,
@@ -210,10 +228,28 @@
     "folder": "A/Audi/C/R8CoupeV10PerformanceQuattro"
   },
   {
+    "garageOrder": 87,
+    "name": "Vencer Sarthe",
+    "normalizedKey": "vencer_sarthe",
+    "folder": "V/Vencer/C/Sarthe"
+  },
+  {
+    "garageOrder": 88,
+    "name": "Maserati MC12",
+    "normalizedKey": "maserati_mc12",
+    "folder": "M/Maserati/C/MC12"
+  },
+  {
     "garageOrder": 89,
     "name": "Bentley Mulliner Bacalar",
     "normalizedKey": "bentley_mulliner_bacalar",
     "folder": "B/Bentley/C/MullinerBacalar"
+  },
+  {
+    "garageOrder": 90,
+    "name": "De Tomaso P900",
+    "normalizedKey": "de_tomaso_p900",
+    "folder": "D/DeTomaso/C/P900"
   },
   {
     "garageOrder": 96,

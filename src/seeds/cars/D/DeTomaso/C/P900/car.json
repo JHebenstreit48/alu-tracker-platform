@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/D/DeTomaso/p900.webp",
   "class": "C",
+  "garageOrder": 90,
   "brand": "De Tomaso",
   "model": "P900",
   "normalizedKey": "de_tomaso_p900",
@@ -13,14 +14,13 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
           "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "West to East & Eurobloom Update (Start May 15 - 23, Riot May 23 - 27)",
-          "start": "2024-05-15",
-          "end": "2024-05-27"
+          "section": "Cups",
+          "pack": "C+",
+          "from": ["Class C Cup", "Deluxe Class Cup"]
         }
       ]
     },
@@ -42,13 +42,14 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
           "area": "Daily Events",
-          "section": "Cups",
-          "pack": "C+",
-          "from": ["Class C Cup", "Deluxe Class Cup"]
+          "section": "Car Hunt",
+          "name": "West to East & Eurobloom Update (Start May 15 - 23, Riot May 23 - 27)",
+          "start": "2024-05-15",
+          "end": "2024-05-27"
         }
       ]
     }
