@@ -18,8 +18,8 @@
     "seed:normalize": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/Cars/seedNormalize.ts",
     "seed:normalize:apply": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/Cars/seedNormalize.ts --apply",
 
-    "check:main-stats": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkMainStats.ts",
-    "check:obtainable": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkObtainableVia.ts",
+    "check:main-stats": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/mainStats/checkMainStats.ts",
+    "check:obtainable": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/obtainableVia/checkObtainableVia.ts",
     "check:sources": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkSources.ts",
     "check:blueprints": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkBlueprints.ts",
     "check:added-date": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkAddedDate.ts",
@@ -29,6 +29,8 @@
     "list:cars": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/listCars.ts",
     "list:carNames": "ts-node -r tsconfig-paths/register src/scripts/listCarNames.ts",
     "list:garage-order": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/garageOrder/listGarageOrder.ts",
+    "list:obtainable": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/obtainableVia/listObtainableVia.ts",
+    "list:main-stats": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/mainStats/listMainStats.ts",
 
     "format:car-json": "ts-node -r tsconfig-paths/register src/scripts/maintenance/expandCarJson.ts",
     "format:brands": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/Brands/formatBrandFiles.ts",

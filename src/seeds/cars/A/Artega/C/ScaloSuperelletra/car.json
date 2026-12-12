@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/Artega/scalosuperelletra.webp",
   "class": "C",
+  "garageOrder": 66,
   "brand": "Artega",
   "model": "Scalo Superelletra",
   "normalizedKey": "artega_scalo_superelletra",
@@ -12,26 +13,6 @@
   "stars": 4,
   "country": ["Germany"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "Tune It Up Update"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "Reruns (dates pending)"
-        }
-      ]
-    },
     {
       "status": "current",
       "methods": [
@@ -46,6 +27,26 @@
           "section": "Legend Store",
           "currency": "Credits",
           "name": "From Garage Level 7 (see Legend Store page: Credits dropdown)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Reruns (dates pending)"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Tune It Up Update"
         }
       ]
     }

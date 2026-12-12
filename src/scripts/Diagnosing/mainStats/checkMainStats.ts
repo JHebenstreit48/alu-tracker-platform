@@ -5,7 +5,7 @@ import { NOT_ON_MEI } from '@/scripts/maintenance/removeMei/notOnMei';
 // Usage: npm run check:main-stats                       (one line per car)
 //        npm run check:main-stats -- --details            (every field listed)
 //        npm run check:main-stats -- --keys=key1,key2     (only these cars; add --details if wanted)
-const SEEDS_DIR = path.resolve(__dirname, '../../seeds/cars');
+const SEEDS_DIR = path.resolve(__dirname, '../../../seeds/cars');
 const DETAILS = process.argv.includes('--details');
 const KEYS_ARG = process.argv.find((a) => a.startsWith('--keys='));
 const ONLY_KEYS = KEYS_ARG ? new Set(KEYS_ARG.slice(7).split(',').map((k) => k.trim()).filter(Boolean)) : null;
