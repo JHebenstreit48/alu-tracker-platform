@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/Ares/s1.webp",
   "class": "C",
+  "garageOrder": 99,
   "brand": "Ares",
   "model": "S1",
   "normalizedKey": "ares_s1",
@@ -14,17 +15,13 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Ares S1 Grand Prix (Winterfest Update - key, Dec 2022)"
-        },
-        {
           "area": "Shop",
-          "section": "Limited Time Packs",
-          "name": "Limited-time offers during its Grand Prix (blueprints)"
+          "section": "Legend Store",
+          "currency": "Trade Coins",
+          "name": "Unlocks in the Legend Store at Garage Level 40 (not a Garage Level reward car; level to confirm) - 1,000 Trade Coins per blueprint (see Legend Store page: Trade Coins dropdown)"
         }
       ]
     },
@@ -49,13 +46,17 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Ares S1 Grand Prix (Winterfest Update - key, Dec 2022)"
+        },
+        {
           "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Trade Coins",
-          "name": "Unlocks in the Legend Store at Garage Level 40 (not a Garage Level reward car; level to confirm) - 1,000 Trade Coins per blueprint (see Legend Store page: Trade Coins dropdown)"
+          "section": "Limited Time Packs",
+          "name": "Limited-time offers during its Grand Prix (blueprints)"
         }
       ]
     }

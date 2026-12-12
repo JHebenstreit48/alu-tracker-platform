@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/C/Chevrolet/corvettestingray.webp",
   "class": "C",
+  "garageOrder": 95,
   "brand": "Chevrolet",
   "model": "Corvette Stingray",
   "normalizedKey": "chevrolet_corvette_stingray",

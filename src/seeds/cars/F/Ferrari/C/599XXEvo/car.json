@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/F/Ferrari/599xxevo.webp",
   "class": "C",
+  "garageOrder": 98,
   "brand": "Ferrari",
   "model": "599XX Evo",
   "normalizedKey": "ferrari_599xx_evo",

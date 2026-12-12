@@ -252,10 +252,64 @@
     "folder": "D/DeTomaso/C/P900"
   },
   {
+    "garageOrder": 91,
+    "name": "Lamborghini Miura Concept",
+    "normalizedKey": "lamborghini_miura_concept",
+    "folder": "L/Lamborghini/C/MiuraConcept"
+  },
+  {
+    "garageOrder": 92,
+    "name": "Porsche 718 Cayman GT4 Clubsport",
+    "normalizedKey": "porsche_718_cayman_gt4_clubsport",
+    "folder": "P/Porsche/C/718CaymanGT4Clubsport"
+  },
+  {
+    "garageOrder": 93,
+    "name": "Art Machines by Jannarelly Aella-60",
+    "normalizedKey": "art_machines_by_jannarelly_aella_60",
+    "folder": "A/ArtMachinesByJannarelly/C/Aella60"
+  },
+  {
+    "garageOrder": 94,
+    "name": "Mercedes-Benz C 63 AMG DTM",
+    "normalizedKey": "mercedes_benz_c_63_amg_dtm",
+    "folder": "M/MercedesBenz/C/C63AMGDTM"
+  },
+  {
+    "garageOrder": 95,
+    "name": "Chevrolet Corvette Stingray",
+    "normalizedKey": "chevrolet_corvette_stingray",
+    "folder": "C/Chevrolet/C/CorvetteStingray"
+  },
+  {
     "garageOrder": 96,
     "name": "Brabham BT62",
     "normalizedKey": "brabham_bt62",
     "folder": "B/Brabham/C/BT62"
+  },
+  {
+    "garageOrder": 97,
+    "name": "Maserati MC20 GT2",
+    "normalizedKey": "maserati_mc20_gt2",
+    "folder": "M/Maserati/C/MC20GT2"
+  },
+  {
+    "garageOrder": 98,
+    "name": "Ferrari 599XX Evo",
+    "normalizedKey": "ferrari_599xx_evo",
+    "folder": "F/Ferrari/C/599XXEvo"
+  },
+  {
+    "garageOrder": 99,
+    "name": "Ares S1",
+    "normalizedKey": "ares_s1",
+    "folder": "A/Ares/C/S1"
+  },
+  {
+    "garageOrder": 100,
+    "name": "Lamborghini Diablo GT",
+    "normalizedKey": "lamborghini_diablo_gt",
+    "folder": "L/Lamborghini/C/DiabloGT"
   },
   {
     "garageOrder": 101,

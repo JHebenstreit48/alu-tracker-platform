@@ -1,11 +1,11 @@
-GARAGE ORDER — generated 12/12/2026, 3:59:36 PM
-Cars in database: 364 · with garageOrder: 247 · without: 117
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 117
+GARAGE ORDER — generated 12/12/2026, 4:30:39 PM
+Cars in database: 364 · with garageOrder: 256 · without: 108
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 108
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 247 · 🔄 need a new number: 0 · ☐ still to add: 117
+✅ correct: 256 · 🔄 need a new number: 0 · ☐ still to add: 108
   Class D: ✅ 48 · 🔄 0 · ☐ 0
-  Class C: ✅ 47 · 🔄 0 · ☐ 18
+  Class C: ✅ 56 · 🔄 0 · ☐ 9
   Class B: ✅ 29 · 🔄 0 · ☐ 54
   Class A: ✅ 45 · 🔄 0 · ☐ 30
   Class S: ✅ 78 · 🔄 0 · ☐ 15
@@ -109,7 +109,16 @@ Problems in correctGarageOrder.ts: none
   88  C  Maserati MC12
   89  C  Bentley Mulliner Bacalar
   90  C  De Tomaso P900
+  91  C  Lamborghini Miura Concept
+  92  C  Porsche 718 Cayman GT4 Clubsport
+  93  C  Art Machines by Jannarelly Aella-60
+  94  C  Mercedes-Benz C 63 AMG DTM
+  95  C  Chevrolet Corvette Stingray
   96  C  Brabham BT62
+  97  C  Maserati MC20 GT2
+  98  C  Ferrari 599XX Evo
+  99  C  Ares S1
+ 100  C  Lamborghini Diablo GT
  101  C  Ferrari Amalfi
  109  C  Mitsubishi Lancer Evolution X Tekken Edition
  110  C  Mercedes-Benz AMG GT Black Series
@@ -268,7 +277,7 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-91-95, 97-100, 102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 151-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 271-279, 286-292
+102-108, 111-112, 114-120, 122-128, 130-131, 134-147, 151-159, 173-183, 185-188, 197-205, 218-222, 224-229, 242-247, 261-263, 271-279, 286-292
 
 ── Out of range (not 1–364) ──
 none
@@ -276,13 +285,11 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (117) ──
+── Without garageOrder (108) ──
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
   B  Arash AF10  [arash_af10]
-  C  Ares S1  [ares_s1]
   C  Arrinera Hussarya 33  [arrinera_hussarya_33]
-  C  Art Machines by Jannarelly Aella-60  [art_machines_by_jannarelly_aella_60]
   B  Aston Martin DB11  [aston_martin_db11]
   B  Aston Martin DB12  [aston_martin_db12]
   C  Aston Martin DBS 770 Ultimate  [aston_martin_dbs_770_ultimate]
@@ -297,7 +304,6 @@ none
   C  Bugatti EB110  [bugatti_eb110]
   S  Bugatti Veyron 16.4 Grand Sport Vitesse  [bugatti_veyron_164_grand_sport_vitesse]
   B  Cadillac Cien Concept  [cadillac_cien_concept]
-  C  Chevrolet Corvette Stingray  [chevrolet_corvette_stingray]
   A  Dodge Viper GTS  [dodge_viper_gts]
   B  Drako GTE  [drako_gte]
   B  Exotic Rides W70  [exotic_rides_w70]
@@ -305,7 +311,6 @@ none
   C  Ferrari 296 GTB  [ferrari_296_gtb]
   B  Ferrari 488 Challenge Evo  [ferrari_488_challenge_evo]
   B  Ferrari 488 GTB  [ferrari_488_gtb]
-  C  Ferrari 599XX Evo  [ferrari_599xx_evo]
   C  Ferrari Daytona SP3  [ferrari_daytona_sp3]
   B  Ferrari Enzo Ferrari  [ferrari_enzo_ferrari]
   B  Ferrari F12 Berlinetta  [ferrari_f12_berlinetta]
@@ -337,10 +342,8 @@ none
   A  Lamborghini Aventador SVJ Roadster  [lamborghini_aventador_svj_roadster]
   S  Lamborghini Centenario  [lamborghini_centenario]
   A  Lamborghini Countach LPI 800-4  [lamborghini_countach_lpi_800_4]
-  C  Lamborghini Diablo GT  [lamborghini_diablo_gt]
   C  Lamborghini Gallardo LP 560-4  [lamborghini_gallardo_lp_560_4]
   B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
-  C  Lamborghini Miura Concept  [lamborghini_miura_concept]
   B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
   A  Lamborghini SC20  [lamborghini_sc20]
   B  Lamborghini Sesto Elemento  [lamborghini_sesto_elemento]
@@ -353,7 +356,6 @@ none
   A  Lexus Electrified Sport Concept  [lexus_electrified_sport_concept]
   B  Lotus Evija  [lotus_evija]
   B  Maserati MC20  [maserati_mc20]
-  C  Maserati MC20 GT2  [maserati_mc20_gt2]
   A  McLaren 570S Spider  [mclaren_570s_spider]
   B  McLaren 750S Coupé  [mclaren_750s_coupe]
   B  McLaren 765LT  [mclaren_765lt]
@@ -364,7 +366,6 @@ none
   A  McLaren P1  [mclaren_p1]
   A  McLaren Sabre  [mclaren_sabre]
   S  McLaren Senna  [mclaren_senna]
-  C  Mercedes-Benz C 63 AMG DTM  [mercedes_benz_c_63_amg_dtm]
   A  Nio EP9  [nio_ep9]
   S  Nissan GT-R Neon Edition  [nissan_gt_r_neon_edition]
   A  Nissan GT-R Nismo  [nissan_gt_r_nismo]
@@ -376,7 +377,6 @@ none
   A  Pagani Zonda R  [pagani_zonda_r]
   A  Peugeot 9X8  [peugeot_9x8]
   A  Peugeot Onyx  [peugeot_onyx]
-  C  Porsche 718 Cayman GT4 Clubsport  [porsche_718_cayman_gt4_clubsport]
   B  Porsche 718 Cayman Pac-Man Edition  [porsche_718_cayman_pac_man_edition]
   B  Porsche 911 GT1 Evolution  [porsche_911_gt1_evolution]
   B  Porsche 911 GT3 RS  [porsche_911_gt3_rs]

@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/P/Porsche/718caymangt4clubsport.webp",
   "class": "C",
+  "garageOrder": 92,
   "brand": "Porsche",
   "model": "718 Cayman GT4 Clubsport",
   "normalizedKey": "porsche_718_cayman_gt4_clubsport",
@@ -12,7 +13,6 @@
   "stars": 5,
   "keyCar": true,
   "country": ["Germany"],
-  "epics": 8,
   "obtainableVia": ["Key Hunt", "Grand Prix"],
   "added": "Porsche Season",
   "addedWith": "Grand Prix",
@@ -21,6 +21,5 @@
   "blueprints2Star": 25,
   "blueprints3Star": 32,
   "blueprints4Star": 36,
-  "blueprints5Star": 40,
-  "Tags": "Europe"
+  "blueprints5Star": 40
 }
