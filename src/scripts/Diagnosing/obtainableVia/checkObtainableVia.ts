@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 
-const SEEDS_DIR = path.resolve(__dirname, '../../seeds/cars');
+const SEEDS_DIR = path.resolve(__dirname, '../../../seeds/cars');
 
 type Bucket = 'missing' | 'oldFormat' | 'partial' | 'newFormat';
 

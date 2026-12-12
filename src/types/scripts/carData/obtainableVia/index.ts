@@ -1,0 +1,1 @@
+export * from '@/types/scripts/carData/obtainableVia/obtainableVia';

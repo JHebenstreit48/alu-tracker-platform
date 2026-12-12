@@ -1,0 +1,772 @@
+OBTAINABLE VIA REPORT
+Current update: December 2026
+Generated: 12/11/2026, 9:16:43 PM
+
+ALL CARS
+  Total:       364
+  New format:  203
+  Partial:     47
+  Old format:  76
+  Missing:     39
+
+STATUS KEY
+[NEW FORMAT]  Uses the new grouped structure. This does not mean acquisition research is complete.
+[PARTIAL]     Uses the grouped structure, but some methods are still plain strings.
+[OLD FORMAT]  Still uses the previous structure.
+[MISSING]     No obtainableVia information is present.
+
+NOTES
+Cars are alphabetized by brand and model.
+The main list excludes cars introduced in the current update.
+The newest update section identifies cars by their update of introduction,
+not by when their acquisition events become available.
+
+MAIN LIST
+  Total:       356
+  New format:  197
+  Partial:     47
+  Old format:  76
+  Missing:     36
+
+MAIN LIST CARS (ALPHABETICAL)
+
+[NEW FORMAT] [C] Acura 2017 NSX
+
+[NEW FORMAT] [C] Acura NSX GT3 Evo
+
+[NEW FORMAT] [S] Ajlani Drakuma
+
+[NEW FORMAT] [D] Alfa Romeo Giulia GTAm
+
+[PARTIAL] [B] Apex AP-0
+
+[PARTIAL] [B] Apollo Evo
+
+[NEW FORMAT] [B] Apollo IE
+
+[OLD FORMAT] [B] Apollo N
+
+[NEW FORMAT] [B] Arash AF10
+
+[NEW FORMAT] [B] Arash AF8 Falcon Edition
+
+[NEW FORMAT] [S] Arash Imperium
+
+[NEW FORMAT] [B] Ares Panther
+
+[NEW FORMAT] [C] Ares S1
+
+[NEW FORMAT] [C] Arrinera Hussarya 33
+
+[PARTIAL] [C] Art Machines by Jannarelly Aella-60
+
+[NEW FORMAT] [C] Artega Scalo Superelletra
+
+[NEW FORMAT] [S] Aspark Owl
+
+[NEW FORMAT] [B] Aston Martin DB11
+
+[NEW FORMAT] [B] Aston Martin DB12
+
+[OLD FORMAT] [C] Aston Martin DBS 770 Ultimate
+
+[NEW FORMAT] [A] Aston Martin DBS GT Zagato
+
+[NEW FORMAT] [B] Aston Martin DBS Superleggera
+
+[PARTIAL] [B] Aston Martin One-77
+
+[OLD FORMAT] [C] Aston Martin V12 Speedster
+
+[NEW FORMAT] [A] Aston Martin Valhalla Concept Car
+
+[NEW FORMAT] [S] Aston Martin Valkyrie
+
+[NEW FORMAT] [S] Aston Martin Valkyrie AMR Pro
+
+[OLD FORMAT] [B] Aston Martin Valour
+
+[PARTIAL] [B] Aston Martin Vantage GT12
+
+[NEW FORMAT] [D] Aston Martin Vantage V12 2022
+
+[NEW FORMAT] [A] Aston Martin Victor
+
+[NEW FORMAT] [A] Aston Martin Vulcan
+
+[OLD FORMAT] [C] ATS Automobili Corsa RRTurbo
+
+[OLD FORMAT] [S] ATS Automobili GT
+
+[NEW FORMAT] [S] Audi R18 e-tron quattro 2012
+
+[NEW FORMAT] [C] Audi R8 Coupé V10 Performance Quattro
+
+[NEW FORMAT] [S] Audi R8 LMP1 2000
+
+[NEW FORMAT] [A] Automobili Pininfarina B95
+
+[OLD FORMAT] [S] Automobili Pininfarina Battista
+
+[NEW FORMAT] [A] Automobili Pininfarina Battista Edizione Nino Farina
+
+[NEW FORMAT] [A] Bentley Batur
+
+[NEW FORMAT] [A] Bentley Continental GT Speed
+
+[NEW FORMAT] [D] Bentley Continental GT3
+
+[NEW FORMAT] [C] Bentley Mulliner Bacalar
+
+[NEW FORMAT] [A] Bentley Speed 8
+
+[PARTIAL] [C] BMW 3.0 CSL Hommage
+
+[OLD FORMAT] [D] BMW i8 Roadster
+
+[NEW FORMAT] [B] BMW M Hybrid V8
+
+[NEW FORMAT] [B] BMW M4 GT3
+
+[NEW FORMAT] [D] BMW M4 GT4 Evo
+
+[NEW FORMAT] [C] BMW M4 GTS
+
+[NEW FORMAT] [D] BMW Z4 LCI E89
+
+[OLD FORMAT] [C] Bolwell MK X Nagari 500
+
+[NEW FORMAT] [C] Brabham BT62
+
+[NEW FORMAT] [S] Bugatti Bolide
+
+[NEW FORMAT] [S] Bugatti Centodieci
+
+[OLD FORMAT] [S] Bugatti Chiron
+
+[NEW FORMAT] [S] Bugatti Chiron Pur Sport
+
+[NEW FORMAT] [S] Bugatti Chiron Super Sport 300+
+
+[NEW FORMAT] [S] Bugatti Divo
+
+[NEW FORMAT] [C] Bugatti EB110
+
+[NEW FORMAT] [S] Bugatti La Voiture Noire
+
+[OLD FORMAT] [S] Bugatti Mistral
+
+[NEW FORMAT] [S] Bugatti Tourbillon
+
+[NEW FORMAT] [S] Bugatti Veyron 16.4 Grand Sport Vitesse
+
+[OLD FORMAT] [S] BXR Bailey Blade GT1
+
+[PARTIAL] [B] Cadillac Cien Concept
+
+[NEW FORMAT] [D] Chevrolet Camaro LT
+
+[NEW FORMAT] [C] Chevrolet Camaro ZL1 50th Edition
+
+[PARTIAL] [D] Chevrolet Corvette C7.R
+
+[NEW FORMAT] [B] Chevrolet Corvette Grand Sport
+
+[NEW FORMAT] [A] Chevrolet Corvette Grand Sport 4th of July Edition
+
+[NEW FORMAT] [C] Chevrolet Corvette Stingray
+
+[NEW FORMAT] [A] Chevrolet Corvette ZR1
+
+[NEW FORMAT] [S] Chrysler ME 412
+
+[NEW FORMAT] [C] Citroën DS Survolt
+
+[NEW FORMAT] [A] Citroën GT by Citroën
+
+[NEW FORMAT] [S] Czinger 21C
+
+[MISSING] [A] De Tomaso P72
+
+[NEW FORMAT] [C] De Tomaso P900
+
+[NEW FORMAT] [S] Deus Vayanne
+
+[NEW FORMAT] [S] Devel Sixteen
+
+[NEW FORMAT] [D] Dodge Challenger 392 Hemi Scat Pack
+
+[NEW FORMAT] [C] Dodge Challenger SRT8
+
+[NEW FORMAT] [C] Dodge Charger SRT® Hellcat Redeye Widebody
+
+[OLD FORMAT] [C] Dodge Viper ACR
+
+[OLD FORMAT] [A] Dodge Viper GTS
+
+[NEW FORMAT] [C] Donkervoort D8 GTO Individual Series
+
+[PARTIAL] [B] Drako GTE
+
+[NEW FORMAT] [D] DS Automobiles DS E-Tense
+
+[PARTIAL] [D] DS Automobiles DS E-Tense Performance
+
+[NEW FORMAT] [B] Exotic Rides W70
+
+[NEW FORMAT] [S] Faraday Future FFZERO1
+
+[NEW FORMAT] [S] Ferrante Design Elytron
+
+[NEW FORMAT] [B] Ferrari 12 Cilindri
+
+[NEW FORMAT] [B] Ferrari 296 GT3 Evo
+
+[NEW FORMAT] [C] Ferrari 296 GTB
+
+[MISSING] [B] Ferrari 488 Challenge Evo
+
+[OLD FORMAT] [B] Ferrari 488 GTB
+
+[NEW FORMAT] [A] Ferrari 499P Modificata
+
+[PARTIAL] [C] Ferrari 599XX Evo
+
+[OLD FORMAT] [A] Ferrari 812 Superfast
+
+[NEW FORMAT] [A] Ferrari 849 Testarossa
+
+[MISSING] [C] Ferrari Daytona SP3
+
+[OLD FORMAT] [B] Ferrari Enzo Ferrari
+
+[NEW FORMAT] [B] Ferrari F12 Berlinetta
+
+[OLD FORMAT] [B] Ferrari F12tdf
+
+[OLD FORMAT] [C] Ferrari F40
+
+[PARTIAL] [B] Ferrari F50
+
+[OLD FORMAT] [A] Ferrari F8 Tributo
+
+[NEW FORMAT] [S] Ferrari F80
+
+[PARTIAL] [S] Ferrari FXX K
+
+[OLD FORMAT] [A] Ferrari J50
+
+[PARTIAL] [A] Ferrari LaFerrari
+
+[NEW FORMAT] [A] Ferrari LaFerrari Aperta
+
+[NEW FORMAT] [C] Ferrari Monza SP1
+
+[NEW FORMAT] [B] Ferrari Roma
+
+[NEW FORMAT] [S] Ferrari SF90 Stradale
+
+[NEW FORMAT] [A] Ferrari SF90 XX Stradale
+
+[NEW FORMAT] [B] Ford GT
+
+[MISSING] [A] Ford GT Frankie Edition
+
+[OLD FORMAT] [B] Ford GT MK II
+
+[MISSING] [B] Ford GT MK IV
+
+[NEW FORMAT] [D] Ford Mustang Mach-E1400
+
+[MISSING] [B] Ford Mustang RTR Spec 5 10th Anniversary
+
+[MISSING] [S] Ford Mustang RTR Spec 5-FD
+
+[NEW FORMAT] [C] Ford Shelby GR-1
+
+[OLD FORMAT] [D] Ford Shelby GT350R
+
+[MISSING] [A] Ford Shelby Super Snake
+
+[NEW FORMAT] [A] Ford Team Fordzilla P1
+
+[NEW FORMAT] [C] Formula E Gen 2 Asphalt Edition
+
+[MISSING] [B] Formula E Gen 3 Evo Championship Edition
+
+[NEW FORMAT] [A] Formula E Gen 4
+
+[NEW FORMAT] [A] FV Frangivento Asfanè
+
+[OLD FORMAT] [B] FV Frangivento GT65
+
+[MISSING] [S] FV Frangivento Sorpasso GT3
+
+[OLD FORMAT] [A] Genty Akylone
+
+[NEW FORMAT] [B] Ginetta Akula
+
+[NEW FORMAT] [D] Ginetta G60
+
+[OLD FORMAT] [B] Glickenhaus 003S
+
+[PARTIAL] [D] Glickenhaus 004C
+
+[PARTIAL] [A] Glickenhaus 007S
+
+[PARTIAL] [S] Hennessey Venom F5
+
+[NEW FORMAT] [S] Hennessey Venom GT
+
+[OLD FORMAT] [D] Honda Civic Type-R
+
+[NEW FORMAT] [S] HTT Locus Pléthore LC750
+
+[OLD FORMAT] [D] Hyundai Ioniq 5 N
+
+[PARTIAL] [S] Hyundai N Vision 74 Concept
+
+[MISSING] [S] Icona Vulcano Spyder
+
+[PARTIAL] [S] Icona Vulcano Titanium
+
+[NEW FORMAT] [S] Inferno Automobili Inferno
+
+[NEW FORMAT] [S] Inferno Automobili Settimo Cerchio
+
+[NEW FORMAT] [D] Infiniti Project Black S
+
+[NEW FORMAT] [D] Italdesign DaVinci
+
+[OLD FORMAT] [B] Italdesign Zerouno
+
+[OLD FORMAT] [A] Jaguar C-X75
+
+[NEW FORMAT] [B] Jaguar F-Type SVR
+
+[NEW FORMAT] [C] Jaguar XE SV Project 8
+
+[NEW FORMAT] [S] Jaguar XJ220S TWR
+
+[NEW FORMAT] [C] Jaguar XJR-15
+
+[MISSING] [A] Jaguar XJR-9
+
+[MISSING] [C] Jaguar XKR-S GT
+
+[NEW FORMAT] [B] Kepler Motion
+
+[NEW FORMAT] [D] Kimera Evo 37
+
+[PARTIAL] [S] Koenigsegg Agera RS
+
+[PARTIAL] [S] Koenigsegg CC850
+
+[PARTIAL] [S] Koenigsegg CCXR
+
+[PARTIAL] [S] Koenigsegg Chimera
+
+[NEW FORMAT] [S] Koenigsegg Gemera
+
+[PARTIAL] [S] Koenigsegg Jesko
+
+[PARTIAL] [S] Koenigsegg Jesko Absolut
+
+[NEW FORMAT] [S] Koenigsegg One:1
+
+[NEW FORMAT] [S] Koenigsegg Regera
+
+[NEW FORMAT] [D] KTM X-Bow GTX
+
+[NEW FORMAT] [B] Lamborghini Asterion
+
+[NEW FORMAT] [S] Lamborghini Autentica
+
+[NEW FORMAT] [A] Lamborghini Aventador J
+
+[NEW FORMAT] [A] Lamborghini Aventador SV Coupé
+
+[OLD FORMAT] [A] Lamborghini Aventador SVJ Roadster
+
+[OLD FORMAT] [S] Lamborghini Centenario
+
+[NEW FORMAT] [D] Lamborghini Countach 25th Anniversary
+
+[NEW FORMAT] [A] Lamborghini Countach LPI 800-4
+
+[NEW FORMAT] [C] Lamborghini Diablo GT
+
+[OLD FORMAT] [S] Lamborghini Egoista
+
+[MISSING] [B] Lamborghini Essenza SCV12
+
+[NEW FORMAT] [C] Lamborghini Gallardo LP 560-4
+
+[NEW FORMAT] [B] Lamborghini Huracán EVO Spyder
+
+[NEW FORMAT] [D] Lamborghini Huracán Sterrato
+
+[NEW FORMAT] [B] Lamborghini Huracán STO
+
+[MISSING] [D] Lamborghini Huracán Super Trofeo Evo
+
+[NEW FORMAT] [B] Lamborghini Invencible
+
+[OLD FORMAT] [C] Lamborghini Miura Concept
+
+[NEW FORMAT] [B] Lamborghini Murciélago LP 640 Roadster
+
+[OLD FORMAT] [B] Lamborghini Reventón Roadster
+
+[NEW FORMAT] [B] Lamborghini Revuelto
+
+[PARTIAL] [A] Lamborghini SC18
+
+[PARTIAL] [A] Lamborghini SC20
+
+[NEW FORMAT] [B] Lamborghini SC63
+
+[NEW FORMAT] [B] Lamborghini Sesto Elemento
+
+[NEW FORMAT] [S] Lamborghini Sián FKP 37
+
+[MISSING] [B] Lamborghini Temerario
+
+[PARTIAL] [S] Lamborghini Terzo Millennio
+
+[OLD FORMAT] [S] Lamborghini Veneno
+
+[MISSING] [A] LEGO Technic Aston Martin Valkyrie
+
+[MISSING] [B] LEGO Technic BMW M4 GT3 Evo
+
+[MISSING] [S] LEGO Technic Bugatti Chiron Pur Sport
+
+[MISSING] [B] LEGO Technic Chevrolet Corvette Stingray
+
+[MISSING] [A] LEGO Technic Ferrari FXXK
+
+[MISSING] [B] LEGO Technic Lamborghini Revuelto
+
+[OLD FORMAT] [A] LEGO Technic McLaren Senna GTR
+
+[PARTIAL] [A] Lexus Electrified Sport Concept
+
+[OLD FORMAT] [C] Lexus LFA Nürburgring Package
+
+[MISSING] [B] Lotus E-R9
+
+[OLD FORMAT] [D] Lotus Elise Sprint 220
+
+[NEW FORMAT] [D] Lotus Emeya
+
+[OLD FORMAT] [D] Lotus Emira
+
+[NEW FORMAT] [B] Lotus Evija
+
+[NEW FORMAT] [C] Lotus Evora Sport 410
+
+[NEW FORMAT] [C] Lucid Air Sapphire
+
+[NEW FORMAT] [C] Maserati Alfieri
+
+[PARTIAL] [C] Maserati MC12
+
+[MISSING] [B] Maserati MC20
+
+[PARTIAL] [C] Maserati MC20 GT2
+
+[NEW FORMAT] [D] Mazda Furai
+
+[NEW FORMAT] [D] Mazda RX-7 Spirit R
+
+[NEW FORMAT] [S] Mazzanti Evantra Millecavalli
+
+[OLD FORMAT] [A] McLaren 570S Spider
+
+[MISSING] [B] McLaren 600LT Spider
+
+[NEW FORMAT] [A] McLaren 650S GT3
+
+[PARTIAL] [B] McLaren 750S Coupé
+
+[NEW FORMAT] [B] McLaren 765LT
+
+[NEW FORMAT] [B] McLaren Artura
+
+[NEW FORMAT] [B] McLaren Elva
+
+[OLD FORMAT] [B] McLaren F1 LM
+
+[PARTIAL] [C] McLaren GT
+
+[OLD FORMAT] [A] McLaren P1
+
+[NEW FORMAT] [A] McLaren Sabre
+
+[OLD FORMAT] [S] McLaren Senna
+
+[OLD FORMAT] [A] McLaren Senna GTR
+
+[MISSING] [B] McLaren Solus GT
+
+[OLD FORMAT] [S] McLaren Speedtail
+
+[NEW FORMAT] [A] McMurtry Spéirling
+
+[NEW FORMAT] [C] Mercedes-Benz 2022 Showcar Vision AMG
+
+[NEW FORMAT] [C] Mercedes-Benz AMG GT Black Series
+
+[NEW FORMAT] [C] Mercedes-Benz AMG GT S
+
+[MISSING] [C] Mercedes-Benz C 63 AMG DTM
+
+[PARTIAL] [S] Mercedes-Benz C11
+
+[NEW FORMAT] [C] Mercedes-Benz CLK-GTR
+
+[NEW FORMAT] [A] Mercedes-Benz Mercedes-AMG One
+
+[OLD FORMAT] [A] Mercedes-Benz Silver Lightning
+
+[MISSING] [B] Mercedes-Benz SLR McLaren
+
+[NEW FORMAT] [A] Mercedes-Benz Vision One-Eleven
+
+[NEW FORMAT] [D] Mitsubishi Lancer Evolution X
+
+[NEW FORMAT] [C] Mitsubishi Lancer Evolution X Tekken Edition
+
+[NEW FORMAT] [S] Mosler Super GT
+
+[NEW FORMAT] [S] Naran Hyper Coupe
+
+[NEW FORMAT] [S] Nilu27 Nilu
+
+[NEW FORMAT] [A] Nio EP9
+
+[NEW FORMAT] [D] Nissan 370Z Neon Edition
+
+[NEW FORMAT] [D] Nissan 370Z Nismo
+
+[NEW FORMAT] [S] Nissan GT-R Neon Edition
+
+[OLD FORMAT] [A] Nissan GT-R Nismo
+
+[NEW FORMAT] [B] Nissan GT-R50 Italdesign
+
+[NEW FORMAT] [D] Nissan Leaf Nismo RC
+
+[PARTIAL] [B] Nissan R390 GT1
+
+[NEW FORMAT] [A] Nissan Skyline GT-R R34
+
+[MISSING] [C] Nissan Z GT4
+
+[NEW FORMAT] [A] Noble M600 Speedster
+
+[NEW FORMAT] [A] Pagani Huayra BC
+
+[NEW FORMAT] [B] Pagani Huayra R
+
+[OLD FORMAT] [A] Pagani Imola
+
+[MISSING] [A] Pagani Utopia Coupe
+
+[MISSING] [A] Pagani Zonda Cinque
+
+[NEW FORMAT] [A] Pagani Zonda HP Barchetta
+
+[NEW FORMAT] [A] Pagani Zonda R
+
+[NEW FORMAT] [A] Peugeot 9X8
+
+[NEW FORMAT] [A] Peugeot Onyx
+
+[NEW FORMAT] [D] Peugeot SR1
+
+[OLD FORMAT] [C] Pininfarina H2 Speed
+
+[OLD FORMAT] [S] Pininfarina Teorema
+
+[OLD FORMAT] [D] Porsche 718 Cayman
+
+[OLD FORMAT] [C] Porsche 718 Cayman GT4 Clubsport
+
+[PARTIAL] [B] Porsche 718 Cayman Pac-Man Edition
+
+[OLD FORMAT] [C] Porsche 911 50 Years Porsche Design
+
+[OLD FORMAT] [D] Porsche 911 Carrera RS 3.8
+
+[OLD FORMAT] [B] Porsche 911 GT1 Evolution
+
+[NEW FORMAT] [A] Porsche 911 GT2 RS Clubsport
+
+[PARTIAL] [C] Porsche 911 GT3 R Rennsport
+
+[OLD FORMAT] [B] Porsche 911 GT3 RS
+
+[NEW FORMAT] [B] Porsche 911 GT3 RS (2023)
+
+[NEW FORMAT] [B] Porsche 911 GTS Coupé
+
+[NEW FORMAT] [D] Porsche 911 Targa 4S
+
+[OLD FORMAT] [B] Porsche 911 Turbo 50 Years
+
+[NEW FORMAT] [B] Porsche 917 Living Legend
+
+[OLD FORMAT] [A] Porsche 918 Spyder
+
+[PARTIAL] [S] Porsche 918 Spyder Asphalt Edition
+
+[PARTIAL] [A] Porsche 919 Street
+
+[PARTIAL] [A] Porsche 935 (2019)
+
+[PARTIAL] [A] Porsche 935 Dragonforce Edition
+
+[MISSING] [C] Porsche Boxster 25th
+
+[NEW FORMAT] [B] Porsche Carrera GT
+
+[OLD FORMAT] [C] Porsche Mission R
+
+[MISSING] [C] Porsche Panamera Turbo S
+
+[NEW FORMAT] [D] Porsche Taycan Turbo S
+
+[NEW FORMAT] [C] Praga Bohema
+
+[NEW FORMAT] [D] Praga R1
+
+[NEW FORMAT] [B] Puritalia Berlinetta
+
+[MISSING] [S] Raesr Aglaia
+
+[PARTIAL] [S] Raesr Tachyon Speed
+
+[NEW FORMAT] [S] Raesr Tartarus
+
+[OLD FORMAT] [D] Renault Dezir
+
+[OLD FORMAT] [C] Renault R.S. 01
+
+[OLD FORMAT] [D] Renault Trezor
+
+[OLD FORMAT] [C] Rezvani Beast X
+
+[PARTIAL] [S] Rimac Concept S
+
+[NEW FORMAT] [A] Rimac Concept_One
+
+[OLD FORMAT] [S] Rimac Nevera
+
+[NEW FORMAT] [S] Rimac Nevera R
+
+[NEW FORMAT] [S] Rimac Nevera Time Attack
+
+[OLD FORMAT] [C] Saleen S1
+
+[OLD FORMAT] [S] Saleen S7 Twin Turbo
+
+[OLD FORMAT] [B] SIN R1 550
+
+[OLD FORMAT] [S] Spania GTA 2015 GTA Spano
+
+[NEW FORMAT] [S] SSC Tuatara
+
+[NEW FORMAT] [S] SSC Tuatara Striker
+
+[PARTIAL] [S] SSC Ultimate Aero TT
+
+[OLD FORMAT] [A] Techrules AT96 Track Version
+
+[NEW FORMAT] [S] Torino Design Super Sport
+
+[NEW FORMAT] [S] Toroidion 1MW
+
+[MISSING] [B] Toyota GR Super Sport Concept
+
+[PARTIAL] [D] Toyota GR Supra 2023
+
+[OLD FORMAT] [D] Toyota GR Supra Racing Concept
+
+[NEW FORMAT] [A] Toyota GT-One Road Version (TS020)
+
+[NEW FORMAT] [B] Toyota Supra RZ Mark IV
+
+[NEW FORMAT] [S] Trion Nemesis
+
+[NEW FORMAT] [S] Tushek Aeon E
+
+[NEW FORMAT] [S] Tushek Aeon R
+
+[NEW FORMAT] [S] Tushek TS 900 Racer Pro
+
+[NEW FORMAT] [S] TVR Cerbera Speed 12
+
+[NEW FORMAT] [D] TVR Griffith
+
+[OLD FORMAT] [C] TVR Sagaris
+
+[NEW FORMAT] [S] Ultima RS
+
+[OLD FORMAT] [A] Vanda Electrics Dendrobium
+
+[NEW FORMAT] [C] Vencer Sarthe
+
+[NEW FORMAT] [S] Vision 1789
+
+[NEW FORMAT] [A] VLF Force 1 V10
+
+[OLD FORMAT] [D] Volkswagen Electric R
+
+[PARTIAL] [B] Volkswagen W12 Coupé
+
+[NEW FORMAT] [D] Volkswagen XL Sport Concept
+
+[MISSING] [S] W Motors Fenyr SuperSport
+
+[OLD FORMAT] [S] W Motors Lykan HyperSport
+
+[PARTIAL] [S] W Motors Lykan Neon Edition
+
+[NEW FORMAT] [A] Zenvo Aurora Agil
+
+[NEW FORMAT] [S] Zenvo Aurora Tur
+
+[NEW FORMAT] [S] Zenvo TS1 GT Anniversary Edition
+
+[OLD FORMAT] [B] Zenvo TSR-S
+
+============================================================
+NEWEST UPDATE — DECEMBER 2026
+============================================================
+
+NEWEST UPDATE TOTALS
+  Total:       8
+  New format:  6
+  Partial:     0
+  Old format:  0
+  Missing:     2
+
+NEWEST UPDATE CARS (ALPHABETICAL)
+
+[NEW FORMAT] [B] Aston Martin Valiant
+
+[MISSING] [D] Bertone Runabout
+
+[NEW FORMAT] [C] Ferrari Amalfi
+
+[NEW FORMAT] [A] Ford GT MK IV TMNT Edition
+
+[NEW FORMAT] [S] Koenigsegg Sadair's Spear
+
+[NEW FORMAT] [A] Lamborghini Manifesto
+
+[NEW FORMAT] [D] Peugeot Inception
+
+[MISSING] [B] Porsche 963
