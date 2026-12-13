@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/L/Lexus/electrifiedsportconcept.webp",
   "class": "A",
+  "garageOrder": 263,
   "brand": "Lexus",
   "model": "Electrified Sport Concept",
   "normalizedKey": "lexus_electrified_sport_concept",
@@ -13,16 +14,16 @@
   "country": ["Japan"],
   "obtainableVia": [
     {
-      "status": "original",
-      "methods": ["Special Event (Korean Spring Update)"]
-    },
-    {
       "status": "obsolete",
       "methods": ["Bugatti Mistral Seasonal Revving (Support Car)", "Elite: Class A TLEs"]
     },
     {
       "status": "inactive",
       "methods": ["Special Events", "Team Pursuit", "Hololive Spotlight"]
+    },
+    {
+      "status": "original",
+      "methods": ["Special Event (Korean Spring Update)"]
     }
   ],
   "blueprints1Star": 70,

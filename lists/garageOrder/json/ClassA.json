@@ -348,6 +348,24 @@
     "folder": "F/Ford/A/TeamFordzillaP1"
   },
   {
+    "garageOrder": 261,
+    "name": "Jaguar XJR-9",
+    "normalizedKey": "jaguar_xjr_9",
+    "folder": "J/Jaguar/A/XJR9"
+  },
+  {
+    "garageOrder": 262,
+    "name": "Lamborghini Countach LPI 800-4",
+    "normalizedKey": "lamborghini_countach_lpi_800_4",
+    "folder": "L/Lamborghini/A/CountachLPI800-4"
+  },
+  {
+    "garageOrder": 263,
+    "name": "Lexus Electrified Sport Concept",
+    "normalizedKey": "lexus_electrified_sport_concept",
+    "folder": "L/Lexus/A/ElectrifiedSportConcept"
+  },
+  {
     "garageOrder": 264,
     "name": "Ferrari 499P Modificata",
     "normalizedKey": "ferrari_499p_modificata",
@@ -388,5 +406,11 @@
     "name": "Nissan Skyline GT-R R34",
     "normalizedKey": "nissan_skyline_gt_r_r34",
     "folder": "N/Nissan/A/SkylineGTRR34"
+  },
+  {
+    "garageOrder": 271,
+    "name": "Porsche 919 Street",
+    "normalizedKey": "porsche_919_street",
+    "folder": "P/Porsche/A/919Street"
   }
 ]

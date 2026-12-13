@@ -1,13 +1,13 @@
-GARAGE ORDER — generated 12/13/2026, 1:22:14 PM
-Cars in database: 364 · with garageOrder: 300 · without: 64
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 64
+GARAGE ORDER — generated 12/13/2026, 1:49:15 PM
+Cars in database: 364 · with garageOrder: 304 · without: 60
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 60
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 300 · 🔄 need a new number: 0 · ☐ still to add: 64
+✅ correct: 304 · 🔄 need a new number: 0 · ☐ still to add: 60
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
   Class B: ✅ 29 · 🔄 0 · ☐ 54
-  Class A: ✅ 65 · 🔄 0 · ☐ 10
+  Class A: ✅ 69 · 🔄 0 · ☐ 6
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
 ── Need a new number (0): correct number, then what the file says ──
@@ -219,6 +219,9 @@ Problems in correctGarageOrder.ts: none
  258  A  Ferrari 849 Testarossa
  259  A  Pagani Imola
  260  A  Ford Team Fordzilla P1
+ 261  A  Jaguar XJR-9
+ 262  A  Lamborghini Countach LPI 800-4
+ 263  A  Lexus Electrified Sport Concept
  264  A  Ferrari 499P Modificata
  265  A  De Tomaso P72
  266  A  Lamborghini Manifesto
@@ -226,6 +229,7 @@ Problems in correctGarageOrder.ts: none
  268  A  Automobili Pininfarina B95
  269  A  Mercedes-Benz Silver Lightning
  270  A  Nissan Skyline GT-R R34
+ 271  A  Porsche 919 Street
  272  S  Lamborghini Centenario
  273  S  Ferrari FXX K
  274  S  Lamborghini Autentica
@@ -321,7 +325,7 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-114-120, 122-128, 130-131, 134-147, 151-159, 173-183, 185-188, 242-247, 261-263, 271
+114-120, 122-128, 130-131, 134-147, 151-159, 173-183, 185-188, 242-247
 
 ── Out of range (not 1–364) ──
 none
@@ -329,7 +333,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (64) ──
+── Without garageOrder (60) ──
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
   B  Arash AF10  [arash_af10]
@@ -362,9 +366,7 @@ none
   B  Glickenhaus 003S  [glickenhaus_003s]
   B  Italdesign Zerouno  [italdesign_zerouno]
   B  Jaguar F-Type SVR  [jaguar_f_type_svr]
-  A  Jaguar XJR-9  [jaguar_xjr_9]
   B  Kepler Motion  [kepler_motion]
-  A  Lamborghini Countach LPI 800-4  [lamborghini_countach_lpi_800_4]
   B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
   B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
   A  Lamborghini SC20  [lamborghini_sc20]
@@ -372,7 +374,6 @@ none
   B  LEGO Technic BMW M4 GT3 Evo  [lego_technic_bmw_m4_gt3_evo]
   B  LEGO Technic Chevrolet Corvette Stingray  [lego_technic_chevrolet_corvette_stingray]
   B  LEGO Technic Lamborghini Revuelto  [lego_technic_lamborghini_revuelto]
-  A  Lexus Electrified Sport Concept  [lexus_electrified_sport_concept]
   B  Lotus Evija  [lotus_evija]
   B  Maserati MC20  [maserati_mc20]
   B  McLaren 750S Coupé  [mclaren_750s_coupe]
@@ -389,7 +390,6 @@ none
   B  Porsche 911 GTS Coupé  [porsche_911_gts_coupe]
   B  Porsche 911 Turbo 50 Years  [porsche_911_turbo_50_years]
   B  Porsche 917 Living Legend  [porsche_917_living_legend]
-  A  Porsche 919 Street  [porsche_919_street]
   A  Porsche 935 Dragonforce Edition  [porsche_935_dragonforce_edition]
   B  Porsche Carrera GT  [porsche_carrera_gt]
   B  SIN R1 550  [sin_r1_550]
