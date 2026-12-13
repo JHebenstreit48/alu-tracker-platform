@@ -1,3 +1,3 @@
-import gtByCitroen from '@/seeds/cars/C/Citroën/A/GTByCitroen';
+import gtByCitroen from '@/seeds/cars/C/Citroen/A/GTByCitroen';
 
 export default [gtByCitroen];
