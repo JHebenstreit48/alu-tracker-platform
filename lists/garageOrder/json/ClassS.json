@@ -1,5 +1,29 @@
 [
   {
+    "garageOrder": 272,
+    "name": "Lamborghini Centenario",
+    "normalizedKey": "lamborghini_centenario",
+    "folder": "L/Lamborghini/S/Centenario"
+  },
+  {
+    "garageOrder": 273,
+    "name": "Ferrari FXX K",
+    "normalizedKey": "ferrari_fxx_k",
+    "folder": "F/Ferrari/S/FXXK"
+  },
+  {
+    "garageOrder": 274,
+    "name": "Lamborghini Autentica",
+    "normalizedKey": "lamborghini_autentica",
+    "folder": "L/Lamborghini/S/Autentica"
+  },
+  {
+    "garageOrder": 275,
+    "name": "Icona Vulcano Titanium",
+    "normalizedKey": "icona_vulcano_titanium",
+    "folder": "I/Icona/S/VulcanoTitanium"
+  },
+  {
     "garageOrder": 280,
     "name": "Jaguar XJ220S TWR",
     "normalizedKey": "jaguar_xj220s_twr",

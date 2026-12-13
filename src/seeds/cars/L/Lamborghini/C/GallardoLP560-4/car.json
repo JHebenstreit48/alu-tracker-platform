@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/L/Lamborghini/gallardolp5604.webp",
   "class": "C",
+  "garageOrder": 106,
   "brand": "Lamborghini",
   "model": "Gallardo LP 560-4",
   "normalizedKey": "lamborghini_gallardo_lp_560_4",

@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/A/AstonMartin/dbs770ultimate.webp",
   "class": "C",
+  "garageOrder": 103,
   "brand": "Aston Martin",
   "model": "DBS 770 Ultimate",
   "normalizedKey": "aston_martin_dbs_770_ultimate",
