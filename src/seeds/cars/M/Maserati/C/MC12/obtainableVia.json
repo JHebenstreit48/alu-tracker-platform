@@ -1,0 +1,19 @@
+{
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        "Grand Prix",
+        "Key Hunt",
+        "Special Event",
+        "Italian Cars Showcase Pack"
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        "Grand Prix (European Season 2023)"
+      ]
+    }
+  ]
+}

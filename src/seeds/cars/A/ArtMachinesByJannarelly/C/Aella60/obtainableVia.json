@@ -1,0 +1,27 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Drive Syndicate: Midnight Division (Support Car)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Drive Syndicate (Support Car)",
+        "Legend Pass (Jul 21 - Aug 18, 2026)",
+        "Legend Pass (Aug 18 - Sep 15, 2026)",
+        "Legend Pass Showcase (Jul 21 - Aug 5, 2026)",
+        "Legend Pass Showcase (Aug 18 - Sep 2, 2026)"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Legend Pass (Sep 15 - Oct 14, 2026)",
+        "Legend Pass Showcase (Sep 15 - Sep 30, 2026)"
+      ]
+    }
+  ]
+}

@@ -13,56 +13,6 @@
   "stars": 5,
   "keyCar": true,
   "country": ["Japan"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Acura NSX GT3 Evo Grand Prix (Fire and Lightning Update; dates pending)"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Acura NSX GT3 Evo Grand Prix rerun (dates pending)"
-        },
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Arash AF8 Falcon Edition Looper Prix (New Breed Rivals Update - 1 blueprint from Round 5)",
-          "start": "2022-04-11",
-          "end": "2022-04-25"
-        },
-        {
-          "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "Acura NSX GT3 Evo Key Hunt (dates pending)"
-        },
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Nissan Z GT4 Special Event (Pinnacle of Speed Update - support car; dates pending)"
-        },
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Special Event support car (event and dates pending)"
-        },
-        {
-          "area": "Shop",
-          "section": "Card Packs",
-          "currency": "Real money",
-          "name": "Key Pack (dates pending)"
-        }
-      ]
-    }
-  ],
   "addedDate": "03/02/2021",
   "blueprints1Star": 0,
   "blueprints2Star": 25,

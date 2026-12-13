@@ -1,0 +1,23 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Grand Prix (Supercharged Summer Update)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Grand Prix",
+        "Grand Prix Rerun"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Gauntlet Market"
+      ]
+    }
+  ]
+}

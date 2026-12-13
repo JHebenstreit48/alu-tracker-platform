@@ -1,0 +1,28 @@
+{
+  "obtainableVia": [
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Seasonal Revving",
+          "name": "Seasonal Revving (Shell & Snow Season - with the SSC Ultimate Aero TT, Ferrari F80, Ferrari 849 Testarossa and Bugatti Tourbillon; role and blueprint count to confirm)",
+          "start": "2026-12-10",
+          "end": "2027-01-07"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Tekken 8 Spotlight (Brawl of the Deep Update - main car)",
+          "start": "2026-10-14",
+          "end": "2026-11-11"
+        }
+      ]
+    }
+  ]
+}

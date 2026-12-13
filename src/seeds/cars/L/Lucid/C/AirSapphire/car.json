@@ -13,20 +13,6 @@
   "stars": 5,
   "keyCar": true,
   "country": ["United States of America"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Lucid Air Sapphire Grand Prix (Touge Masters Update - key)",
-          "start": "2026-08-24",
-          "end": "2026-09-09"
-        }
-      ]
-    }
-  ],
   "addedDate": "19/07/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 30,

@@ -12,51 +12,6 @@
   "rarity": "Rare",
   "stars": 4,
   "country": ["Netherlands"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "City of Lights Season (Tier 1)"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Legendary Hunt",
-          "name": "Racing Through Fire & Hall of Flames Update (Legend Pass owners only)"
-        },
-        {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "name": "Racing Around the World (Pinnacle of Speed Update)"
-        },
-        {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "name": "Sonic 35th Anniversary (Audi Season)",
-          "start": "2026-06-18",
-          "end": "2026-07-21"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "C",
-          "from": ["Class C Cup", "Open Class Cup"]
-        }
-      ]
-    }
-  ],
   "addedDate": "06/02/2023",
   "blueprints1Star": 50,
   "blueprints2Star": 29,
