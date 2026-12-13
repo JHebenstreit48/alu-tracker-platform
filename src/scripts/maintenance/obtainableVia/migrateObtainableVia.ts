@@ -1,82 +1,58 @@
 import fs from 'fs';
 import path from 'path';
-import fg from 'fast-glob';
+import { migrateCar, type CarResult } from '@/scripts/maintenance/obtainableVia/migrateCar';
 
-const SEEDS = path.resolve(__dirname, '../../../seeds/cars');
+const SEEDS_DIR = path.resolve(__dirname, '../../../seeds/cars');
+const args = process.argv.slice(2);
+const DRY = args.includes('--dry');
 
-function normalize(value: unknown): unknown[] {
-  if (value == null) return [];
-  if (Array.isArray(value)) return value;
-  if (typeof value === 'string' && value.trim()) return [value.trim()];
-  return [];
+const valueOf = (flag: string): string | undefined => {
+  const at = args.indexOf(flag);
+  return at === -1 ? undefined : args.slice(at + 1).find((a) => !a.startsWith('--'));
+};
+
+function findCarDirs(dir: string): string[] {
+  const entries = fs.readdirSync(dir, { withFileTypes: true });
+  const here = entries.some((e) => e.isFile() && e.name === 'car.json') ? [dir] : [];
+  const below = entries.filter((e) => e.isDirectory()).flatMap((e) => findCarDirs(path.join(dir, e.name)));
+  return [...here, ...below];
 }
 
-function findCars(): string[] {
-  return fg.sync('**/car.json', { cwd: SEEDS, absolute: true }).map((p) => path.dirname(p));
+type CarInfo = { dir: string; key: string; brand: string; carClass: string; label: string };
+
+function readInfo(dir: string): CarInfo {
+  const car = JSON.parse(fs.readFileSync(path.join(dir, 'car.json'), 'utf8'));
+  const label = path.relative(SEEDS_DIR, dir).split(path.sep).join('/');
+  return { dir, key: String(car.normalizedKey ?? ''), brand: String(car.brand ?? ''), carClass: String(car.class ?? ''), label };
 }
 
-function processCar(dir: string, dry: boolean) {
-  const carPath = path.join(dir, 'car.json');
-  const viaPath = path.join(dir, 'obtainableVia.json');
-  const relative = path.relative(SEEDS, dir);
+function selectCars(all: CarInfo[]): CarInfo[] | null {
+  const key = valueOf('--key');
+  const brand = valueOf('--brand');
+  const carClass = valueOf('--class');
+  if (key) return all.filter((c) => c.key === key);
+  if (brand) return all.filter((c) => c.brand.toLowerCase() === brand.toLowerCase());
+  if (carClass) return all.filter((c) => c.carClass.toUpperCase() === carClass.toUpperCase());
+  if (args.includes('--all')) return all;
+  return null;
+}
 
-  const car = JSON.parse(fs.readFileSync(carPath, 'utf8'));
-  const original = car.obtainableVia;
-  const value = normalize(original);
-
-  if (dry) {
-    console.log(`[DRY] ${relative}`);
-    console.log(`      ${JSON.stringify(original)} → ${JSON.stringify(value)}`);
+function main(): void {
+  const cars = selectCars(findCarDirs(SEEDS_DIR).map(readInfo));
+  if (!cars) {
+    console.log('Pick cars with --key <normalizedKey>, --brand <Brand>, --class <D|C|B|A|S> or --all. Add --dry to preview.');
     return;
   }
-
-  // Write new file
-  fs.writeFileSync(viaPath, JSON.stringify({ obtainableVia: value }, null, 2) + '\n');
-
-  // Remove from car.json
-  delete car.obtainableVia;
-  fs.writeFileSync(carPath, JSON.stringify(car, null, 2) + '\n');
-
-  console.log(`✓ ${relative} (${value.length} entries)`);
-}
-
-function main() {
-  const args = process.argv.slice(2);
-  const dry = args.includes('--dry');
-  const all = args.includes('--all');
-
-  const keyIdx = args.indexOf('--key');
-  const brandIdx = args.indexOf('--brand');
-  const classIdx = args.indexOf('--class');
-
-  let cars = findCars();
-
-  if (keyIdx !== -1) {
-    const key = args[keyIdx + 1];
-    cars = cars.filter((d) => {
-      const c = JSON.parse(fs.readFileSync(path.join(d, 'car.json'), 'utf8'));
-      return c.normalizedKey === key;
-    });
-  } else if (brandIdx !== -1) {
-    const brand = args[brandIdx + 1].toLowerCase();
-    cars = cars.filter((d) => d.toLowerCase().includes(brand));
-  } else if (classIdx !== -1) {
-    const cls = args[classIdx + 1];
-    cars = cars.filter((d) => d.includes(`${path.sep}${cls}${path.sep}`));
-  } else if (!all) {
-    console.log(`
-Usage:
-  npm run migrate:obtainable -- --key mclaren_sabre [--dry]
-  npm run migrate:obtainable -- --brand McLaren [--dry]
-  npm run migrate:obtainable -- --class S [--dry]
-  npm run migrate:obtainable -- --all [--dry]
-`);
-    return;
-  }
-
-  console.log(`Processing ${cars.length} car(s)${dry ? ' (dry run)' : ''}...\n`);
-  cars.forEach((d) => processCar(d, dry));
-  console.log('\nDone.');
+  console.log(`${DRY ? 'DRY RUN (nothing is written): ' : ''}${cars.length} car(s)\n`);
+  const results: CarResult[] = cars.sort((a, b) => a.label.localeCompare(b.label)).map((c) => migrateCar(c.dir, c.label, DRY));
+  results.forEach((r) => {
+    console.log(`${r.problem ? '⚠️ ' : '  '}${r.label}: ${r.action} · index.ts: ${r.index}${r.problem ? ` · ${r.problem}` : ''}`);
+  });
+  const problems = results.filter((r) => r.problem).length;
+  const count = (text: string): number => results.filter((r) => r.action.includes(text)).length;
+  console.log(`\n${results.length} car(s) · ${count('new obtainableVia.json')} new files · ${count('already migrated')} already migrated · ${problems} with problems`);
+  console.log(`index.ts: ${results.filter((r) => r.index === 'updated').length} updated · ${results.filter((r) => r.index === 'already').length} already done`);
+  if (DRY) console.log('\nDry run only. Run again without --dry to write the files.');
 }
 
 main();
