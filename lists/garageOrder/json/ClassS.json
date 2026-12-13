@@ -84,6 +84,48 @@
     "folder": "T/Trion/S/Nemesis"
   },
   {
+    "garageOrder": 286,
+    "name": "Nissan GT-R Neon Edition",
+    "normalizedKey": "nissan_gt_r_neon_edition",
+    "folder": "N/Nissan/S/GTRNeonEdition"
+  },
+  {
+    "garageOrder": 287,
+    "name": "Spania GTA 2015 GTA Spano",
+    "normalizedKey": "spania_gta_2015_gta_spano",
+    "folder": "S/SpaniaGTA/S/2015GTASpano"
+  },
+  {
+    "garageOrder": 288,
+    "name": "Ferrari SF90 Stradale",
+    "normalizedKey": "ferrari_sf90_stradale",
+    "folder": "F/Ferrari/S/SF90Stradale"
+  },
+  {
+    "garageOrder": 289,
+    "name": "FV Frangivento Sorpasso GT3",
+    "normalizedKey": "fv_frangivento_sorpasso_gt3",
+    "folder": "F/FVFrangivento/S/SorpassoGT3"
+  },
+  {
+    "garageOrder": 290,
+    "name": "McLaren Senna",
+    "normalizedKey": "mclaren_senna",
+    "folder": "M/McLaren/S/Senna"
+  },
+  {
+    "garageOrder": 291,
+    "name": "Bugatti Veyron 16.4 Grand Sport Vitesse",
+    "normalizedKey": "bugatti_veyron_164_grand_sport_vitesse",
+    "folder": "B/Bugatti/S/Veyron16Point4GrandSportVitesse"
+  },
+  {
+    "garageOrder": 292,
+    "name": "Lamborghini Terzo Millennio",
+    "normalizedKey": "lamborghini_terzo_millennio",
+    "folder": "L/Lamborghini/S/TerzoMillennio"
+  },
+  {
     "garageOrder": 293,
     "name": "Audi R18 e-tron quattro 2012",
     "normalizedKey": "audi_r18_e_tron_quattro_2012",
