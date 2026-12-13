@@ -318,6 +318,48 @@
     "folder": "F/Ferrari/C/Amalfi"
   },
   {
+    "garageOrder": 102,
+    "name": "Arrinera Hussarya 33",
+    "normalizedKey": "arrinera_hussarya_33",
+    "folder": "A/Arrinera/C/Hussarya33"
+  },
+  {
+    "garageOrder": 103,
+    "name": "Aston Martin DBS 770 Ultimate",
+    "normalizedKey": "aston_martin_dbs_770_ultimate",
+    "folder": "A/AstonMartin/C/DBS770Ultimate"
+  },
+  {
+    "garageOrder": 104,
+    "name": "Bugatti EB110",
+    "normalizedKey": "bugatti_eb110",
+    "folder": "B/Bugatti/C/EB110"
+  },
+  {
+    "garageOrder": 105,
+    "name": "Porsche Panamera Turbo S",
+    "normalizedKey": "porsche_panamera_turbo_s",
+    "folder": "P/Porsche/C/PanameraTurboS"
+  },
+  {
+    "garageOrder": 106,
+    "name": "Lamborghini Gallardo LP 560-4",
+    "normalizedKey": "lamborghini_gallardo_lp_560_4",
+    "folder": "L/Lamborghini/C/GallardoLP560-4"
+  },
+  {
+    "garageOrder": 107,
+    "name": "Ferrari 296 GTB",
+    "normalizedKey": "ferrari_296_gtb",
+    "folder": "F/Ferrari/C/296GTB"
+  },
+  {
+    "garageOrder": 108,
+    "name": "McLaren GT",
+    "normalizedKey": "mclaren_gt",
+    "folder": "M/McLaren/C/GT"
+  },
+  {
     "garageOrder": 109,
     "name": "Mitsubishi Lancer Evolution X Tekken Edition",
     "normalizedKey": "mitsubishi_lancer_evolution_x_tekken_edition",
@@ -328,6 +370,18 @@
     "name": "Mercedes-Benz AMG GT Black Series",
     "normalizedKey": "mercedes_benz_amg_gt_black_series",
     "folder": "M/MercedesBenz/C/AmgGtBlackSeries"
+  },
+  {
+    "garageOrder": 111,
+    "name": "Ferrari Daytona SP3",
+    "normalizedKey": "ferrari_daytona_sp3",
+    "folder": "F/Ferrari/C/DaytonaSP3"
+  },
+  {
+    "garageOrder": 112,
+    "name": "Nissan Z GT4",
+    "normalizedKey": "nissan_z_gt4",
+    "folder": "N/Nissan/C/ZGT4"
   },
   {
     "garageOrder": 113,

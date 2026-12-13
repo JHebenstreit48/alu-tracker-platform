@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/Arrinera/hussarya33.webp",
   "class": "C",
+  "garageOrder": 102,
   "brand": "Arrinera",
   "model": "Hussarya 33",
   "normalizedKey": "arrinera_hussarya_33",
@@ -13,12 +14,30 @@
   "country": ["Poland"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
           "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "Tune It Up Update"
+          "section": "Cups",
+          "pack": "C+",
+          "from": ["Class C Cup", "Deluxe Class Cup"]
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "C+",
+          "name": "Club, Solo & Rank rewards"
+        },
+        {
+          "area": "Special Events",
+          "pack": "C+",
+          "name": "Events with Class C support cars"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 14 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -47,30 +66,12 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
           "area": "Daily Events",
-          "section": "Cups",
-          "pack": "C+",
-          "from": ["Class C Cup", "Deluxe Class Cup"]
-        },
-        {
-          "area": "Daily Events",
-          "section": "TLE",
-          "pack": "C+",
-          "name": "Club, Solo & Rank rewards"
-        },
-        {
-          "area": "Special Events",
-          "pack": "C+",
-          "name": "Events with Class C support cars"
-        },
-        {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 14 (see Legend Store page: Credits dropdown)"
+          "section": "Car Hunt",
+          "name": "Tune It Up Update"
         }
       ]
     }

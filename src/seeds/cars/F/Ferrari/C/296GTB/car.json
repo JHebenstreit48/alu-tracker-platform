@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/F/Ferrari/296gtb.webp",
   "class": "C",
+  "garageOrder": 107,
   "brand": "Ferrari",
   "model": "296 GTB",
   "normalizedKey": "ferrari_296_gtb",
@@ -13,18 +14,6 @@
   "keyCar": true,
   "country": ["Italy"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Ferrari 296 GTB (Festive Sparks and Dragon Race Update - key)",
-          "start": "2024-01-31",
-          "end": "2024-02-15"
-        }
-      ]
-    },
     {
       "status": "inactive",
       "methods": [
@@ -43,25 +32,13 @@
           "section": "Physical Edition",
           "name": "Supercharged Edition physical copy gift (PlayStation 4/5 and Nintendo Switch - key)"
         },
-        {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "name": "Black Friday Spotlight (Phantom Riders Update - key at Tier 1 of the paid Black Friday Pass)",
-          "start": "2025-11-28",
-          "end": "2025-12-11"
-        },
-        {
+         {
           "area": "Special Events",
           "section": "Special Event",
           "name": "Ferrari 296 GTB (Porsche of Legends Update - key for completing all stages and conditions)",
           "start": "2026-04-13",
           "end": "2026-04-28"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
+        },
         {
           "area": "Special Events",
           "section": "Spotlight",
@@ -84,9 +61,23 @@
           "end": "2026-12-10"
         },
         {
-          "area": "Multiplayer",
-          "section": "Team Pursuit",
-          "name": "Syndicate team car (blueprints)"
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Black Friday Spotlight (Phantom Riders Update - key at Tier 1 of the paid Black Friday Pass)",
+          "start": "2025-11-28",
+          "end": "2025-12-11"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Ferrari 296 GTB (Festive Sparks and Dragon Race Update - key)",
+          "start": "2024-01-31",
+          "end": "2024-02-15"
         }
       ]
     }

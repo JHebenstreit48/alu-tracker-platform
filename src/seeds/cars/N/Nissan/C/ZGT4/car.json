@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/N/Nissan/zgt4.webp",
   "class": "C",
+  "garageOrder": 112,
   "brand": "Nissan",
   "model": "Z GT4",
   "normalizedKey": "nissan_z_gt4",

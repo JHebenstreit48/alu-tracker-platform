@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/B/Bugatti/eb110.webp",
   "class": "C",
+  "garageOrder": 104,
   "brand": "Bugatti",
   "model": "EB110",
   "normalizedKey": "bugatti_eb110",
@@ -13,6 +14,21 @@
   "keyCar": true,
   "country": ["France"],
   "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Key Hunt (from 2023 European Season Update, dates pending)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Key Hunt (Korean Spring Update / Toyota and Lexus Season, May 2025)"
+        }
+      ]
+    },
     {
       "status": "original",
       "methods": [
@@ -34,21 +50,6 @@
           "name": "Bring the Heat Season (5 blueprints at Tier 20, Epic Import Part at Tier 23)",
           "start": "2022-07-27",
           "end": "2022-09-14"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "Key Hunt (from 2023 European Season Update, dates pending)"
-        },
-        {
-          "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "Key Hunt (Korean Spring Update / Toyota and Lexus Season, May 2025)"
         }
       ]
     }
