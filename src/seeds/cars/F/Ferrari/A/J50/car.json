@@ -2,6 +2,7 @@
   "id": 6,
   "image": "/images/cars/F/Ferrari/j50.webp",
   "class": "A",
+  "garageOrder": 200,
   "brand": "Ferrari",
   "model": "J50",
   "normalizedKey": "ferrari_j50",
@@ -11,7 +12,6 @@
   "rarity": "Rare",
   "stars": 4,
   "country": ["Italy"],
-  "epics": 8,
   "obtainableVia": ["Garage Level 9"],
   "added": "Community Update",
   "addedWith": null,
@@ -19,6 +19,5 @@
   "blueprints1Star": 45,
   "blueprints2Star": 21,
   "blueprints3Star": 28,
-  "blueprints4Star": 42,
-  "Tags": "Europe; Super Car"
+  "blueprints4Star": 42
 }

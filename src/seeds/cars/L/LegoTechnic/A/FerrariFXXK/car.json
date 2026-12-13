@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/L/LegoTechnic/ferrarifxxk.webp",
   "class": "A",
+  "garageOrder": 204,
   "brand": "LEGO Technic",
   "model": "Ferrari FXXK",
   "normalizedKey": "lego_technic_ferrari_fxxk",

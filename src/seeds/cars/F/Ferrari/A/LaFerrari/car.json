@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/F/Ferrari/laferrari.webp",
   "class": "A",
+  "garageOrder": 203,
   "brand": "Ferrari",
   "model": "LaFerrari",
   "normalizedKey": "ferrari_laferrari",
@@ -11,7 +12,6 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["Italy"],
-  "epics": 12,
   "obtainableVia": [
     {
       "status": "original",
@@ -27,6 +27,5 @@
   "blueprints2Star": 12,
   "blueprints3Star": 15,
   "blueprints4Star": 24,
-  "blueprints5Star": 36,
-  "Tags": "Europe; Hyper; Hybrid"
+  "blueprints5Star": 36
 }

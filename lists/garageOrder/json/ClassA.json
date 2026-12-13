@@ -1,5 +1,59 @@
 [
   {
+    "garageOrder": 197,
+    "name": "Aston Martin Vulcan",
+    "normalizedKey": "aston_martin_vulcan",
+    "folder": "A/AstonMartin/A/Vulcan"
+  },
+  {
+    "garageOrder": 198,
+    "name": "Nissan GT-R Nismo",
+    "normalizedKey": "nissan_gt_r_nismo",
+    "folder": "N/Nissan/A/GTRNismo"
+  },
+  {
+    "garageOrder": 199,
+    "name": "Nio EP9",
+    "normalizedKey": "nio_ep9",
+    "folder": "N/Nio/A/EP9"
+  },
+  {
+    "garageOrder": 200,
+    "name": "Ferrari J50",
+    "normalizedKey": "ferrari_j50",
+    "folder": "F/Ferrari/A/J50"
+  },
+  {
+    "garageOrder": 201,
+    "name": "Dodge Viper GTS",
+    "normalizedKey": "dodge_viper_gts",
+    "folder": "D/Dodge/A/ViperGTS"
+  },
+  {
+    "garageOrder": 202,
+    "name": "Bentley Continental GT Speed",
+    "normalizedKey": "bentley_continental_gt_speed",
+    "folder": "B/Bentley/A/ContinentalGtSpeed"
+  },
+  {
+    "garageOrder": 203,
+    "name": "Ferrari LaFerrari",
+    "normalizedKey": "ferrari_laferrari",
+    "folder": "F/Ferrari/A/LaFerrari"
+  },
+  {
+    "garageOrder": 204,
+    "name": "LEGO Technic Ferrari FXXK",
+    "normalizedKey": "lego_technic_ferrari_fxxk",
+    "folder": "L/LegoTechnic/A/FerrariFXXK"
+  },
+  {
+    "garageOrder": 205,
+    "name": "McLaren P1",
+    "normalizedKey": "mclaren_p1",
+    "folder": "M/McLaren/A/P1"
+  },
+  {
     "garageOrder": 206,
     "name": "Pagani Zonda HP Barchetta",
     "normalizedKey": "pagani_zonda_hp_barchetta",
