@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/F/Ferrari/fxxk.webp",
   "class": "S",
+  "garageOrder": 273,
   "brand": "Ferrari",
   "model": "FXX K",
   "normalizedKey": "ferrari_fxx_k",
@@ -11,7 +12,6 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["Italy"],
-  "epics": 12,
   "obtainableVia": [
     {
       "status": "original",
@@ -27,6 +27,5 @@
   "blueprints2Star": 13,
   "blueprints3Star": 16,
   "blueprints4Star": 25,
-  "blueprints5Star": 39,
-  "Tags": "Europe; Hyper; Hybrid"
+  "blueprints5Star": 39
 }

@@ -2,6 +2,7 @@
   "id": 5,
   "image": "/images/cars/L/Lamborghini/autentica.webp",
   "class": "S",
+  "garageOrder": 274,
   "brand": "Lamborghini",
   "model": "Autentica",
   "normalizedKey": "lamborghini_autentica",
@@ -13,21 +14,6 @@
   "keyCar": true,
   "country": ["Italy"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Lamborghini Autentica Grand Prix (Asphalt Legends Unite Expansion Update - key)"
-        },
-        {
-          "area": "Daily Events",
-          "section": "TLE",
-          "name": "Lamborghini Autentica Showcase (blueprints and Epic Import Parts)"
-        }
-      ]
-    },
     {
       "status": "inactive",
       "methods": [
@@ -58,6 +44,21 @@
           "name": "Holi Fest (Flames of Fortune Update)",
           "start": "2026-03-03",
           "end": "2026-03-30"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Lamborghini Autentica Grand Prix (Asphalt Legends Unite Expansion Update - key)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Lamborghini Autentica Showcase (blueprints and Epic Import Parts)"
         }
       ]
     }
