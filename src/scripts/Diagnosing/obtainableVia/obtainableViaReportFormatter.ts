@@ -1,93 +1,93 @@
-import type {
-  Bucket,
-  BucketCounts,
-  CarRecord,
-} from '@/types/scripts/carData/obtainableVia';
+import { BUCKETS } from '@/scripts/Diagnosing/obtainableVia/obtainableViaCarUtils';
+import { countBuckets, groupByClass } from '@/scripts/Diagnosing/obtainableVia/obtainableViaReportUtils';
+import type { Bucket, CarRecord } from '@/types/scripts/carData/obtainableVia';
 
-const BUCKET_LABELS: Record<Bucket, string> = {
+export const BUCKET_LABELS: Record<Bucket, string> = {
   newFormat: 'NEW FORMAT',
   partial: 'PARTIAL',
   oldFormat: 'OLD FORMAT',
-  missing: 'MISSING',
+  empty: 'EMPTY []',
+  null: 'NULL',
+  noField: 'NO FIELD',
 };
 
-function formatCounts(
-  title: string,
-  counts: BucketCounts,
-  total: number
-): string[] {
-  return [
-    title,
-    `  Total:       ${total}`,
-    `  New format:  ${counts.newFormat}`,
-    `  Partial:     ${counts.partial}`,
-    `  Old format:  ${counts.oldFormat}`,
-    `  Missing:     ${counts.missing}`,
-  ];
+const TABLE_HEADS = ['Total', 'New', 'Partial', 'Old', 'Empty', 'Null', 'NoField', 'Missing'];
+
+export const countMoved = (cars: CarRecord[]): number =>
+  cars.filter((car) => !car.inCarJson && car.bucket !== 'noField').length;
+
+export function countSummary(cars: CarRecord[]): string {
+  const counts = countBuckets(cars);
+  return BUCKETS.map((bucket) => `${BUCKET_LABELS[bucket]} ${counts[bucket]}`).join(' · ');
 }
 
-function formatCar(car: CarRecord): string[] {
-  const status = BUCKET_LABELS[car.bucket];
-
-  return [
-    `[${status}] [${car.carClass}] ${car.brand} ${car.model}`,
-    '',
-  ];
+function tableRow(title: string, cars: CarRecord[]): string {
+  const counts = countBuckets(cars);
+  const missing = counts.empty + counts.null + counts.noField;
+  const values = [cars.length, ...BUCKETS.map((bucket) => counts[bucket]), missing];
+  return title.padEnd(16) + values.map((value) => String(value).padStart(8)).join('');
 }
 
-export function formatReport(
+function carLine(car: CarRecord, newCars: Set<CarRecord>, showClass = false): string {
+  const tag = `[${BUCKET_LABELS[car.bucket]}]`.padEnd(14);
+  const carClass = showClass ? `${car.carClass}  ` : '';
+  const notes = `${newCars.has(car) ? '  (new)' : ''}${car.inCarJson ? '  (still in car.json)' : ''}`;
+  return `${tag}${carClass}${car.brand} ${car.model}${notes}`;
+}
+
+export function formatSummary(
   currentUpdate: string,
   generated: string,
   allCars: CarRecord[],
-  allCounts: BucketCounts,
   mainListCars: CarRecord[],
-  mainCounts: BucketCounts,
-  newUpdateCars: CarRecord[],
-  updateCounts: BucketCounts
+  newUpdateCars: CarRecord[]
 ): string {
-  const lines: string[] = [
-    'OBTAINABLE VIA REPORT',
-    `Current update: ${currentUpdate}`,
-    `Generated: ${generated}`,
+  const newCars = new Set(newUpdateCars);
+
+  return [
+    'OBTAINABLE VIA — SUMMARY',
+    `Current update: ${currentUpdate} · Generated: ${generated}`,
+    `Moved to obtainableVia.json: ${countMoved(allCars)} of ${allCars.length}`,
     '',
-    ...formatCounts('ALL CARS', allCounts, allCars.length),
+    ''.padEnd(16) + TABLE_HEADS.map((head) => head.padStart(8)).join(''),
+    tableRow('All cars', allCars),
+    tableRow('Main list', mainListCars),
+    tableRow('Newest update', newUpdateCars),
+    '',
+    ...groupByClass(allCars).map(({ carClass, cars }) => tableRow(`Class ${carClass}`, cars)),
+    '',
+    `NEWEST UPDATE CARS — ${currentUpdate.toUpperCase()} (${newUpdateCars.length})`,
+    ...groupByClass(newUpdateCars).flatMap(({ cars }) => cars.map((car) => carLine(car, newCars, true))),
     '',
     'STATUS KEY',
     '[NEW FORMAT]  Uses the new grouped structure. This does not mean acquisition research is complete.',
     '[PARTIAL]     Uses the grouped structure, but some methods are still plain strings.',
     '[OLD FORMAT]  Still uses the previous structure.',
-    '[MISSING]     No obtainableVia information is present.',
+    '[EMPTY []]    obtainableVia is an empty array.',
+    '[NULL]        obtainableVia is null.',
+    '[NO FIELD]    No obtainableVia in car.json or obtainableVia.json.',
+    'Missing = Empty + Null + NoField.',
     '',
     'NOTES',
-    'Cars are alphabetized by brand and model.',
-    'The main list excludes cars introduced in the current update.',
-    'The newest update section identifies cars by their update of introduction,',
-    'not by when their acquisition events become available.',
-    '',
-    ...formatCounts('MAIN LIST', mainCounts, mainListCars.length),
-    '',
-    'MAIN LIST CARS (ALPHABETICAL)',
-    '',
-  ];
+    'Each class has its own file (classD.txt to classS.txt), alphabetized by brand and model.',
+    '"(new)" marks cars introduced in the current update (they are left out of the main list).',
+    '"(still in car.json)" marks cars not yet moved to obtainableVia.json.',
+  ].join('\n') + '\n';
+}
 
-  for (const car of mainListCars) {
-    lines.push(...formatCar(car));
-  }
+export function formatClassFile(
+  carClass: string,
+  generated: string,
+  cars: CarRecord[],
+  newUpdateCars: CarRecord[]
+): string {
+  const newCars = new Set(newUpdateCars);
 
-  lines.push(
-    '============================================================',
-    `NEWEST UPDATE — ${currentUpdate.toUpperCase()}`,
-    '============================================================',
+  return [
+    `OBTAINABLE VIA — CLASS ${carClass} (${cars.length})`,
+    `Generated: ${generated} · Moved to obtainableVia.json: ${countMoved(cars)} of ${cars.length}`,
+    countSummary(cars),
     '',
-    ...formatCounts('NEWEST UPDATE TOTALS', updateCounts, newUpdateCars.length),
-    '',
-    'NEWEST UPDATE CARS (ALPHABETICAL)',
-    ''
-  );
-
-  for (const car of newUpdateCars) {
-    lines.push(...formatCar(car));
-  }
-
-  return lines.join('\n');
+    ...cars.map((car) => carLine(car, newCars)),
+  ].join('\n') + '\n';
 }

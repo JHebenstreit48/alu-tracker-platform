@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import type { GarageCar } from '@/types/scripts';
 import { findGarageCarFiles, findGarageDuplicates, findGarageGaps, readGarageCar } from '@/utils/scripts/carData';
-import { compareGarageOrder, GARAGE_CLASSES, garageRow } from './compareGarageOrder';
+import { compareGarageOrder, GARAGE_CLASSES, garageRow } from '@/scripts/Diagnosing/garageOrder/compareGarageOrder';
 
 const SEEDS_DIR = path.resolve(__dirname, '../../../seeds/cars');
 const OUT_DIR = path.resolve(__dirname, '../../../../lists/garageOrder');
@@ -20,6 +20,11 @@ function writeClassJson(numbered: GarageCar[]): void {
   }
 }
 
+function writeText(name: string, text: string): void {
+  fs.writeFileSync(path.join(OUT_DIR, name), text);
+  console.log(`  ${name} (${text.split('\n').length - 1} lines)`);
+}
+
 function main(): void {
   const cars = findGarageCarFiles(SEEDS_DIR)
     .map((file) => readGarageCar(file, SEEDS_DIR))
@@ -32,15 +37,15 @@ function main(): void {
   const gaps = findGarageGaps(new Set(numbered.map((c) => c.order ?? 0)), total);
   const duplicates = findGarageDuplicates(numbered);
   const compare = compareGarageOrder(cars);
+  const generated = new Date().toLocaleString();
 
   const lines: string[] = [
-    `GARAGE ORDER — generated ${new Date().toLocaleString()}`,
+    `GARAGE ORDER — SUMMARY · generated ${generated}`,
     `Cars in database: ${total} · with garageOrder: ${numbered.length} · without: ${unnumbered.length}`,
     `Garage numbers: 1–${total} · highest used: ${max}${max > total ? ' ⚠️ above car count' : ''} · missing numbers: ${gaps.count}`,
-    ...compare.lines,
+    'Each class has its own file (classD.txt to classS.txt).',
     '',
-    '── Numbered cars ──',
-    ...numbered.map((c) => garageRow(c.order, c.carClass, c.name)),
+    ...compare.lines,
     '',
     `── Gaps (numbers 1–${total} no car has yet) ──`,
     gaps.text || 'none',
@@ -57,11 +62,15 @@ function main(): void {
   }
 
   fs.mkdirSync(OUT_DIR, { recursive: true });
-  fs.writeFileSync(path.join(OUT_DIR, 'garage-order.txt'), lines.join('\n') + '\n');
-  if (WRITE_JSON) writeClassJson(numbered);
-  console.log(`Wrote lists/garageOrder/garage-order.txt${WRITE_JSON ? ' and json/ClassD–ClassS.json' : ''}`);
+  console.log(`Wrote to lists/garageOrder:`);
+  writeText('summary.txt', lines.join('\n') + '\n');
+  GARAGE_CLASSES.forEach((carClass) => writeText(`class${carClass}.txt`, compare.classFile(carClass, generated)));
+  if (WRITE_JSON) {
+    writeClassJson(numbered);
+    console.log('  json/ClassD.json to json/ClassS.json');
+  }
   console.log(`  ${total} cars · ${numbered.length} numbered · ${unnumbered.length} without · ${gaps.count} gaps · ${outOfRange.length} out of range · ${duplicates.length} duplicates`);
-  if (compare.summary) console.log(compare.summary);
+  console.log(compare.summary);
 }
 
 main();
