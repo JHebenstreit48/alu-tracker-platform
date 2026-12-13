@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/V/VandaElectrics/dendrobium.webp",
   "class": "A",
+  "garageOrder": 220,
   "brand": "Vanda Electrics",
   "model": "Dendrobium",
   "normalizedKey": "vanda_electrics_dendrobium",
@@ -11,16 +12,13 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["Singapore"],
-  "epics": 16,
   "obtainableVia": ["Garage Level 17"],
   "added": "King of the Fall",
-  "addedWith": null,
   "addedDate": "15/10/2019",
   "blueprints1Star": 50,
   "blueprints2Star": 23,
   "blueprints3Star": 27,
   "blueprints4Star": 36,
   "blueprints5Star": 52,
-  "blueprints6Star": 62,
-  "Tags": "Electric; Europe"
+  "blueprints6Star": 62
 }

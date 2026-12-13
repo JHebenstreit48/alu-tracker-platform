@@ -126,6 +126,36 @@
     "folder": "F/FormulaE/A/gen4"
   },
   {
+    "garageOrder": 218,
+    "name": "Lamborghini Aventador SVJ Roadster",
+    "normalizedKey": "lamborghini_aventador_svj_roadster",
+    "folder": "L/Lamborghini/A/AventadorSVJRoadster"
+  },
+  {
+    "garageOrder": 219,
+    "name": "Porsche 918 Spyder",
+    "normalizedKey": "porsche_918_spyder",
+    "folder": "P/Porsche/A/918Spyder"
+  },
+  {
+    "garageOrder": 220,
+    "name": "Vanda Electrics Dendrobium",
+    "normalizedKey": "vanda_electrics_dendrobium",
+    "folder": "V/VandaElectrics/A/Dendrobium"
+  },
+  {
+    "garageOrder": 221,
+    "name": "Pagani Zonda Cinque",
+    "normalizedKey": "pagani_zonda_cinque",
+    "folder": "P/Pagani/A/ZondaCinque"
+  },
+  {
+    "garageOrder": 222,
+    "name": "Peugeot 9X8",
+    "normalizedKey": "peugeot_9x8",
+    "folder": "P/Peugeot/A/9X8"
+  },
+  {
     "garageOrder": 223,
     "name": "Aston Martin DBS GT Zagato",
     "normalizedKey": "aston_martin_dbs_gt_zagato",

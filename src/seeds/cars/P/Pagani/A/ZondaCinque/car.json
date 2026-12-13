@@ -2,6 +2,7 @@
   "id": 6,
   "image": "/images/cars/P/Pagani/zondacinque.webp",
   "class": "A",
+  "garageOrder": 221,
   "brand": "Pagani",
   "model": "Zonda Cinque",
   "normalizedKey": "pagani_zonda_cinque",
