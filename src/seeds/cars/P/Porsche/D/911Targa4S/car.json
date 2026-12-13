@@ -12,47 +12,6 @@
   "rarity": "Rare",
   "stars": 4,
   "country": ["Germany"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Drive Syndicate",
-          "name": "Koenigsegg Jesko (Summer Update)",
-          "start": "2019-07-26",
-          "end": "2019-09-02"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Multiplayer",
-          "section": "League Card Packs",
-          "name": "Bronze Pack and other multiplayer packs (until Asphalt Legends Unite Expansion Update)"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "D+",
-          "from": ["Class D Cup", "Deluxe Class Cup"]
-        },
-        {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 3 (see Legend Store page: Credits dropdown)"
-        }
-      ]
-    }
-  ],
   "addedDate": "18/06/2019",
   "blueprints1Star": 30,
   "blueprints2Star": 23,

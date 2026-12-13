@@ -12,39 +12,6 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["France"],
-  "obtainableVia": [
-    {
-      "status": "upcoming",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "name": "Christmas Spotlight (Shell & Snow Season)",
-          "start": "2026-12-23",
-          "end": "2027-01-21"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
-        {
-          "area": "Legend Pass",
-          "section": "Ultimate Pass",
-          "name": "Shell & Snow Season (Tier 3 - 8 blueprints)",
-          "start": "2026-12-10",
-          "end": "2027-01-07"
-        },
-        {
-          "area": "Legend Pass",
-          "section": "Season Pass",
-          "name": "Shell & Snow Season Free Pass (Tier 3 - 1 blueprint)",
-          "start": "2026-12-10",
-          "end": "2027-01-07"
-        }
-      ]
-    }
-  ],
   "addedDate": "09/12/2026",
   "blueprints1Star": 15,
   "blueprints2Star": 20,

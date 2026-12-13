@@ -12,52 +12,6 @@
   "rarity": "Rare",
   "stars": 4,
   "country": ["Italy"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "1 vs. 1 Tournament",
-          "name": "Italian Season Update"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Car Hunt",
-          "name": "Legacy of Speed Season",
-          "start": "2025-07-24",
-          "end": "2025-08-05"
-        },
-        {
-          "area": "Multiplayer",
-          "section": "League Card Packs",
-          "name": "Gold, Platinum & Legend League Packs (Carnival Rush Update, 6 months)"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "D+",
-          "from": ["Class D Cup", "Deluxe Class Cup"]
-        },
-        {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 41 (see Legend Store page: Credits dropdown)"
-        }
-      ]
-    }
-  ],
   "addedDate": "05/04/2021",
   "blueprints1Star": 30,
   "blueprints2Star": 23,

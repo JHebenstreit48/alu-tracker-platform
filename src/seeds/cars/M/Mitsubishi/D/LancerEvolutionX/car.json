@@ -12,48 +12,6 @@
   "rarity": "Uncommon",
   "stars": 3,
   "country": ["Japan"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "name": "Soft Launch"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "D",
-          "from": ["Class D Cup", "Open Class Cup"]
-        },
-        {
-          "area": "Career",
-          "section": "Tutorial",
-          "name": "Starter Car"
-        },
-        {
-          "area": "Career",
-          "section": "Campaign",
-          "name": "Campaign"
-        },
-        {
-          "area": "Shop",
-          "section": "Card Packs",
-          "name": "Classic Pack"
-        },
-        {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 1 (see Legend Store page: Credits dropdown)"
-        }
-      ]
-    }
-  ],
   "addedDate": "26/02/2018",
   "blueprints1Star": 5,
   "blueprints2Star": 8,

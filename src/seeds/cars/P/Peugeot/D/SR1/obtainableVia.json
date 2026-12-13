@@ -1,0 +1,44 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Car Hunt Start (Oct 5 - 13) and Riot (Oct 13 - 17) - Around the World Update (year to confirm)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Bronze, Silver & Gold League Packs, except Triumph rewards (Carnival Rush Update, 6 months)"
+        }
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Sponsorships",
+          "name": "Sponsorship contracts (from Festive Sparks and Dragon Race Update)"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "Season Series",
+          "name": "Season Series Card Packs (from Korean Spring Update)"
+        },
+        {
+          "area": "Shop",
+          "section": "Gauntlet Market",
+          "currency": "Gauntlet Credits",
+          "name": "500 per blueprint, up to 12 per refresh"
+        }
+      ]
+    }
+  ]
+}

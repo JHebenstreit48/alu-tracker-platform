@@ -1,0 +1,24 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Grand Prix (American Season)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Grand Prix",
+        "Key Hunt"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Endurance Showdown TLE",
+        "Shop"
+      ]
+    }
+  ]
+}
