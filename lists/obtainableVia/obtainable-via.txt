@@ -1,13 +1,13 @@
 OBTAINABLE VIA REPORT
 Current update: December 2026
-Generated: 12/12/2026, 11:49:57 AM
+Generated: 12/13/2026, 12:56:35 PM
 
 ALL CARS
   Total:       364
-  New format:  204
-  Partial:     47
-  Old format:  75
-  Missing:     38
+  New format:  205
+  Partial:     46
+  Old format:  74
+  Missing:     39
 
 STATUS KEY
 [NEW FORMAT]  Uses the new grouped structure. This does not mean acquisition research is complete.
@@ -23,10 +23,10 @@ not by when their acquisition events become available.
 
 MAIN LIST
   Total:       356
-  New format:  198
-  Partial:     47
-  Old format:  75
-  Missing:     36
+  New format:  199
+  Partial:     46
+  Old format:  74
+  Missing:     37
 
 MAIN LIST CARS (ALPHABETICAL)
 
@@ -38,7 +38,7 @@ MAIN LIST CARS (ALPHABETICAL)
 
 [NEW FORMAT] [D] Alfa Romeo Giulia GTAm
 
-[PARTIAL] [B] Apex AP-0
+[NEW FORMAT] [B] Apex AP-0
 
 [PARTIAL] [B] Apollo Evo
 
@@ -388,7 +388,7 @@ MAIN LIST CARS (ALPHABETICAL)
 
 [OLD FORMAT] [A] Lamborghini Aventador SVJ Roadster
 
-[OLD FORMAT] [S] Lamborghini Centenario
+[MISSING] [S] Lamborghini Centenario
 
 [NEW FORMAT] [D] Lamborghini Countach 25th Anniversary
 

@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/L/Lamborghini/aventadorj.webp",
   "class": "A",
+  "garageOrder": 226,
   "brand": "Lamborghini",
   "model": "Aventador J",
   "normalizedKey": "lamborghini_aventador_j",

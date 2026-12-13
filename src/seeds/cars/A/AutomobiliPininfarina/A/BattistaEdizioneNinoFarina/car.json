@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/AutomobiliPininfarina/battistaedizioneninofarina.webp",
   "class": "A",
+  "garageOrder": 225,
   "brand": "Automobili Pininfarina",
   "model": "Battista Edizione Nino Farina",
   "normalizedKey": "automobili_pininfarina_battista_edizione_nino_farina",
@@ -12,18 +13,6 @@
   "stars": 6,
   "country": ["Italy"],
   "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Tour",
-          "name": "Automobili Pininfarina Battista Edizione Nino Farina Tours (Mid-Season Update)",
-          "start": "2024-11-12",
-          "end": "2024-11-20"
-        }
-      ]
-    },
     {
       "status": "inactive",
       "methods": [
@@ -54,6 +43,18 @@
           "name": "Easter Eggstravaganza - rerun (Porsche of Legends Update)",
           "start": "2026-04-03",
           "end": "2026-04-12"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Tour",
+          "name": "Automobili Pininfarina Battista Edizione Nino Farina Tours (Mid-Season Update)",
+          "start": "2024-11-12",
+          "end": "2024-11-20"
         }
       ]
     }
