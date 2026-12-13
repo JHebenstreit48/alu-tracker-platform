@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/F/Ferrari/f8tributo.webp",
   "class": "A",
+  "garageOrder": 245,
   "brand": "Ferrari",
   "model": "F8 Tributo",
   "normalizedKey": "ferrari_f8_tributo",
@@ -11,7 +12,6 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["Italy"],
-  "epics": 16,
   "obtainableVia": ["Garage Level 35"],
   "added": "Ferrari Season",
   "addedWith": "SE",
@@ -21,7 +21,5 @@
   "blueprints3Star": 27,
   "blueprints4Star": 36,
   "blueprints5Star": 52,
-  "blueprints6Star": 62,
-  "Garage_Lvl": 35,
-  "Tags": "Europe"
+  "blueprints6Star": 62
 }
