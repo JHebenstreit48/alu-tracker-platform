@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/R/Raesr/tachyonspeed.webp",
   "class": "S",
+  "garageOrder": 277, 
   "brand": "Raesr",
   "model": "Tachyon Speed",
   "normalizedKey": "raesr_tachyon_speed",

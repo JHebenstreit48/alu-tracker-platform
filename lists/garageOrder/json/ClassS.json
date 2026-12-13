@@ -24,6 +24,30 @@
     "folder": "I/Icona/S/VulcanoTitanium"
   },
   {
+    "garageOrder": 276,
+    "name": "W Motors Lykan HyperSport",
+    "normalizedKey": "w_motors_lykan_hypersport",
+    "folder": "W/WMotors/S/LykanHyperSport"
+  },
+  {
+    "garageOrder": 277,
+    "name": "Raesr Tachyon Speed",
+    "normalizedKey": "raesr_tachyon_speed",
+    "folder": "R/Raesr/S/TachyonSpeed"
+  },
+  {
+    "garageOrder": 278,
+    "name": "Lamborghini Veneno",
+    "normalizedKey": "lamborghini_veneno",
+    "folder": "L/Lamborghini/S/Veneno"
+  },
+  {
+    "garageOrder": 279,
+    "name": "ATS Automobili GT",
+    "normalizedKey": "ats_automobili_gt",
+    "folder": "A/ATSAutomobili/S/GT"
+  },
+  {
     "garageOrder": 280,
     "name": "Jaguar XJ220S TWR",
     "normalizedKey": "jaguar_xj220s_twr",

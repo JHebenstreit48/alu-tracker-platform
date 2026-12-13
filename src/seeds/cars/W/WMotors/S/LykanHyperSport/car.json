@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/W/WMotors/lykanhypersport.webp",
   "class": "S",
+  "garageOrder": 276,
   "brand": "W Motors",
   "model": "Lykan HyperSport",
   "normalizedKey": "w_motors_lykan_hypersport",
@@ -11,15 +12,12 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["United Arab Emirates"],
-  "epics": 12,
   "obtainableVia": ["Garage Level 16"],
   "added": "Soft Launch",
-  "addedWith": null,
   "addedDate": "26/02/2018",
   "blueprints1Star": 40,
   "blueprints2Star": 13,
   "blueprints3Star": 16,
   "blueprints4Star": 25,
-  "blueprints5Star": 39,
-  "Tags": "Asia; Hyper"
+  "blueprints5Star": 39
 }
