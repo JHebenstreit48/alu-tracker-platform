@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Database for all ALU car data",
   "main": "dist/index.js",
-    "scripts": {
+  "scripts": {
     "seed:cars": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importCars.ts",
     "seed:cars:selected": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importCarsSelected.ts",
     "seed:images": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importCarImages.ts",
@@ -47,6 +47,17 @@
     "repair:car:all": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --all",
     "repair:car:all:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --all --dry",
     "repair:car:all:report": "ts-node -r tsconfig-paths/register src/scripts/maintenance/repairCar.ts --all --report",
+
+    "migrate:obtainable": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts",
+    "migrate:obtainable:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --dry",
+    "migrate:obtainable:key": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --key",
+    "migrate:obtainable:key:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --key --dry",
+    "migrate:obtainable:brand": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --brand",
+    "migrate:obtainable:brand:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --brand --dry",
+    "migrate:obtainable:class": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --class",
+    "migrate:obtainable:class:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --class --dry",
+    "migrate:obtainable:all": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --all",
+    "migrate:obtainable:all:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/obtainableVia/migrateObtainableVia.ts --all --dry",
 
     "add:spreadsheet-source": "ts-node -r tsconfig-paths/register src/scripts/maintenance/addSpreadsheetSource.ts",
     "remove:mei-new": "ts-node -r tsconfig-paths/register src/scripts/maintenance/removeMei/removeMeiFromNewCars.ts",

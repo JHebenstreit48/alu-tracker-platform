@@ -162,6 +162,42 @@
     "folder": "A/AstonMartin/A/DBSGTZagato"
   },
   {
+    "garageOrder": 224,
+    "name": "McLaren 570S Spider",
+    "normalizedKey": "mclaren_570s_spider",
+    "folder": "M/McLaren/A/570SSpider"
+  },
+  {
+    "garageOrder": 225,
+    "name": "Automobili Pininfarina Battista Edizione Nino Farina",
+    "normalizedKey": "automobili_pininfarina_battista_edizione_nino_farina",
+    "folder": "A/AutomobiliPininfarina/A/BattistaEdizioneNinoFarina"
+  },
+  {
+    "garageOrder": 226,
+    "name": "Lamborghini Aventador J",
+    "normalizedKey": "lamborghini_aventador_j",
+    "folder": "L/Lamborghini/A/AventadorJ"
+  },
+  {
+    "garageOrder": 227,
+    "name": "Peugeot Onyx",
+    "normalizedKey": "peugeot_onyx",
+    "folder": "P/Peugeot/A/Onyx"
+  },
+  {
+    "garageOrder": 228,
+    "name": "Pagani Zonda R",
+    "normalizedKey": "pagani_zonda_r",
+    "folder": "P/Pagani/A/ZondaR"
+  },
+  {
+    "garageOrder": 229,
+    "name": "McLaren Sabre",
+    "normalizedKey": "mclaren_sabre",
+    "folder": "M/McLaren/A/Sabre"
+  },
+  {
     "garageOrder": 230,
     "name": "Glickenhaus 007S",
     "normalizedKey": "glickenhaus_007s",

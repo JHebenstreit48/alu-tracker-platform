@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/P/Peugeot/onyx.webp",
   "class": "A",
+  "garageOrder": 227,
   "brand": "Peugeot",
   "model": "Onyx",
   "normalizedKey": "peugeot_onyx",
@@ -13,12 +14,18 @@
   "country": ["France"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Daily Events",
-          "section": "Unleashed",
-          "name": "Peugeot Onyx (Full Throttle Update)"
+          "area": "Career",
+          "section": "Campaign",
+          "name": "Heatwave Season (1 blueprint)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 53 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -53,27 +60,21 @@
           "name": "Tekken 8 Spotlight (Brawl of the Deep Update)",
           "start": "2026-10-14",
           "end": "2026-11-11"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
+        },
         {
           "area": "Special Events",
           "section": "Starway",
           "name": "Peugeot Onyx Starway (recurring, from New Breed Rivals Update - playable until 5 stars, 188 blueprints)"
-        },
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
         {
-          "area": "Career",
-          "section": "Campaign",
-          "name": "Heatwave Season (1 blueprint)"
-        },
-        {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 53 (see Legend Store page: Credits dropdown)"
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Peugeot Onyx (Full Throttle Update)"
         }
       ]
     }

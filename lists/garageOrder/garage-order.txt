@@ -1,13 +1,13 @@
-GARAGE ORDER — generated 12/13/2026, 12:35:24 PM
-Cars in database: 364 · with garageOrder: 294 · without: 70
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 70
+GARAGE ORDER — generated 12/13/2026, 1:22:14 PM
+Cars in database: 364 · with garageOrder: 300 · without: 64
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 64
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 294 · 🔄 need a new number: 0 · ☐ still to add: 70
+✅ correct: 300 · 🔄 need a new number: 0 · ☐ still to add: 64
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
   Class B: ✅ 29 · 🔄 0 · ☐ 54
-  Class A: ✅ 59 · 🔄 0 · ☐ 16
+  Class A: ✅ 65 · 🔄 0 · ☐ 10
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
 ── Need a new number (0): correct number, then what the file says ──
@@ -188,6 +188,12 @@ Problems in correctGarageOrder.ts: none
  221  A  Pagani Zonda Cinque
  222  A  Peugeot 9X8
  223  A  Aston Martin DBS GT Zagato
+ 224  A  McLaren 570S Spider
+ 225  A  Automobili Pininfarina Battista Edizione Nino Farina
+ 226  A  Lamborghini Aventador J
+ 227  A  Peugeot Onyx
+ 228  A  Pagani Zonda R
+ 229  A  McLaren Sabre
  230  A  Glickenhaus 007S
  231  A  Citroën GT by Citroën
  232  A  Porsche 935 (2019)
@@ -315,7 +321,7 @@ Problems in correctGarageOrder.ts: none
  364  S  Bugatti Tourbillon
 
 ── Gaps (numbers 1–364 no car has yet) ──
-114-120, 122-128, 130-131, 134-147, 151-159, 173-183, 185-188, 224-229, 242-247, 261-263, 271
+114-120, 122-128, 130-131, 134-147, 151-159, 173-183, 185-188, 242-247, 261-263, 271
 
 ── Out of range (not 1–364) ──
 none
@@ -323,7 +329,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (70) ──
+── Without garageOrder (64) ──
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
   B  Arash AF10  [arash_af10]
@@ -332,7 +338,6 @@ none
   B  Aston Martin One-77  [aston_martin_one_77]
   B  Aston Martin Valour  [aston_martin_valour]
   B  Aston Martin Vantage GT12  [aston_martin_vantage_gt12]
-  A  Automobili Pininfarina Battista Edizione Nino Farina  [automobili_pininfarina_battista_edizione_nino_farina]
   B  BMW M4 GT3  [bmw_m4_gt3]
   B  Cadillac Cien Concept  [cadillac_cien_concept]
   B  Drako GTE  [drako_gte]
@@ -359,7 +364,6 @@ none
   B  Jaguar F-Type SVR  [jaguar_f_type_svr]
   A  Jaguar XJR-9  [jaguar_xjr_9]
   B  Kepler Motion  [kepler_motion]
-  A  Lamborghini Aventador J  [lamborghini_aventador_j]
   A  Lamborghini Countach LPI 800-4  [lamborghini_countach_lpi_800_4]
   B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
   B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
@@ -371,18 +375,14 @@ none
   A  Lexus Electrified Sport Concept  [lexus_electrified_sport_concept]
   B  Lotus Evija  [lotus_evija]
   B  Maserati MC20  [maserati_mc20]
-  A  McLaren 570S Spider  [mclaren_570s_spider]
   B  McLaren 750S Coupé  [mclaren_750s_coupe]
   B  McLaren 765LT  [mclaren_765lt]
   B  McLaren Artura  [mclaren_artura]
   B  McLaren Elva  [mclaren_elva]
   B  McLaren F1 LM  [mclaren_f1_lm]
-  A  McLaren Sabre  [mclaren_sabre]
   B  Nissan GT-R50 Italdesign  [nissan_gt_r50_italdesign]
   B  Nissan R390 GT1  [nissan_r390_gt1]
   A  Pagani Utopia Coupe  [pagani_utopia_coupe]
-  A  Pagani Zonda R  [pagani_zonda_r]
-  A  Peugeot Onyx  [peugeot_onyx]
   B  Porsche 718 Cayman Pac-Man Edition  [porsche_718_cayman_pac_man_edition]
   B  Porsche 911 GT1 Evolution  [porsche_911_gt1_evolution]
   B  Porsche 911 GT3 RS  [porsche_911_gt3_rs]

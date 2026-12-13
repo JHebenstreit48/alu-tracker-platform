@@ -2,6 +2,7 @@
   "id": 5,
   "image": "/images/cars/P/Pagani/zondar.webp",
   "class": "A",
+  "garageOrder": 228,
   "brand": "Pagani",
   "model": "Zonda R",
   "normalizedKey": "pagani_zonda_r",
@@ -14,22 +15,12 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Pagani Zonda R (Festive Season Update - key)"
-        },
-        {
-          "area": "Passes",
-          "section": "Season Pass",
-          "name": "Festive Season Free Pass (1 blueprint)"
-        },
-        {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Festive Season (5 blueprints, in-app purchase)"
+          "area": "Login Rewards",
+          "section": "New Player",
+          "name": "New Player key"
         }
       ]
     },
@@ -84,12 +75,22 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Login Rewards",
-          "section": "New Player",
-          "name": "New Player key"
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Pagani Zonda R (Festive Season Update - key)"
+        },
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "Festive Season Free Pass (1 blueprint)"
+        },
+        {
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Festive Season (5 blueprints, in-app purchase)"
         }
       ]
     }
