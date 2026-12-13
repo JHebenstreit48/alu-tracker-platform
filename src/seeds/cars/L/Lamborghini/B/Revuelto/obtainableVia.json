@@ -1,0 +1,29 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Lamborghini Revuelto Special Event (2023 European Season Update - main car, key at Stage 1, 30+ blueprints from stages and progression)",
+          "start": "2023-03-30",
+          "end": "2023-04-26"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Racing Around the World (Pinnacle of Speed Update - support car, plus Sonic Market)",
+          "currency": "Racing Tokens",
+          "start": "2025-05-29",
+          "end": "2025-06-26"
+        }
+      ]
+    }
+  ]
+}

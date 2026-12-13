@@ -1,6 +1,7 @@
 import car from '@/seeds/cars/P/Puritalia/B/Berlinetta/car.json';
+import obtainableVia from '@/seeds/cars/P/Puritalia/B/Berlinetta/obtainableVia.json';
 import stats from '@/seeds/cars/P/Puritalia/B/Berlinetta/stats';
 import upgrades from '@/seeds/cars/P/Puritalia/B/Berlinetta/upgrades';
 import deltas from '@/seeds/cars/P/Puritalia/B/Berlinetta/deltas';
 
-export default {...car, ...stats, ...upgrades, ...deltas};
+export default {...car, ...obtainableVia, ...stats, ...upgrades, ...deltas};

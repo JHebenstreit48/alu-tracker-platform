@@ -1,0 +1,29 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Special Event (European Season)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Grand Prix (Raging Bull Season Update)",
+        "Mayhem Event"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Showroom - Special Event (Garage Level 17)"
+      ]
+    },
+    {
+      "status": "upcoming",
+      "methods": [
+        "Time Limited Event (Audi Season)"
+      ]
+    }
+  ]
+}

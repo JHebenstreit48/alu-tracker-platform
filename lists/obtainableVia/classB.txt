@@ -1,87 +1,87 @@
 OBTAINABLE VIA — CLASS B (83)
-Generated: 12/13/2026, 3:01:06 PM · Moved to obtainableVia.json: 0 of 83
-NEW FORMAT 41 · PARTIAL 10 · OLD FORMAT 16 · EMPTY [] 12 · NULL 1 · NO FIELD 3
+Generated: 12/13/2026, 5:26:41 PM · Moved to obtainableVia.json: 83 of 83
+NEW FORMAT 41 · PARTIAL 10 · OLD FORMAT 16 · EMPTY [] 16 · NULL 0 · NO FIELD 0
 
-[NEW FORMAT]  Apex AP-0  (still in car.json)
-[PARTIAL]     Apollo Evo  (still in car.json)
-[NEW FORMAT]  Apollo IE  (still in car.json)
-[OLD FORMAT]  Apollo N  (still in car.json)
-[NEW FORMAT]  Arash AF10  (still in car.json)
-[NEW FORMAT]  Arash AF8 Falcon Edition  (still in car.json)
-[NEW FORMAT]  Ares Panther  (still in car.json)
-[NEW FORMAT]  Aston Martin DB11  (still in car.json)
-[NEW FORMAT]  Aston Martin DB12  (still in car.json)
-[NEW FORMAT]  Aston Martin DBS Superleggera  (still in car.json)
-[PARTIAL]     Aston Martin One-77  (still in car.json)
-[NEW FORMAT]  Aston Martin Valiant  (new)  (still in car.json)
-[OLD FORMAT]  Aston Martin Valour  (still in car.json)
-[PARTIAL]     Aston Martin Vantage GT12  (still in car.json)
-[NEW FORMAT]  BMW M Hybrid V8  (still in car.json)
-[NEW FORMAT]  BMW M4 GT3  (still in car.json)
-[PARTIAL]     Cadillac Cien Concept  (still in car.json)
-[NEW FORMAT]  Chevrolet Corvette Grand Sport  (still in car.json)
-[PARTIAL]     Drako GTE  (still in car.json)
-[NEW FORMAT]  Exotic Rides W70  (still in car.json)
-[NEW FORMAT]  Ferrari 12 Cilindri  (still in car.json)
-[NEW FORMAT]  Ferrari 296 GT3 Evo  (still in car.json)
-[EMPTY []]    Ferrari 488 Challenge Evo  (still in car.json)
-[OLD FORMAT]  Ferrari 488 GTB  (still in car.json)
-[OLD FORMAT]  Ferrari Enzo Ferrari  (still in car.json)
-[NEW FORMAT]  Ferrari F12 Berlinetta  (still in car.json)
-[OLD FORMAT]  Ferrari F12tdf  (still in car.json)
-[PARTIAL]     Ferrari F50  (still in car.json)
-[NEW FORMAT]  Ferrari Roma  (still in car.json)
-[NEW FORMAT]  Ford GT  (still in car.json)
-[OLD FORMAT]  Ford GT MK II  (still in car.json)
-[EMPTY []]    Ford GT MK IV  (still in car.json)
-[EMPTY []]    Ford Mustang RTR Spec 5 10th Anniversary  (still in car.json)
-[NO FIELD]    Formula E Gen 3 Evo Championship Edition
-[OLD FORMAT]  FV Frangivento GT65  (still in car.json)
-[NEW FORMAT]  Ginetta Akula  (still in car.json)
-[OLD FORMAT]  Glickenhaus 003S  (still in car.json)
-[OLD FORMAT]  Italdesign Zerouno  (still in car.json)
-[NEW FORMAT]  Jaguar F-Type SVR  (still in car.json)
-[NEW FORMAT]  Kepler Motion  (still in car.json)
-[NEW FORMAT]  Lamborghini Asterion  (still in car.json)
-[EMPTY []]    Lamborghini Essenza SCV12  (still in car.json)
-[NEW FORMAT]  Lamborghini Huracán EVO Spyder  (still in car.json)
-[NEW FORMAT]  Lamborghini Huracán STO  (still in car.json)
-[NEW FORMAT]  Lamborghini Invencible  (still in car.json)
-[NEW FORMAT]  Lamborghini Murciélago LP 640 Roadster  (still in car.json)
-[OLD FORMAT]  Lamborghini Reventón Roadster  (still in car.json)
-[NEW FORMAT]  Lamborghini Revuelto  (still in car.json)
-[NEW FORMAT]  Lamborghini SC63  (still in car.json)
-[NEW FORMAT]  Lamborghini Sesto Elemento  (still in car.json)
-[EMPTY []]    Lamborghini Temerario  (still in car.json)
-[NO FIELD]    LEGO Technic BMW M4 GT3 Evo
-[EMPTY []]    LEGO Technic Chevrolet Corvette Stingray  (still in car.json)
-[EMPTY []]    LEGO Technic Lamborghini Revuelto  (still in car.json)
-[EMPTY []]    Lotus E-R9  (still in car.json)
-[NEW FORMAT]  Lotus Evija  (still in car.json)
-[NULL]        Maserati MC20  (still in car.json)
-[EMPTY []]    McLaren 600LT Spider  (still in car.json)
-[PARTIAL]     McLaren 750S Coupé  (still in car.json)
-[NEW FORMAT]  McLaren 765LT  (still in car.json)
-[NEW FORMAT]  McLaren Artura  (still in car.json)
-[NEW FORMAT]  McLaren Elva  (still in car.json)
-[OLD FORMAT]  McLaren F1 LM  (still in car.json)
-[EMPTY []]    McLaren Solus GT  (still in car.json)
-[EMPTY []]    Mercedes-Benz SLR McLaren  (still in car.json)
-[NEW FORMAT]  Nissan GT-R50 Italdesign  (still in car.json)
-[PARTIAL]     Nissan R390 GT1  (still in car.json)
-[NEW FORMAT]  Pagani Huayra R  (still in car.json)
-[PARTIAL]     Porsche 718 Cayman Pac-Man Edition  (still in car.json)
-[OLD FORMAT]  Porsche 911 GT1 Evolution  (still in car.json)
-[OLD FORMAT]  Porsche 911 GT3 RS  (still in car.json)
-[NEW FORMAT]  Porsche 911 GT3 RS (2023)  (still in car.json)
-[NEW FORMAT]  Porsche 911 GTS Coupé  (still in car.json)
-[OLD FORMAT]  Porsche 911 Turbo 50 Years  (still in car.json)
-[NEW FORMAT]  Porsche 917 Living Legend  (still in car.json)
-[EMPTY []]    Porsche 963  (new)  (still in car.json)
-[NEW FORMAT]  Porsche Carrera GT  (still in car.json)
-[NEW FORMAT]  Puritalia Berlinetta  (still in car.json)
-[OLD FORMAT]  SIN R1 550  (still in car.json)
-[NO FIELD]    Toyota GR Super Sport Concept
-[NEW FORMAT]  Toyota Supra RZ Mark IV  (still in car.json)
-[PARTIAL]     Volkswagen W12 Coupé  (still in car.json)
-[OLD FORMAT]  Zenvo TSR-S  (still in car.json)
+[NEW FORMAT]  Apex AP-0
+[PARTIAL]     Apollo Evo
+[NEW FORMAT]  Apollo IE
+[OLD FORMAT]  Apollo N
+[NEW FORMAT]  Arash AF10
+[NEW FORMAT]  Arash AF8 Falcon Edition
+[NEW FORMAT]  Ares Panther
+[NEW FORMAT]  Aston Martin DB11
+[NEW FORMAT]  Aston Martin DB12
+[NEW FORMAT]  Aston Martin DBS Superleggera
+[PARTIAL]     Aston Martin One-77
+[NEW FORMAT]  Aston Martin Valiant  (new)
+[OLD FORMAT]  Aston Martin Valour
+[PARTIAL]     Aston Martin Vantage GT12
+[NEW FORMAT]  BMW M Hybrid V8
+[NEW FORMAT]  BMW M4 GT3
+[PARTIAL]     Cadillac Cien Concept
+[NEW FORMAT]  Chevrolet Corvette Grand Sport
+[PARTIAL]     Drako GTE
+[NEW FORMAT]  Exotic Rides W70
+[NEW FORMAT]  Ferrari 12 Cilindri
+[NEW FORMAT]  Ferrari 296 GT3 Evo
+[EMPTY []]    Ferrari 488 Challenge Evo
+[OLD FORMAT]  Ferrari 488 GTB
+[OLD FORMAT]  Ferrari Enzo Ferrari
+[NEW FORMAT]  Ferrari F12 Berlinetta
+[OLD FORMAT]  Ferrari F12tdf
+[PARTIAL]     Ferrari F50
+[NEW FORMAT]  Ferrari Roma
+[NEW FORMAT]  Ford GT
+[OLD FORMAT]  Ford GT MK II
+[EMPTY []]    Ford GT MK IV
+[EMPTY []]    Ford Mustang RTR Spec 5 10th Anniversary
+[EMPTY []]    Formula E Gen 3 Evo Championship Edition
+[OLD FORMAT]  FV Frangivento GT65
+[NEW FORMAT]  Ginetta Akula
+[OLD FORMAT]  Glickenhaus 003S
+[OLD FORMAT]  Italdesign Zerouno
+[NEW FORMAT]  Jaguar F-Type SVR
+[NEW FORMAT]  Kepler Motion
+[NEW FORMAT]  Lamborghini Asterion
+[EMPTY []]    Lamborghini Essenza SCV12
+[NEW FORMAT]  Lamborghini Huracán EVO Spyder
+[NEW FORMAT]  Lamborghini Huracán STO
+[NEW FORMAT]  Lamborghini Invencible
+[NEW FORMAT]  Lamborghini Murciélago LP 640 Roadster
+[OLD FORMAT]  Lamborghini Reventón Roadster
+[NEW FORMAT]  Lamborghini Revuelto
+[NEW FORMAT]  Lamborghini SC63
+[NEW FORMAT]  Lamborghini Sesto Elemento
+[EMPTY []]    Lamborghini Temerario
+[EMPTY []]    LEGO Technic BMW M4 GT3 Evo
+[EMPTY []]    LEGO Technic Chevrolet Corvette Stingray
+[EMPTY []]    LEGO Technic Lamborghini Revuelto
+[EMPTY []]    Lotus E-R9
+[NEW FORMAT]  Lotus Evija
+[EMPTY []]    Maserati MC20
+[EMPTY []]    McLaren 600LT Spider
+[PARTIAL]     McLaren 750S Coupé
+[NEW FORMAT]  McLaren 765LT
+[NEW FORMAT]  McLaren Artura
+[NEW FORMAT]  McLaren Elva
+[OLD FORMAT]  McLaren F1 LM
+[EMPTY []]    McLaren Solus GT
+[EMPTY []]    Mercedes-Benz SLR McLaren
+[NEW FORMAT]  Nissan GT-R50 Italdesign
+[PARTIAL]     Nissan R390 GT1
+[NEW FORMAT]  Pagani Huayra R
+[PARTIAL]     Porsche 718 Cayman Pac-Man Edition
+[OLD FORMAT]  Porsche 911 GT1 Evolution
+[OLD FORMAT]  Porsche 911 GT3 RS
+[NEW FORMAT]  Porsche 911 GT3 RS (2023)
+[NEW FORMAT]  Porsche 911 GTS Coupé
+[OLD FORMAT]  Porsche 911 Turbo 50 Years
+[NEW FORMAT]  Porsche 917 Living Legend
+[EMPTY []]    Porsche 963  (new)
+[NEW FORMAT]  Porsche Carrera GT
+[NEW FORMAT]  Puritalia Berlinetta
+[OLD FORMAT]  SIN R1 550
+[EMPTY []]    Toyota GR Super Sport Concept
+[NEW FORMAT]  Toyota Supra RZ Mark IV
+[PARTIAL]     Volkswagen W12 Coupé
+[OLD FORMAT]  Zenvo TSR-S

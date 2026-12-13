@@ -1,0 +1,80 @@
+{
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "Garage Level 13"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Classic Pack (Garage Level 13)"
+        },
+        {
+          "area": "Shop",
+          "section": "Car Sponsorship",
+          "name": "7-Day Car Sponsorship"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Starway",
+          "name": "Peugeot Onyx Starway (Audi Season)",
+          "start": "2026-05-27",
+          "end": "2026-06-23"
+        },
+        {
+          "area": "Gifts",
+          "section": "Anniversary Gift",
+          "name": "2nd Anniversary Gift (30 blueprints)",
+          "start": "2020-07-30",
+          "end": "2020-07-30"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "B+",
+          "from": [
+            "Class B Cup"
+          ]
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Car Hunt"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "World Series Packs",
+          "name": "Ghost Mode Gold & Platinum Packs"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Soft Launch Limited-Time Packs",
+          "start": "2018-02-26"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Unleashed",
+          "start": "2018-09-14",
+          "end": "2018-09-21"
+        }
+      ]
+    }
+  ]
+}

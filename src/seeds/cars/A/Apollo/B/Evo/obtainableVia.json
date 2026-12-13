@@ -1,0 +1,23 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Special Event (Wanderlust and Fifth Anniversary Season - Jun 1-29, 2023)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Special Event"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Gauntlet Market",
+        "Tekken 8 Spotlight (Oct 14 - Nov 11, 2026)"
+      ]
+    }
+  ]
+}

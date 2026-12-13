@@ -1,0 +1,34 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "name": "Soft Launch"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "20 Years (Legacy of Speed Update - up to 10 blueprints in Stage 3, 40 in the free 20th Pass at Tier 4, plus the 20th Market for Anniversary Tokens)",
+          "start": "2025-07-24",
+          "end": "2025-08-20"
+        }
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Daily Goals",
+          "section": "Goal Combo",
+          "name": "Complete 6 Daily Goals (5 blueprints until unlocked, then 1 until fully starred; since the Community Update)"
+        }
+      ]
+    }
+  ]
+}

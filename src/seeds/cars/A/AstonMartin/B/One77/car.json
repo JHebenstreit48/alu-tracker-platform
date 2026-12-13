@@ -11,20 +11,6 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["United Kingdom"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": ["Legend Pass (British Tour Season)"]
-    },
-    {
-      "status": "inactive",
-      "methods": ["Car Hunt", "Star Hunt", "Epic Hunt", "Drive Syndicate 16 (Support Car - Jun 2 - Jul 8, 2026)"]
-    },
-    {
-      "status": "current",
-      "methods": ["Garage Level 29", "Legend Store"]
-    }
-  ],
   "addedDate": "07/02/2022",
   "blueprints1Star": 45,
   "blueprints2Star": 17,

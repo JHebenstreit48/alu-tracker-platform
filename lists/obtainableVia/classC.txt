@@ -1,69 +1,69 @@
 OBTAINABLE VIA — CLASS C (65)
-Generated: 12/13/2026, 3:01:06 PM · Moved to obtainableVia.json: 0 of 65
-NEW FORMAT 37 · PARTIAL 7 · OLD FORMAT 15 · EMPTY [] 5 · NULL 0 · NO FIELD 1
+Generated: 12/13/2026, 5:26:41 PM · Moved to obtainableVia.json: 65 of 65
+NEW FORMAT 37 · PARTIAL 7 · OLD FORMAT 15 · EMPTY [] 6 · NULL 0 · NO FIELD 0
 
-[NEW FORMAT]  Acura 2017 NSX  (still in car.json)
-[NEW FORMAT]  Acura NSX GT3 Evo  (still in car.json)
-[NEW FORMAT]  Ares S1  (still in car.json)
-[NEW FORMAT]  Arrinera Hussarya 33  (still in car.json)
-[PARTIAL]     Art Machines by Jannarelly Aella-60  (still in car.json)
-[NEW FORMAT]  Artega Scalo Superelletra  (still in car.json)
-[OLD FORMAT]  Aston Martin DBS 770 Ultimate  (still in car.json)
-[OLD FORMAT]  Aston Martin V12 Speedster  (still in car.json)
-[NEW FORMAT]  ATS Automobili Corsa RRTurbo  (still in car.json)
-[NEW FORMAT]  Audi R8 Coupé V10 Performance Quattro  (still in car.json)
-[NEW FORMAT]  Bentley Mulliner Bacalar  (still in car.json)
-[PARTIAL]     BMW 3.0 CSL Hommage  (still in car.json)
-[NEW FORMAT]  BMW M4 GTS  (still in car.json)
-[OLD FORMAT]  Bolwell MK X Nagari 500  (still in car.json)
-[NEW FORMAT]  Brabham BT62  (still in car.json)
-[NEW FORMAT]  Bugatti EB110  (still in car.json)
-[NEW FORMAT]  Chevrolet Camaro ZL1 50th Edition  (still in car.json)
-[NEW FORMAT]  Chevrolet Corvette Stingray  (still in car.json)
-[NEW FORMAT]  Citroën DS Survolt  (still in car.json)
-[NEW FORMAT]  De Tomaso P900  (still in car.json)
-[NEW FORMAT]  Dodge Challenger SRT8  (still in car.json)
-[NEW FORMAT]  Dodge Charger SRT® Hellcat Redeye Widebody  (still in car.json)
-[OLD FORMAT]  Dodge Viper ACR  (still in car.json)
-[NEW FORMAT]  Donkervoort D8 GTO Individual Series  (still in car.json)
-[NEW FORMAT]  Ferrari 296 GTB  (still in car.json)
-[PARTIAL]     Ferrari 599XX Evo  (still in car.json)
-[NEW FORMAT]  Ferrari Amalfi  (new)  (still in car.json)
-[EMPTY []]    Ferrari Daytona SP3  (still in car.json)
-[OLD FORMAT]  Ferrari F40  (still in car.json)
-[NEW FORMAT]  Ferrari Monza SP1  (still in car.json)
-[NEW FORMAT]  Ford Shelby GR-1  (still in car.json)
-[NEW FORMAT]  Formula E Gen 2 Asphalt Edition  (still in car.json)
-[NEW FORMAT]  Jaguar XE SV Project 8  (still in car.json)
-[NEW FORMAT]  Jaguar XJR-15  (still in car.json)
-[EMPTY []]    Jaguar XKR-S GT  (still in car.json)
-[NEW FORMAT]  Lamborghini Diablo GT  (still in car.json)
-[NEW FORMAT]  Lamborghini Gallardo LP 560-4  (still in car.json)
-[OLD FORMAT]  Lamborghini Miura Concept  (still in car.json)
-[OLD FORMAT]  Lexus LFA Nürburgring Package  (still in car.json)
-[NEW FORMAT]  Lotus Evora Sport 410  (still in car.json)
-[NEW FORMAT]  Lucid Air Sapphire  (still in car.json)
-[NEW FORMAT]  Maserati Alfieri  (still in car.json)
-[PARTIAL]     Maserati MC12  (still in car.json)
-[PARTIAL]     Maserati MC20 GT2  (still in car.json)
-[PARTIAL]     McLaren GT  (still in car.json)
-[NEW FORMAT]  Mercedes-Benz 2022 Showcar Vision AMG  (still in car.json)
-[NEW FORMAT]  Mercedes-Benz AMG GT Black Series  (still in car.json)
-[NEW FORMAT]  Mercedes-Benz AMG GT S  (still in car.json)
-[NO FIELD]    Mercedes-Benz C 63 AMG DTM
-[NEW FORMAT]  Mercedes-Benz CLK-GTR  (still in car.json)
-[NEW FORMAT]  Mitsubishi Lancer Evolution X Tekken Edition  (still in car.json)
-[EMPTY []]    Nissan Z GT4  (still in car.json)
-[OLD FORMAT]  Pininfarina H2 Speed  (still in car.json)
-[OLD FORMAT]  Porsche 718 Cayman GT4 Clubsport  (still in car.json)
-[OLD FORMAT]  Porsche 911 50 Years Porsche Design  (still in car.json)
-[PARTIAL]     Porsche 911 GT3 R Rennsport  (still in car.json)
-[EMPTY []]    Porsche Boxster 25th  (still in car.json)
-[OLD FORMAT]  Porsche Mission R  (still in car.json)
-[EMPTY []]    Porsche Panamera Turbo S  (still in car.json)
-[NEW FORMAT]  Praga Bohema  (still in car.json)
-[OLD FORMAT]  Renault R.S. 01  (still in car.json)
-[OLD FORMAT]  Rezvani Beast X  (still in car.json)
-[OLD FORMAT]  Saleen S1  (still in car.json)
-[OLD FORMAT]  TVR Sagaris  (still in car.json)
-[NEW FORMAT]  Vencer Sarthe  (still in car.json)
+[NEW FORMAT]  Acura 2017 NSX
+[NEW FORMAT]  Acura NSX GT3 Evo
+[NEW FORMAT]  Ares S1
+[NEW FORMAT]  Arrinera Hussarya 33
+[PARTIAL]     Art Machines by Jannarelly Aella-60
+[NEW FORMAT]  Artega Scalo Superelletra
+[OLD FORMAT]  Aston Martin DBS 770 Ultimate
+[OLD FORMAT]  Aston Martin V12 Speedster
+[NEW FORMAT]  ATS Automobili Corsa RRTurbo
+[NEW FORMAT]  Audi R8 Coupé V10 Performance Quattro
+[NEW FORMAT]  Bentley Mulliner Bacalar
+[PARTIAL]     BMW 3.0 CSL Hommage
+[NEW FORMAT]  BMW M4 GTS
+[OLD FORMAT]  Bolwell MK X Nagari 500
+[NEW FORMAT]  Brabham BT62
+[NEW FORMAT]  Bugatti EB110
+[NEW FORMAT]  Chevrolet Camaro ZL1 50th Edition
+[NEW FORMAT]  Chevrolet Corvette Stingray
+[NEW FORMAT]  Citroën DS Survolt
+[NEW FORMAT]  De Tomaso P900
+[NEW FORMAT]  Dodge Challenger SRT8
+[NEW FORMAT]  Dodge Charger SRT® Hellcat Redeye Widebody
+[OLD FORMAT]  Dodge Viper ACR
+[NEW FORMAT]  Donkervoort D8 GTO Individual Series
+[NEW FORMAT]  Ferrari 296 GTB
+[PARTIAL]     Ferrari 599XX Evo
+[NEW FORMAT]  Ferrari Amalfi  (new)
+[EMPTY []]    Ferrari Daytona SP3
+[OLD FORMAT]  Ferrari F40
+[NEW FORMAT]  Ferrari Monza SP1
+[NEW FORMAT]  Ford Shelby GR-1
+[NEW FORMAT]  Formula E Gen 2 Asphalt Edition
+[NEW FORMAT]  Jaguar XE SV Project 8
+[NEW FORMAT]  Jaguar XJR-15
+[EMPTY []]    Jaguar XKR-S GT
+[NEW FORMAT]  Lamborghini Diablo GT
+[NEW FORMAT]  Lamborghini Gallardo LP 560-4
+[OLD FORMAT]  Lamborghini Miura Concept
+[OLD FORMAT]  Lexus LFA Nürburgring Package
+[NEW FORMAT]  Lotus Evora Sport 410
+[NEW FORMAT]  Lucid Air Sapphire
+[NEW FORMAT]  Maserati Alfieri
+[PARTIAL]     Maserati MC12
+[PARTIAL]     Maserati MC20 GT2
+[PARTIAL]     McLaren GT
+[NEW FORMAT]  Mercedes-Benz 2022 Showcar Vision AMG
+[NEW FORMAT]  Mercedes-Benz AMG GT Black Series
+[NEW FORMAT]  Mercedes-Benz AMG GT S
+[EMPTY []]    Mercedes-Benz C 63 AMG DTM
+[NEW FORMAT]  Mercedes-Benz CLK-GTR
+[NEW FORMAT]  Mitsubishi Lancer Evolution X Tekken Edition
+[EMPTY []]    Nissan Z GT4
+[OLD FORMAT]  Pininfarina H2 Speed
+[OLD FORMAT]  Porsche 718 Cayman GT4 Clubsport
+[OLD FORMAT]  Porsche 911 50 Years Porsche Design
+[PARTIAL]     Porsche 911 GT3 R Rennsport
+[EMPTY []]    Porsche Boxster 25th
+[OLD FORMAT]  Porsche Mission R
+[EMPTY []]    Porsche Panamera Turbo S
+[NEW FORMAT]  Praga Bohema
+[OLD FORMAT]  Renault R.S. 01
+[OLD FORMAT]  Rezvani Beast X
+[OLD FORMAT]  Saleen S1
+[OLD FORMAT]  TVR Sagaris
+[NEW FORMAT]  Vencer Sarthe

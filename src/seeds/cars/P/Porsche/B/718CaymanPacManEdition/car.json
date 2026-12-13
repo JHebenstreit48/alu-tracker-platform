@@ -11,16 +11,6 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["Germany"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": ["PAC-MAN Spotlight (Aug 18 - Sep 15, 2026)"]
-    },
-    {
-      "status": "current",
-      "methods": ["PAC-MAN Spotlight (Aug 18 - Sep 15, 2026)"]
-    }
-  ],
   "addedDate": "19/07/2026",
   "blueprints1Star": 25,
   "blueprints2Star": 30,

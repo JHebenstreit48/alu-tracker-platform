@@ -1,0 +1,26 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Legend Pass (British Tour Season)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Car Hunt",
+        "Star Hunt",
+        "Epic Hunt",
+        "Drive Syndicate 16 (Support Car - Jun 2 - Jul 8, 2026)"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Garage Level 29",
+        "Legend Store"
+      ]
+    }
+  ]
+}
