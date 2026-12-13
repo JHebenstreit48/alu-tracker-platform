@@ -1,0 +1,26 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Limited-Time Packs (McLaren Senna Special Event)",
+        "Club Season Milestone (100,000 reputation - 5 blueprints)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Garage Level 14 (Porsche Season Update - Supercharged Summer Update)",
+        "Legend Store (Porsche Season Update - Supercharged Summer Update)",
+        "Limited-Time Packs (random blueprints - Porsche Season Update - Supercharged Summer Update)"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Garage Level 15",
+        "Legend Store"
+      ]
+    }
+  ]
+}

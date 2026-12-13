@@ -1,0 +1,36 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "BMW M Hybrid V8 Grand Prix (Phantom Riders Update - 12 blueprints from conditions, key for 1st to 5th place in the Final Rounds)",
+          "start": "2025-11-24",
+          "end": "2025-12-10"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Prototype Racing Spotlight (Audi Season Update)",
+          "currency": "Prototype Tokens",
+          "start": "2026-05-27",
+          "end": "2026-06-23"
+        },
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "BMW M Hybrid V8 Grand Prix rerun (Brawl of the Deep Update)",
+          "start": "2026-10-20",
+          "end": "2026-11-06"
+        }
+      ]
+    }
+  ]
+}

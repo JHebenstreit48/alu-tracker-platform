@@ -1,0 +1,16 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Mayhem",
+          "name": "Ares Panther Mayhem Event (Road to Glory Update - first Mayhem Event to feature a brand-new car, 18 stages)",
+          "start": "2026-05-05",
+          "end": "2026-05-28"
+        }
+      ]
+    }
+  ]
+}

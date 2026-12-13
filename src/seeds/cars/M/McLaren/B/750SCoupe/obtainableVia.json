@@ -1,0 +1,22 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Legend Pass (Holiday Overdrive Season)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Legend Pass (Speed Resolutions Season)"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Car Hunt - Legendary Hunt (Audi Season)"
+      ]
+    }
+  ]
+}

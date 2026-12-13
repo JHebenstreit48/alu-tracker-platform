@@ -1,0 +1,16 @@
+{
+  "obtainableVia": [
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Aston Martin Valiant Grand Prix (Shell & Snow Season)",
+          "start": "2026-12-28",
+          "end": "2027-01-14"
+        }
+      ]
+    }
+  ]
+}

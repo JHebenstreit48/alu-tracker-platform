@@ -1,0 +1,16 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Exclusive Event (Soft Launch)"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Exclusive Event (Recurring Biweekly TLE)"
+      ]
+    }
+  ]
+}

@@ -11,16 +11,6 @@
   "rarity": "Rare",
   "stars": 4,
   "country": ["United States of America"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": ["Exclusive Event (Soft Launch)"]
-    },
-    {
-      "status": "current",
-      "methods": ["Exclusive Event (Recurring Biweekly TLE)"]
-    }
-  ],
   "addedDate": "26/02/2018",
   "blueprints1Star": 40,
   "blueprints2Star": 18,

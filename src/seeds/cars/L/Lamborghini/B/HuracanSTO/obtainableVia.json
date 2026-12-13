@@ -1,0 +1,42 @@
+{
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Dragon Boat (Audi Season)",
+          "start": "2026-06-19",
+          "end": "2026-06-26"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Unleashed (Nintendo Switch only)",
+          "start": "2024-05-17",
+          "end": "2024-05-24"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Legend Pass",
+          "section": "Season Pass",
+          "name": "Italian Revolution I Season",
+          "start": "2024-02-21",
+          "end": "2024-03-20"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Season Pass",
+          "name": "Italian Revolution II Season",
+          "start": "2024-03-20",
+          "end": "2024-04-11"
+        }
+      ]
+    }
+  ]
+}

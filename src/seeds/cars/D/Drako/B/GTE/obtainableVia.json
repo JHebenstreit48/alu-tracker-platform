@@ -1,0 +1,22 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Car Hunt (Electric Season Update)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Car Hunt"
+      ]
+    },
+    {
+      "status": "upcoming",
+      "methods": [
+        "Car Hunt (Audi Season - Jun 9-17)"
+      ]
+    }
+  ]
+}

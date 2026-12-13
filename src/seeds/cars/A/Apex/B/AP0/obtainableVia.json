@@ -1,0 +1,55 @@
+{
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Car Hunt"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 28 (see Legend Store page: Credits dropdown)"
+        },
+        {
+          "area": "Shop",
+          "section": "VIP Market",
+          "currency": "Tokens",
+          "name": "VIP Level 5 (100 Tokens)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Racing Around the World Spotlight (Pinnacle of Speed Update)",
+          "start": "2025-05-29",
+          "end": "2025-06-26"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Sonic 35th Anniversary Spotlight (Audi Season Update)",
+          "start": "2026-06-18",
+          "end": "2026-07-21"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Apex AP-0 Car Hunt (British Season Update)"
+        }
+      ]
+    }
+  ]
+}

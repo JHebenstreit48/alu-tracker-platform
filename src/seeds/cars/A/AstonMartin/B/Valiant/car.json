@@ -13,20 +13,6 @@
   "stars": 5,
   "keyCar": true,
   "country": ["United Kingdom"],
-  "obtainableVia": [
-    {
-      "status": "upcoming",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Aston Martin Valiant Grand Prix (Shell & Snow Season)",
-          "start": "2026-12-28",
-          "end": "2027-01-14"
-        }
-      ]
-    }
-  ],
   "addedDate": "09/12/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 35,
