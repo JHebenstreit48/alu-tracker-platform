@@ -13,7 +13,6 @@
   "stars": 5,
   "keyCar": true,
   "country": ["Germany"],
-  "obtainableVia": ["Key Hunt", "Grand Prix"],
   "added": "Porsche Season",
   "addedWith": "Grand Prix",
   "addedDate": "19/03/2020",

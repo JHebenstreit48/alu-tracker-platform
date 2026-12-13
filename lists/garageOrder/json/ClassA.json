@@ -270,6 +270,42 @@
     "folder": "M/MercedesBenz/A/MercedesAmgOne"
   },
   {
+    "garageOrder": 242,
+    "name": "Porsche 935 Dragonforce Edition",
+    "normalizedKey": "porsche_935_dragonforce_edition",
+    "folder": "P/Porsche/A/935DragonforceEdition"
+  },
+  {
+    "garageOrder": 243,
+    "name": "Ferrari LaFerrari Aperta",
+    "normalizedKey": "ferrari_laferrari_aperta",
+    "folder": "F/Ferrari/A/LaFerrariAperta"
+  },
+  {
+    "garageOrder": 244,
+    "name": "Lamborghini SC20",
+    "normalizedKey": "lamborghini_sc20",
+    "folder": "L/Lamborghini/A/SC20"
+  },
+  {
+    "garageOrder": 245,
+    "name": "Ferrari F8 Tributo",
+    "normalizedKey": "ferrari_f8_tributo",
+    "folder": "F/Ferrari/A/F8Tributo"
+  },
+  {
+    "garageOrder": 246,
+    "name": "Pagani Utopia Coupe",
+    "normalizedKey": "pagani_utopia_coupe",
+    "folder": "P/Pagani/A/UtopiaCoupe"
+  },
+  {
+    "garageOrder": 247,
+    "name": "Genty Akylone",
+    "normalizedKey": "genty_akylone",
+    "folder": "G/Genty/A/Akylone"
+  },
+  {
     "garageOrder": 248,
     "name": "Chevrolet Corvette Grand Sport 4th of July Edition",
     "normalizedKey": "chevrolet_corvette_grand_sport_4th_of_july_edition",

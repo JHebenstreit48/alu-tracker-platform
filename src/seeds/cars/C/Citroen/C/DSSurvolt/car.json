@@ -1,0 +1,20 @@
+{
+  "id": 1,
+  "image": "/images/cars/C/Citroën/dssurvolt.webp",
+  "class": "C",
+  "garageOrder": 60,
+  "brand": "Citroën",
+  "model": "DS Survolt",
+  "normalizedKey": "citroen_ds_survolt",
+  "status": "in progress",
+  "message": "Still adding data",
+  "sources": ["Asphalt Fandom Wiki", "A9 Garage", "My own in-game research", "Community spreadsheet"],
+  "rarity": "Rare",
+  "stars": 4,
+  "country": ["France"],
+  "addedDate": "20/07/2025",
+  "blueprints1Star": 20,
+  "blueprints2Star": 30,
+  "blueprints3Star": 40,
+  "blueprints4Star": 50
+}

@@ -1,6 +1,7 @@
 import car from '@/seeds/cars/D/DSAutomobiles/D/DSETense/car.json';
+import obtainableVia from '@/seeds/cars/D/DSAutomobiles/D/DSETense/obtainableVia.json';
 import stats from '@/seeds/cars/D/DSAutomobiles/D/DSETense/stats';
 import upgrades from '@/seeds/cars/D/DSAutomobiles/D/DSETense/upgrades';
 import deltas from '@/seeds/cars/D/DSAutomobiles/D/DSETense/deltas';
 
-export default {...car, ...stats, ...upgrades, ...deltas};
+export default {...car, ...obtainableVia, ...stats, ...upgrades, ...deltas};

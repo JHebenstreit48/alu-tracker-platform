@@ -1,0 +1,23 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Toyota and Lexus Season Unite Pass (Korean Spring Update)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Card Packs",
+        "Car Hunt (Holiday Overdrive Update)"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Car Hunt - Legendary Hunt (Audi Season)"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@
   "id": 5,
   "image": "/images/cars/F/Ferrari/laferrariaperta.webp",
   "class": "A",
+  "garageOrder": 243,
   "brand": "Ferrari",
   "model": "LaFerrari Aperta",
   "normalizedKey": "ferrari_laferrari_aperta",
@@ -13,12 +14,13 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Ferrari LaFerrari Aperta (Summer Update)"
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 19 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -68,12 +70,7 @@
           "name": "Ferrari LaFerrari Aperta",
           "start": "2026-09-15",
           "end": "2026-10-14"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
+        },
         {
           "area": "Special Events",
           "section": "Spotlight",
@@ -99,12 +96,16 @@
           "area": "Multiplayer",
           "section": "Team Pursuit",
           "name": "Syndicate team car (from Phantom Riders Update)"
-        },
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
         {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 19 (see Legend Store page: Credits dropdown)"
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Ferrari LaFerrari Aperta (Summer Update)"
         }
       ]
     }

@@ -12,20 +12,6 @@
   "rarity": "Uncommon",
   "stars": 3,
   "country": ["Germany"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": ["Soft Launch"]
-    },
-    {
-      "status": "inactive",
-      "methods": ["EVO Special Event: Ferrari SF90 Stradale (Phantom Riders Update - Oct 16 - 27, 2025)"]
-    },
-    {
-      "status": "current",
-      "methods": ["Garage Level 2", "Legend Store", "Classic Pack", "Campaign (Chapter 2)", "Class C Cup", "Open Class Cup"]
-    }
-  ],
   "addedDate": "26/02/2018",
   "blueprints1Star": 20,
   "blueprints2Star": 20,

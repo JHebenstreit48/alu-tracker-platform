@@ -13,16 +13,6 @@
   "stars": 5,
   "keyCar": true,
   "country": ["Italy"],
-  "obtainableVia": [
-    {
-      "status": "inactive",
-      "methods": ["Grand Prix", "Key Hunt", "Special Event", "Italian Cars Showcase Pack"]
-    },
-    {
-      "status": "original",
-      "methods": ["Grand Prix (European Season 2023)"]
-    }
-  ],
   "addedDate": "30/03/2023",
   "blueprints1Star": 0,
   "blueprints2Star": 25,

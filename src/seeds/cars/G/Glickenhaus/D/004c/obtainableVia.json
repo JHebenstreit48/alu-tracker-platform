@@ -1,0 +1,25 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Grand Prix (Around the World Update - Oct 31 - Nov 17, 2022)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Grand Prix",
+        "Key Hunt",
+        "Avenged Sevenfold Spotlight (Sep 25 - Oct 15, 2025)",
+        "Stars & Stripes Reignited Spotlight (Jul 3 - 14, 2025)"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Car Hunt (Oct 6 - 19, 2026)"
+      ]
+    }
+  ]
+}

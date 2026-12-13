@@ -19,44 +19,6 @@
   "stars": 5,
   "keyCar": true,
   "country": ["Italy"],
-  "obtainableVia": [
-    {
-      "status": "upcoming",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "TLE",
-          "name": "Festive Countdown TLE (Shell & Snow Season)",
-          "start": "2026-12-15",
-          "end": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Lamborghini Huracán Sterrato (Road to Glory Update - key for Champions)",
-          "start": "2026-05-11",
-          "end": "2026-05-27"
-        }
-      ]
-    },
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Multiplayer",
-          "section": "Team Pursuit",
-          "name": "Security vs. Syndicate round (Porsche of Legends Update - blueprints only, no key)",
-          "start": "2026-04-02",
-          "end": "2026-04-05"
-        }
-      ]
-    }
-  ],
   "addedDate": "29/03/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 20,

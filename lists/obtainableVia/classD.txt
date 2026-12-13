@@ -1,0 +1,52 @@
+OBTAINABLE VIA — CLASS D (48)
+Generated: 12/13/2026, 3:01:06 PM · Moved to obtainableVia.json: 48 of 48
+NEW FORMAT 30 · PARTIAL 4 · OLD FORMAT 12 · EMPTY [] 2 · NULL 0 · NO FIELD 0
+
+[NEW FORMAT]  Alfa Romeo Giulia GTAm
+[NEW FORMAT]  Aston Martin Vantage V12 2022
+[NEW FORMAT]  Bentley Continental GT3
+[EMPTY []]    Bertone Runabout  (new)
+[OLD FORMAT]  BMW i8 Roadster
+[NEW FORMAT]  BMW M4 GT4 Evo
+[NEW FORMAT]  BMW Z4 LCI E89
+[NEW FORMAT]  Chevrolet Camaro LT
+[PARTIAL]     Chevrolet Corvette C7.R
+[NEW FORMAT]  Dodge Challenger 392 Hemi Scat Pack
+[NEW FORMAT]  DS Automobiles DS E-Tense
+[PARTIAL]     DS Automobiles DS E-Tense Performance
+[NEW FORMAT]  Ford Mustang Mach-E1400
+[OLD FORMAT]  Ford Shelby GT350R
+[NEW FORMAT]  Ginetta G60
+[PARTIAL]     Glickenhaus 004C
+[OLD FORMAT]  Honda Civic Type-R
+[OLD FORMAT]  Hyundai Ioniq 5 N
+[NEW FORMAT]  Infiniti Project Black S
+[NEW FORMAT]  Italdesign DaVinci
+[NEW FORMAT]  Kimera Evo 37
+[NEW FORMAT]  KTM X-Bow GTX
+[NEW FORMAT]  Lamborghini Countach 25th Anniversary
+[NEW FORMAT]  Lamborghini Huracán Sterrato
+[EMPTY []]    Lamborghini Huracán Super Trofeo Evo
+[OLD FORMAT]  Lotus Elise Sprint 220
+[NEW FORMAT]  Lotus Emeya
+[OLD FORMAT]  Lotus Emira
+[NEW FORMAT]  Mazda Furai
+[NEW FORMAT]  Mazda RX-7 Spirit R
+[NEW FORMAT]  Mitsubishi Lancer Evolution X
+[NEW FORMAT]  Nissan 370Z Neon Edition
+[NEW FORMAT]  Nissan 370Z Nismo
+[NEW FORMAT]  Nissan Leaf Nismo RC
+[NEW FORMAT]  Peugeot Inception  (new)
+[NEW FORMAT]  Peugeot SR1
+[OLD FORMAT]  Porsche 718 Cayman
+[OLD FORMAT]  Porsche 911 Carrera RS 3.8
+[NEW FORMAT]  Porsche 911 Targa 4S
+[NEW FORMAT]  Porsche Taycan Turbo S
+[NEW FORMAT]  Praga R1
+[OLD FORMAT]  Renault Dezir
+[OLD FORMAT]  Renault Trezor
+[PARTIAL]     Toyota GR Supra 2023
+[OLD FORMAT]  Toyota GR Supra Racing Concept
+[NEW FORMAT]  TVR Griffith
+[OLD FORMAT]  Volkswagen Electric R
+[NEW FORMAT]  Volkswagen XL Sport Concept

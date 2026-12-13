@@ -14,7 +14,6 @@
   "keyCar": true,
   "country": ["Germany"],
   "epics": 8,
-  "obtainableVia": ["Clash Store - (obsolete)", "Grand Prix"],
   "added": "Electric Season",
   "addedWith": "GP",
   "addedDate": "23/09/2021",

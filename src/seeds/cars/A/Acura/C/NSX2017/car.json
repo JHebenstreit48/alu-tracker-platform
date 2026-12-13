@@ -12,63 +12,6 @@
   "rarity": "Rare",
   "stars": 4,
   "country": ["Japan"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "name": "Soft Launch"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Unleashed",
-          "name": "Unleashed (dates pending)"
-        },
-        {
-          "area": "Multiplayer",
-          "section": "League Card Packs",
-          "name": "Bronze, Silver, Gold & Platinum League Packs (from Apr 23, 2021 shared with the Maserati Alfieri)"
-        },
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Lamborghini Centenario Evo (Porsche of Legends Season - 2 Epic Import Parts and 8 EVO tickets)"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "C+",
-          "from": ["Class C Cup", "Deluxe Class Cup"]
-        },
-        {
-          "area": "Career",
-          "section": "Campaign",
-          "name": "Campaign"
-        },
-        {
-          "area": "Shop",
-          "section": "Card Packs",
-          "name": "Classic Pack"
-        },
-        {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 10 (see Legend Store page: Credits dropdown)"
-        }
-      ]
-    }
-  ],
   "futureNotes": ["EVO Tuning supported since the Porsche of Legends Update"],
   "addedDate": "26/02/2018",
   "blueprints1Star": 35,

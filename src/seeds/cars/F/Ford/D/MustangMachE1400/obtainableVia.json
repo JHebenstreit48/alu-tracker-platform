@@ -1,0 +1,52 @@
+{
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Automobili Pininfarina B95 Special Event (Stage 2: key, Epic Import Part, up to 5 blueprints)",
+          "start": "2025-11-13",
+          "end": "2025-11-26"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Season Pass",
+          "name": "2025 Black Friday Season (key at Tier 1)",
+          "start": "2025-11-13",
+          "end": "2025-12-11"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "World League",
+          "name": "Triumph reward card packs (blueprints) and Epic Import Parts Pack",
+          "start": "2025-02-05",
+          "end": "2025-08-20"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "Season Series",
+          "name": "Bronze, Silver & Gold Card Packs",
+          "start": "2025-02-05"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Key Hunt reruns"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Key Hunt (key at 00:48.500 in Start once fully starred; Epic Import Parts in Riot)",
+          "start": "2023-09-26"
+        }
+      ]
+    }
+  ]
+}

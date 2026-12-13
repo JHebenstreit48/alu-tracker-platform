@@ -1,0 +1,44 @@
+{
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "C",
+          "from": [
+            "Class C Cup",
+            "Open Class Cup"
+          ]
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 7 (see Legend Store page: Credits dropdown)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Reruns (dates pending)"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Tune It Up Update"
+        }
+      ]
+    }
+  ]
+}

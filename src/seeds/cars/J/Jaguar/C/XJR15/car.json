@@ -12,49 +12,6 @@
   "rarity": "Rare",
   "stars": 4,
   "country": ["United Kingdom"],
-  "obtainableVia": [
-    {
-      "status": "current",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "C+",
-          "from": ["Class C Cup", "Deluxe Class Cup"]
-        },
-        {
-          "area": "Daily Events",
-          "section": "TLE",
-          "pack": "C+",
-          "name": "Club, Solo & Rank rewards"
-        },
-        {
-          "area": "Special Events",
-          "pack": "C+",
-          "name": "Events with Class C support cars"
-        }
-      ]
-    },
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Racing Through Fire Season (direct unlock)",
-          "start": "2023-07-26",
-          "end": "2023-08-23"
-        },
-        {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Hall of Flames Season (83 blueprints)",
-          "start": "2023-08-23",
-          "end": "2023-09-27"
-        }
-      ]
-    }
-  ],
   "addedDate": "24/07/2023",
   "blueprints1Star": 50,
   "blueprints2Star": 29,

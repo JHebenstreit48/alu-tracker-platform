@@ -14,20 +14,6 @@
   "keyCar": true,
   "country": ["United States of America"],
   "epics": 8,
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": ["Grand Prix (American Season)"]
-    },
-    {
-      "status": "inactive",
-      "methods": ["Grand Prix", "Key Hunt"]
-    },
-    {
-      "status": "current",
-      "methods": ["Endurance Showdown TLE", "Shop"]
-    }
-  ],
   "addedDate": "30/06/2020",
   "blueprints1Star": 0,
   "blueprints2Star": 22,
