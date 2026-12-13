@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/F/Ferrari/sf90stradale.webp",
   "class": "S",
+  "garageOrder": 288,
   "brand": "Ferrari",
   "model": "SF90 Stradale",
   "normalizedKey": "ferrari_sf90_stradale",
@@ -13,12 +14,13 @@
   "country": ["Italy"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Ferrari SF90 Stradale (Ferrari Season Update)"
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 55 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -50,12 +52,7 @@
           "name": "Fourth rerun as EVO Special Event (Phantom Riders Update - up to 15 blueprints and Epic Import Parts)",
           "start": "2025-10-16",
           "end": "2025-10-27"
-        }
-      ]
-    },
-    {
-      "status": "current",
-      "methods": [
+        },
         {
           "area": "Special Events",
           "section": "Spotlight",
@@ -76,12 +73,16 @@
           "name": "Ferrari F80 Spotlight Pass (Level 5: 5 blueprints free, 15 paid)",
           "start": "2026-11-11",
           "end": "2026-12-10"
-        },
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
         {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 55 (see Legend Store page: Credits dropdown)"
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Ferrari SF90 Stradale (Ferrari Season Update)"
         }
       ]
     }

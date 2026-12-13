@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/M/McLaren/senna.webp",
   "class": "S",
+  "garageOrder": 290,
   "brand": "McLaren",
   "model": "Senna",
   "normalizedKey": "mclaren_senna",
@@ -11,7 +12,6 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["United Kingdom"],
-  "epics": 16,
   "obtainableVia": ["Garage Level 57"],
   "added": "Tune It Up",
   "addedWith": "Special Events",
@@ -21,6 +21,5 @@
   "blueprints3Star": 16,
   "blueprints4Star": 25,
   "blueprints5Star": 38,
-  "blueprints6Star": 48,
-  "Tags": "Europe"
+  "blueprints6Star": 48
 }

@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/N/Nio/ep9.webp",
   "class": "A",
+  "garageOrder": 199,
   "brand": "Nio",
   "model": "EP9",
   "normalizedKey": "nio_ep9",
@@ -13,17 +14,18 @@
   "country": ["China"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Fire and Lightning Season"
+          "area": "Special Events",
+          "section": "Showroom",
+          "name": "NIO EP9 Max-Out Event (from Asphalt Legends Unite Expansion Update)"
         },
         {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Lunar New Year Season"
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 43 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -43,18 +45,17 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Special Events",
-          "section": "Showroom",
-          "name": "NIO EP9 Max-Out Event (from Asphalt Legends Unite Expansion Update)"
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Fire and Lightning Season"
         },
         {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 43 (see Legend Store page: Credits dropdown)"
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Lunar New Year Season"
         }
       ]
     }

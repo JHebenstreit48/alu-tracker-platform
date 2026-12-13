@@ -12,17 +12,14 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["Japan"],
-  "epics": 16,
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Special Events",
-          "name": "Aspark Owl Special Event",
-          "start": "2021-03-12",
-          "end": "2021-04-09",
-          "objective": "Stage 1 required the NIO EP9 (Fire and Lightning Legend Pass)"
+          "area": "Cups",
+          "pack": "Class S+ Pack",
+          "from": ["Class S Cup"]
         }
       ]
     },
@@ -45,12 +42,14 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Cups",
-          "pack": "Class S+ Pack",
-          "from": "Class S Cup"
+          "area": "Special Events",
+          "name": "Aspark Owl Special Event",
+          "start": "2021-03-12",
+          "end": "2021-04-09",
+          "objective": "Stage 1 required the NIO EP9 (Fire and Lightning Legend Pass)"
         }
       ]
     }

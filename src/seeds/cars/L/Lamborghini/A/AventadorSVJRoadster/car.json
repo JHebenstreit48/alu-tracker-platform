@@ -2,6 +2,7 @@
   "id": 5,
   "image": "/images/cars/L/Lamborghini/aventadorsvjroadster.webp",
   "class": "A",
+  "garageOrder": 218,
   "brand": "Lamborghini",
   "model": "Aventador SVJ Roadster",
   "normalizedKey": "lamborghini_aventador_svj_roadster",
@@ -11,7 +12,6 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["Italy"],
-  "epics": 16,
   "obtainableVia": ["Garage Level 31"],
   "added": "Heatwave Season",
   "addedWith": "Unleashed",
@@ -21,6 +21,5 @@
   "blueprints3Star": 27,
   "blueprints4Star": 36,
   "blueprints5Star": 52,
-  "blueprints6Star": 59,
-  "Tags": "Europe"
+  "blueprints6Star": 59
 }

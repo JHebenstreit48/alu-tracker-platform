@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/B/Bentley/continentalgtspeed.webp",
   "class": "A",
+  "garageOrder": 202,
   "brand": "Bentley",
   "model": "Continental GT Speed",
   "normalizedKey": "bentley_continental_gt_speed",
@@ -13,21 +14,13 @@
   "country": ["United Kingdom"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Bring the Heat Season (60 blueprints at Tier 1, more at later tiers, plus Epic Import Parts)",
-          "start": "2022-07-27",
-          "end": "2022-09-14"
-        },
-        {
-          "area": "Passes",
-          "section": "Season Pass",
-          "name": "Bring the Heat Season Free Pass (Episode 1 completion - 1 blueprint)",
-          "start": "2022-07-27",
-          "end": "2022-09-14"
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "A",
+          "from": ["Class A Cup", "Open Class Cup"]
         }
       ]
     },
@@ -44,13 +37,21 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "A",
-          "from": ["Class A Cup", "Open Class Cup"]
+          "area": "Passes",
+          "section": "Legend Pass",
+          "name": "Bring the Heat Season (60 blueprints at Tier 1, more at later tiers, plus Epic Import Parts)",
+          "start": "2022-07-27",
+          "end": "2022-09-14"
+        },
+        {
+          "area": "Passes",
+          "section": "Season Pass",
+          "name": "Bring the Heat Season Free Pass (Episode 1 completion - 1 blueprint)",
+          "start": "2022-07-27",
+          "end": "2022-09-14"
         }
       ]
     }

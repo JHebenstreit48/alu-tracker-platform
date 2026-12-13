@@ -2,6 +2,7 @@
   "id": 9,
   "image": "/images/cars/B/Bugatti/veyron164grandsportvitesse.webp",
   "class": "S",
+  "garageOrder": 291,
   "brand": "Bugatti",
   "model": "Veyron 16.4 Grand Sport Vitesse",
   "normalizedKey": "bugatti_veyron_164_grand_sport_vitesse",
@@ -13,14 +14,25 @@
   "country": ["France"],
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
         {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "S",
+          "from": ["Class S Cup", "Open Class Cup"]
+        },
+        {
           "area": "Special Events",
-          "section": "Special Event",
-          "name": "Bugatti Veyron 16.4 Grand Sport Vitesse (Heatwave Season Update)",
-          "start": "2021-07-29",
-          "end": "2021-08-27"
+          "section": "Gauntlet",
+          "pack": "S",
+          "name": "Daily Gauntlet Challenges"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 59 (see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -42,25 +54,14 @@
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
         {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "S",
-          "from": ["Class S Cup", "Open Class Cup"]
-        },
-        {
           "area": "Special Events",
-          "section": "Gauntlet",
-          "pack": "S",
-          "name": "Daily Gauntlet Challenges"
-        },
-        {
-          "area": "Shop",
-          "section": "Legend Store",
-          "currency": "Credits",
-          "name": "From Garage Level 59 (see Legend Store page: Credits dropdown)"
+          "section": "Special Event",
+          "name": "Bugatti Veyron 16.4 Grand Sport Vitesse (Heatwave Season Update)",
+          "start": "2021-07-29",
+          "end": "2021-08-27"
         }
       ]
     }
