@@ -1,3 +1,3 @@
-import dsSurvolt from '@/seeds/cars/C/Citroen/C/DSSurvolt';
+import dsSurvolt from '@/seeds/cars/A-F/C/Citroen/C/DSSurvolt';
 
 export default [dsSurvolt];

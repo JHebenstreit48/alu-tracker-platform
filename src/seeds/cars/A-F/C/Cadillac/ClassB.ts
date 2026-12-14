@@ -1,3 +1,3 @@
-import cienConcept from '@/seeds/cars/C/Cadillac/B/CienConcept';
+import cienConcept from '@/seeds/cars/A-F/C/Cadillac/B/CienConcept';
 
 export default [cienConcept]
