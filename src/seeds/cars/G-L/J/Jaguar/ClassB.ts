@@ -1,3 +1,3 @@
-import fTypeSvr from '@/seeds/cars/J/Jaguar/B/FTypeSVR';
+import fTypeSvr from '@/seeds/cars/G-L/J/Jaguar/B/FTypeSVR';
 
 export default [fTypeSvr];

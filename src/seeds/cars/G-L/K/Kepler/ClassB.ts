@@ -1,3 +1,3 @@
-import motion from '@/seeds/cars/K/Kepler/B/Motion';
+import motion from '@/seeds/cars/G-L/K/Kepler/B/Motion';
 
 export default [motion];

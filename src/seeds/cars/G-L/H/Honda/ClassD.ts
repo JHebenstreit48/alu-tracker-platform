@@ -1,3 +1,3 @@
-import civicTypeR from '@/seeds/cars/H/Honda/D/CivicTypeR';
+import civicTypeR from '@/seeds/cars/G-L/H/Honda/D/CivicTypeR';
 
 export default [civicTypeR];

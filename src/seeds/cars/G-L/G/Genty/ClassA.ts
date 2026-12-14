@@ -1,3 +1,3 @@
-import akylone from '@/seeds/cars/G/Genty/A/Akylone';
+import akylone from '@/seeds/cars/G-L/G/Genty/A/Akylone';
 
 export default [akylone];

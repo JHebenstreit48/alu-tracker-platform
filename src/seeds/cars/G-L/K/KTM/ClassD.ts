@@ -1,3 +1,3 @@
-import xBowwGtx from '@/seeds/cars/K/KTM/D/XBowGTX';
+import xBowwGtx from '@/seeds/cars/G-L/K/KTM/D/XBowGTX';
 
 export default [xBowwGtx];
