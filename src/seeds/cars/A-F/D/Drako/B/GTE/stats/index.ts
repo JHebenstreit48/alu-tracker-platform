@@ -1,6 +1,6 @@
-import stock from '@/seeds/cars/D/Drako/B/GTE/stats/stock.json';
-import stages from '@/seeds/cars/D/Drako/B/GTE/stats/stages';
-import maxStar from '@/seeds/cars/D/Drako/B/GTE/stats/maxStar.json';
-import gold from '@/seeds/cars/D/Drako/B/GTE/stats/gold.json';
+import stock from '@/seeds/cars/A-F/D/Drako/B/GTE/stats/stock.json';
+import stages from '@/seeds/cars/A-F/D/Drako/B/GTE/stats/stages';
+import maxStar from '@/seeds/cars/A-F/D/Drako/B/GTE/stats/maxStar.json';
+import gold from '@/seeds/cars/A-F/D/Drako/B/GTE/stats/gold.json';
 
 export default { ...stock, ...stages, maxStar, ...gold };

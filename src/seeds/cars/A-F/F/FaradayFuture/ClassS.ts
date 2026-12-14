@@ -1,3 +1,3 @@
-import ffZero1 from '@/seeds/cars/F/FaradayFuture/S/FFZero1';
+import ffZero1 from '@/seeds/cars/A-F/F/FaradayFuture/S/FFZero1';
 
 export default [ffZero1];

@@ -1,3 +1,3 @@
-import elytron from '@/seeds/cars/F/FerranteDesign/S/Elytron';
+import elytron from '@/seeds/cars/A-F/F/FerranteDesign/S/Elytron';
 
 export default [elytron];
