@@ -19,44 +19,6 @@
   "stars": 6,
   "keyCar": true,
   "country": ["Italy"],
-  "obtainableVia": [
-    {
-      "status": "upcoming",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "TLE",
-          "name": "Festive Countdown TLE (Shell & Snow Season)",
-          "start": "2026-12-15",
-          "end": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Seasonal Revving",
-          "name": "Seasonal Revving (Audi Season)",
-          "start": "2026-05-27",
-          "end": "2026-06-23"
-        }
-      ]
-    },
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Drive Syndicate",
-          "name": "Ferrante Design Elytron (Drive Syndicate: Interlude - Porsche of Legends Update - main car)",
-          "start": "2026-04-07",
-          "end": "2026-05-13"
-        }
-      ]
-    }
-  ],
   "addedDate": "29/03/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 45,

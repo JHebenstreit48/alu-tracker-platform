@@ -1,0 +1,28 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate: Operation Cerberus (Drive Syndicate 16, Audi Season Update - main car, key)",
+          "start": "2026-06-02",
+          "end": "2026-07-08"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Mayhem",
+          "name": "Mini-Mayhem Event: Cerbera Speed 12 (Brawl of the Deep Update - key at 215 conditions)",
+          "start": "2026-11-17",
+          "end": "2026-11-26"
+        }
+      ]
+    }
+  ]
+}

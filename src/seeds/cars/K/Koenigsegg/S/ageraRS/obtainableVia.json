@@ -1,0 +1,23 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Clash Store (Around the World Update)"
+      ]
+    },
+    {
+      "status": "obsolete",
+      "methods": [
+        "Clash Store"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Special Event (Festive Sparks and Dragon Race Update)",
+        "Speed Festival Spotlight (May 8 - 19, 2025)"
+      ]
+    }
+  ]
+}

@@ -12,47 +12,6 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["United Kingdom"],
-  "obtainableVia": [
-    {
-      "status": "upcoming",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "TLE",
-          "name": "Festive Countdown TLE (Shell & Snow Season)",
-          "start": "2026-12-21",
-          "end": "2026-12-24"
-        }
-      ]
-    },
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "currency": "Endurance Tokens",
-          "name": "IMSA Spotlight (Touge Masters Update - main car, 75 blueprints from stages and progression, 100 more from the Premium IMSA Pass, plus Endurance Market)",
-          "start": "2026-09-15",
-          "end": "2026-10-14"
-        },
-        {
-          "area": "Legend Pass",
-          "section": "Legend Pass",
-          "name": "Sunset Speedway Season (Touge Masters Update)",
-          "start": "2026-09-15",
-          "end": "2026-10-14"
-        },
-        {
-          "area": "Legend Pass",
-          "section": "Legend Pass Showcase",
-          "name": "Sunset Speedway Showcase (Touge Masters Update)",
-          "start": "2026-09-15",
-          "end": "2026-09-30"
-        }
-      ]
-    }
-  ],
   "addedDate": "19/07/2026",
   "blueprints1Star": 35,
   "blueprints2Star": 40,

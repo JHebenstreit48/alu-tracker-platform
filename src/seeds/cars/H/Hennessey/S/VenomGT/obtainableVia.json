@@ -1,0 +1,17 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate: Midnight Division (Drive Syndicate 17, Touge Masters Update - support car, 17 blueprints at 450,000 and 25 at 629,000 Syndicate Points, plus Syndicate Store)",
+          "currency": "Syndicate Coins",
+          "start": "2026-07-30",
+          "end": "2026-09-16"
+        }
+      ]
+    }
+  ]
+}

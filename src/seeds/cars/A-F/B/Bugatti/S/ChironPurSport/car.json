@@ -12,30 +12,6 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["France"],
-  "obtainableVia": [
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "name": "Easter Eggstravaganza (Korean Spring Update - main car; 11 blueprints for finishing races, plus Easter Market: 2, 3 or 5 blueprints and an Epic Import Part each refresh)",
-          "start": "2025-04-14",
-          "end": "2025-04-28"
-        }
-      ]
-    },
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Bugatti Chiron Pur Sport (Asphalt Legends Unite Expansion Update, dates pending)"
-        }
-      ]
-    }
-  ],
   "addedDate": "16/07/2024",
   "blueprints1Star": 85,
   "blueprints2Star": 25,

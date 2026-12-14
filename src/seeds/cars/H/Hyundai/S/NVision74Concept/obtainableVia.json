@@ -1,0 +1,23 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Grand Prix (Korean Spring Update)"
+      ]
+    },
+    {
+      "status": "obsolete",
+      "methods": [
+        "Hyundai Experience Round 1",
+        "Hyundai Experience Round 2"
+      ]
+    },
+    {
+      "status": "upcoming",
+      "methods": [
+        "Grand Prix (Audi Season)"
+      ]
+    }
+  ]
+}

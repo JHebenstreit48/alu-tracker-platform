@@ -14,24 +14,6 @@
   "keyCar": true,
   "country": ["United Arab Emirates"],
   "epics": 16,
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": ["Special Event (Italian Revolution Update)"]
-    },
-    {
-      "status": "inactive",
-      "methods": ["Tides of Madness Spotlight (Phantom Riders Update)"]
-    },
-    {
-      "status": "current",
-      "methods": ["Gauntlet Market (Division V)"]
-    },
-    {
-      "status": "upcoming",
-      "methods": ["Sonic 35th Anniversary Spotlight (Audi Season - Jun 18 - Jul 21)"]
-    }
-  ],
   "addedDate": "19/2/2024",
   "blueprints1Star": 0,
   "blueprints2Star": 40,
