@@ -1,97 +1,97 @@
 OBTAINABLE VIA — CLASS S (93)
-Generated: 12/13/2026, 5:26:41 PM · Moved to obtainableVia.json: 1 of 93
-NEW FORMAT 55 · PARTIAL 17 · OLD FORMAT 15 · EMPTY [] 5 · NULL 0 · NO FIELD 1
+Generated: 12/13/2026, 10:17:49 PM · Moved to obtainableVia.json: 93 of 93
+NEW FORMAT 55 · PARTIAL 17 · OLD FORMAT 15 · EMPTY [] 6 · NULL 0 · NO FIELD 0
 
-[NEW FORMAT]  Ajlani Drakuma  (still in car.json)
-[NEW FORMAT]  Arash Imperium  (still in car.json)
-[NEW FORMAT]  Aspark Owl  (still in car.json)
-[NEW FORMAT]  Aston Martin Valkyrie  (still in car.json)
-[NEW FORMAT]  Aston Martin Valkyrie AMR Pro  (still in car.json)
-[OLD FORMAT]  ATS Automobili GT  (still in car.json)
-[NEW FORMAT]  Audi R18 e-tron quattro 2012  (still in car.json)
-[NEW FORMAT]  Audi R8 LMP1 2000  (still in car.json)
-[OLD FORMAT]  Automobili Pininfarina Battista  (still in car.json)
-[NEW FORMAT]  Bugatti Bolide  (still in car.json)
-[NEW FORMAT]  Bugatti Centodieci  (still in car.json)
-[OLD FORMAT]  Bugatti Chiron  (still in car.json)
-[NEW FORMAT]  Bugatti Chiron Pur Sport  (still in car.json)
-[NEW FORMAT]  Bugatti Chiron Super Sport 300+  (still in car.json)
-[NEW FORMAT]  Bugatti Divo  (still in car.json)
-[NEW FORMAT]  Bugatti La Voiture Noire  (still in car.json)
-[OLD FORMAT]  Bugatti Mistral  (still in car.json)
-[NEW FORMAT]  Bugatti Tourbillon  (still in car.json)
-[NEW FORMAT]  Bugatti Veyron 16.4 Grand Sport Vitesse  (still in car.json)
-[OLD FORMAT]  BXR Bailey Blade GT1  (still in car.json)
-[NEW FORMAT]  Chrysler ME 412  (still in car.json)
-[NEW FORMAT]  Czinger 21C  (still in car.json)
-[NEW FORMAT]  Deus Vayanne  (still in car.json)
-[NEW FORMAT]  Devel Sixteen  (still in car.json)
-[NEW FORMAT]  Faraday Future FFZERO1  (still in car.json)
-[NEW FORMAT]  Ferrante Design Elytron  (still in car.json)
-[NEW FORMAT]  Ferrari F80  (still in car.json)
-[PARTIAL]     Ferrari FXX K  (still in car.json)
-[NEW FORMAT]  Ferrari SF90 Stradale  (still in car.json)
-[EMPTY []]    Ford Mustang RTR Spec 5-FD  (still in car.json)
-[EMPTY []]    FV Frangivento Sorpasso GT3  (still in car.json)
-[PARTIAL]     Hennessey Venom F5  (still in car.json)
-[NEW FORMAT]  Hennessey Venom GT  (still in car.json)
-[NEW FORMAT]  HTT Locus Pléthore LC750  (still in car.json)
-[PARTIAL]     Hyundai N Vision 74 Concept  (still in car.json)
-[EMPTY []]    Icona Vulcano Spyder  (still in car.json)
-[PARTIAL]     Icona Vulcano Titanium  (still in car.json)
-[NEW FORMAT]  Inferno Automobili Inferno  (still in car.json)
-[NEW FORMAT]  Inferno Automobili Settimo Cerchio  (still in car.json)
-[NEW FORMAT]  Jaguar XJ220S TWR  (still in car.json)
-[PARTIAL]     Koenigsegg Agera RS  (still in car.json)
-[PARTIAL]     Koenigsegg CC850  (still in car.json)
-[PARTIAL]     Koenigsegg CCXR  (still in car.json)
-[PARTIAL]     Koenigsegg Chimera  (still in car.json)
-[NEW FORMAT]  Koenigsegg Gemera  (still in car.json)
-[PARTIAL]     Koenigsegg Jesko  (still in car.json)
-[PARTIAL]     Koenigsegg Jesko Absolut  (still in car.json)
-[NEW FORMAT]  Koenigsegg One:1  (still in car.json)
-[NEW FORMAT]  Koenigsegg Regera  (still in car.json)
-[NEW FORMAT]  Koenigsegg Sadair's Spear  (new)  (still in car.json)
-[NEW FORMAT]  Lamborghini Autentica  (still in car.json)
+[NEW FORMAT]  Ajlani Drakuma
+[NEW FORMAT]  Arash Imperium
+[NEW FORMAT]  Aspark Owl
+[NEW FORMAT]  Aston Martin Valkyrie
+[NEW FORMAT]  Aston Martin Valkyrie AMR Pro
+[OLD FORMAT]  ATS Automobili GT
+[NEW FORMAT]  Audi R18 e-tron quattro 2012
+[NEW FORMAT]  Audi R8 LMP1 2000
+[OLD FORMAT]  Automobili Pininfarina Battista
+[NEW FORMAT]  Bugatti Bolide
+[NEW FORMAT]  Bugatti Centodieci
+[OLD FORMAT]  Bugatti Chiron
+[NEW FORMAT]  Bugatti Chiron Pur Sport
+[NEW FORMAT]  Bugatti Chiron Super Sport 300+
+[NEW FORMAT]  Bugatti Divo
+[NEW FORMAT]  Bugatti La Voiture Noire
+[OLD FORMAT]  Bugatti Mistral
+[NEW FORMAT]  Bugatti Tourbillon
+[NEW FORMAT]  Bugatti Veyron 16.4 Grand Sport Vitesse
+[OLD FORMAT]  BXR Bailey Blade GT1
+[NEW FORMAT]  Chrysler ME 412
+[NEW FORMAT]  Czinger 21C
+[NEW FORMAT]  Deus Vayanne
+[NEW FORMAT]  Devel Sixteen
+[NEW FORMAT]  Faraday Future FFZERO1
+[NEW FORMAT]  Ferrante Design Elytron
+[NEW FORMAT]  Ferrari F80
+[PARTIAL]     Ferrari FXX K
+[NEW FORMAT]  Ferrari SF90 Stradale
+[EMPTY []]    Ford Mustang RTR Spec 5-FD
+[EMPTY []]    FV Frangivento Sorpasso GT3
+[PARTIAL]     Hennessey Venom F5
+[NEW FORMAT]  Hennessey Venom GT
+[NEW FORMAT]  HTT Locus Pléthore LC750
+[PARTIAL]     Hyundai N Vision 74 Concept
+[EMPTY []]    Icona Vulcano Spyder
+[PARTIAL]     Icona Vulcano Titanium
+[NEW FORMAT]  Inferno Automobili Inferno
+[NEW FORMAT]  Inferno Automobili Settimo Cerchio
+[NEW FORMAT]  Jaguar XJ220S TWR
+[PARTIAL]     Koenigsegg Agera RS
+[PARTIAL]     Koenigsegg CC850
+[PARTIAL]     Koenigsegg CCXR
+[PARTIAL]     Koenigsegg Chimera
+[NEW FORMAT]  Koenigsegg Gemera
+[PARTIAL]     Koenigsegg Jesko
+[PARTIAL]     Koenigsegg Jesko Absolut
+[NEW FORMAT]  Koenigsegg One:1
+[NEW FORMAT]  Koenigsegg Regera
+[NEW FORMAT]  Koenigsegg Sadair's Spear  (new)
+[NEW FORMAT]  Lamborghini Autentica
 [OLD FORMAT]  Lamborghini Centenario
-[OLD FORMAT]  Lamborghini Egoista  (still in car.json)
-[NEW FORMAT]  Lamborghini Sián FKP 37  (still in car.json)
-[PARTIAL]     Lamborghini Terzo Millennio  (still in car.json)
-[OLD FORMAT]  Lamborghini Veneno  (still in car.json)
-[EMPTY []]    LEGO Technic Bugatti Chiron Pur Sport  (still in car.json)
-[NEW FORMAT]  Mazzanti Evantra Millecavalli  (still in car.json)
-[OLD FORMAT]  McLaren Senna  (still in car.json)
-[OLD FORMAT]  McLaren Speedtail  (still in car.json)
-[PARTIAL]     Mercedes-Benz C11  (still in car.json)
-[NEW FORMAT]  Mosler Super GT  (still in car.json)
-[NEW FORMAT]  Naran Hyper Coupe  (still in car.json)
-[NEW FORMAT]  Nilu27 Nilu  (still in car.json)
-[NEW FORMAT]  Nissan GT-R Neon Edition  (still in car.json)
-[OLD FORMAT]  Pininfarina Teorema  (still in car.json)
-[PARTIAL]     Porsche 918 Spyder Asphalt Edition  (still in car.json)
-[NO FIELD]    Raesr Aglaia
-[PARTIAL]     Raesr Tachyon Speed  (still in car.json)
-[NEW FORMAT]  Raesr Tartarus  (still in car.json)
-[PARTIAL]     Rimac Concept S  (still in car.json)
-[OLD FORMAT]  Rimac Nevera  (still in car.json)
-[NEW FORMAT]  Rimac Nevera R  (still in car.json)
-[NEW FORMAT]  Rimac Nevera Time Attack  (still in car.json)
-[OLD FORMAT]  Saleen S7 Twin Turbo  (still in car.json)
-[OLD FORMAT]  Spania GTA 2015 GTA Spano  (still in car.json)
-[NEW FORMAT]  SSC Tuatara  (still in car.json)
-[NEW FORMAT]  SSC Tuatara Striker  (still in car.json)
-[PARTIAL]     SSC Ultimate Aero TT  (still in car.json)
-[NEW FORMAT]  Torino Design Super Sport  (still in car.json)
-[NEW FORMAT]  Toroidion 1MW  (still in car.json)
-[NEW FORMAT]  Trion Nemesis  (still in car.json)
-[NEW FORMAT]  Tushek Aeon E  (still in car.json)
-[NEW FORMAT]  Tushek Aeon R  (still in car.json)
-[NEW FORMAT]  Tushek TS 900 Racer Pro  (still in car.json)
-[NEW FORMAT]  TVR Cerbera Speed 12  (still in car.json)
-[NEW FORMAT]  Ultima RS  (still in car.json)
-[NEW FORMAT]  Vision 1789  (still in car.json)
-[EMPTY []]    W Motors Fenyr SuperSport  (still in car.json)
-[OLD FORMAT]  W Motors Lykan HyperSport  (still in car.json)
-[PARTIAL]     W Motors Lykan Neon Edition  (still in car.json)
-[NEW FORMAT]  Zenvo Aurora Tur  (still in car.json)
-[NEW FORMAT]  Zenvo TS1 GT Anniversary Edition  (still in car.json)
+[OLD FORMAT]  Lamborghini Egoista
+[NEW FORMAT]  Lamborghini Sián FKP 37
+[PARTIAL]     Lamborghini Terzo Millennio
+[OLD FORMAT]  Lamborghini Veneno
+[EMPTY []]    LEGO Technic Bugatti Chiron Pur Sport
+[NEW FORMAT]  Mazzanti Evantra Millecavalli
+[OLD FORMAT]  McLaren Senna
+[OLD FORMAT]  McLaren Speedtail
+[PARTIAL]     Mercedes-Benz C11
+[NEW FORMAT]  Mosler Super GT
+[NEW FORMAT]  Naran Hyper Coupe
+[NEW FORMAT]  Nilu27 Nilu
+[NEW FORMAT]  Nissan GT-R Neon Edition
+[OLD FORMAT]  Pininfarina Teorema
+[PARTIAL]     Porsche 918 Spyder Asphalt Edition
+[EMPTY []]    Raesr Aglaia
+[PARTIAL]     Raesr Tachyon Speed
+[NEW FORMAT]  Raesr Tartarus
+[PARTIAL]     Rimac Concept S
+[OLD FORMAT]  Rimac Nevera
+[NEW FORMAT]  Rimac Nevera R
+[NEW FORMAT]  Rimac Nevera Time Attack
+[OLD FORMAT]  Saleen S7 Twin Turbo
+[OLD FORMAT]  Spania GTA 2015 GTA Spano
+[NEW FORMAT]  SSC Tuatara
+[NEW FORMAT]  SSC Tuatara Striker
+[PARTIAL]     SSC Ultimate Aero TT
+[NEW FORMAT]  Torino Design Super Sport
+[NEW FORMAT]  Toroidion 1MW
+[NEW FORMAT]  Trion Nemesis
+[NEW FORMAT]  Tushek Aeon E
+[NEW FORMAT]  Tushek Aeon R
+[NEW FORMAT]  Tushek TS 900 Racer Pro
+[NEW FORMAT]  TVR Cerbera Speed 12
+[NEW FORMAT]  Ultima RS
+[NEW FORMAT]  Vision 1789
+[EMPTY []]    W Motors Fenyr SuperSport
+[OLD FORMAT]  W Motors Lykan HyperSport
+[PARTIAL]     W Motors Lykan Neon Edition
+[NEW FORMAT]  Zenvo Aurora Tur
+[NEW FORMAT]  Zenvo TS1 GT Anniversary Edition

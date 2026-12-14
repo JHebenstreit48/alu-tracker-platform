@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/J/Jaguar/ftypesvr.webp",
   "class": "B",
+  "garageOrder": 116,
   "brand": "Jaguar",
   "model": "F-Type SVR",
   "normalizedKey": "jaguar_f_type_svr",

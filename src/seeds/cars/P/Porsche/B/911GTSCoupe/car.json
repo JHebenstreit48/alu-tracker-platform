@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/P/Porsche/911gtscoupe.webp",
   "class": "B",
+  "garageOrder": 114,
   "brand": "Porsche",
   "model": "911 GTS Coupé",
   "normalizedKey": "porsche_911_gts_coupe",

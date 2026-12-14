@@ -1,5 +1,5 @@
 OBTAINABLE VIA — CLASS B (83)
-Generated: 12/13/2026, 5:26:41 PM · Moved to obtainableVia.json: 83 of 83
+Generated: 12/13/2026, 10:17:49 PM · Moved to obtainableVia.json: 83 of 83
 NEW FORMAT 41 · PARTIAL 10 · OLD FORMAT 16 · EMPTY [] 16 · NULL 0 · NO FIELD 0
 
 [NEW FORMAT]  Apex AP-0
