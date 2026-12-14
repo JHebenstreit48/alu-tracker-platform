@@ -12,20 +12,6 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["Italy"],
-  "obtainableVia": [
-    {
-      "status": "upcoming",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Drive Syndicate",
-          "name": "Drive Syndicate 18 (Shell & Snow Season - support car)",
-          "start": "2026-12-17",
-          "end": "2027-01-22"
-        }
-      ]
-    }
-  ],
   "addedDate": "09/12/2026",
   "blueprints1Star": 30,
   "blueprints2Star": 35,

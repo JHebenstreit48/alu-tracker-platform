@@ -20,67 +20,6 @@
   "country": [
     "United Kingdom"
   ],
-  "obtainableVia": [
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "name": "IMSA Endurance Mode Spotlight (Support Car)",
-          "start": "2026-09-15",
-          "end": "2026-10-14"
-        },
-        {
-          "area": "Special Events",
-          "section": "Mayhem",
-          "name": "Mayhem Event: Ares Panther (Support Car)",
-          "start": "2026-05-05",
-          "end": "2026-05-28"
-        },
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "Pininfarina B95 Special Event (Support Car - up to 5 blueprints and an Epic Import Part)",
-          "start": "2025-11-13",
-          "end": "2025-11-26"
-        },
-        {
-          "area": "Shop",
-          "section": "Nintendo Switch Bundle",
-          "name": "Asphalt Legends - McLaren Pack (70 blueprints)",
-          "start": "2025-10-28"
-        },
-        {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "name": "Speed Festival Spotlight",
-          "start": "2025-05-08",
-          "end": "2025-05-19"
-        }
-      ]
-    },
-    {
-      "status": "obsolete",
-      "methods": [
-        {
-          "area": "Shop",
-          "section": "Clash Store",
-          "name": "Clash Store"
-        }
-      ]
-    },
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Shop",
-          "section": "Clash Store",
-          "name": "Clash Store (Winterfest Update - Dec 12, 2022)"
-        }
-      ]
-    }
-  ],
   "addedDate": "11/12/2022",
   "blueprints1Star": 70,
   "blueprints2Star": 23,

@@ -1,0 +1,26 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Legend Pass Special Event (Heatwave Season)"
+      ]
+    },
+    {
+      "status": "obsolete",
+      "methods": [
+        "Special Event (Bugatti Veyron 16.4 Grand Sport Vitesse)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Special Event",
+        "Drive Syndicate (Support Car)",
+        "Spotlight",
+        "Anniversary Event",
+        "Multiplayer"
+      ]
+    }
+  ]
+}

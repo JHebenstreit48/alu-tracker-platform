@@ -1,0 +1,24 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Special Event (New Tech Reloaded Season)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "World League Platinum & Legend Packs",
+        "World League Rank Rewards",
+        "World League Epic Import Parts Pack"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Seasonal Revving (Audi Season - May 27 - Jun 23)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Prototype Racing Spotlight (Audi Season Update - main car, 44 blueprints from stages and progression, 75 more from the Premium Spotlight Pass, plus Prototype Market)",
+          "currency": "Prototype Tokens",
+          "start": "2026-05-27",
+          "end": "2026-06-23"
+        }
+      ]
+    }
+  ]
+}

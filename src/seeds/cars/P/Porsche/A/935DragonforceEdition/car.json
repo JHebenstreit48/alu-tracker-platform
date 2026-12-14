@@ -13,16 +13,6 @@
   "stars": 6,
   "keyCar": true,
   "country": ["Germany"],
-  "obtainableVia": [
-    {
-      "status": "inactive",
-      "methods": ["Spotlight"]
-    },
-    {
-      "status": "original",
-      "methods": ["DragonForce Spotlight (Feb 3 - Mar 3, 2026)"]
-    }
-  ],
   "addedDate": "15/02/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 40,

@@ -13,16 +13,6 @@
   "stars": 6,
   "keyCar": true,
   "country": ["Sweden"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": ["Special Event (2023 European Season Update - May 5 - Jul 1, 2023)"]
-    },
-    {
-      "status": "inactive",
-      "methods": ["Special Event", "Special Hunt (Dec 29, 2025 - Jan 12, 2026)", "Holiday Overdrive Ultimate Legend Pass (Key reward)"]
-    }
-  ],
   "addedDate": "30/03/2023",
   "blueprints1Star": 0,
   "blueprints2Star": 40,

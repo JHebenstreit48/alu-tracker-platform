@@ -1,0 +1,46 @@
+{
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Cups",
+          "pack": "Class S+ Pack",
+          "from": [
+            "Class S Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "name": "My Hero Academia Special Event",
+          "start": "2024-06-26",
+          "end": "2024-07-16"
+        },
+        {
+          "area": "Special Events",
+          "name": "Aspark Owl Special Event (Rerun)",
+          "start": "2024-06-26",
+          "end": "2024-07-16",
+          "objective": "Replaced the My Hero Academia event in some regions"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "name": "Aspark Owl Special Event",
+          "start": "2021-03-12",
+          "end": "2021-04-09",
+          "objective": "Stage 1 required the NIO EP9 (Fire and Lightning Legend Pass)"
+        }
+      ]
+    }
+  ]
+}

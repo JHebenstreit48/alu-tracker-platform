@@ -1,0 +1,34 @@
+{
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Exclusive",
+          "name": "Exclusive: Trion Nemesis (weekly, Thursday - Friday; Ferrari FXX K required, Lamborghini Egoista and Naran Hyper Coupe bonus cars)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Cyber Monday (Ferrari Season)",
+          "start": "2026-11-30",
+          "end": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "name": "Soft Launch"
+        }
+      ]
+    }
+  ]
+}

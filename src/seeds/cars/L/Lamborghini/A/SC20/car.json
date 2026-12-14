@@ -13,16 +13,6 @@
   "stars": 6,
   "keyCar": true,
   "country": ["Italy"],
-  "obtainableVia": [
-    {
-      "status": "inactive",
-      "methods": ["Limited-Time Packs (Raging Bull Season Update)", "Dragon Boat TLE (Audi Season - Jun 19-26)"]
-    },
-    {
-      "status": "original",
-      "methods": ["Grand Prix (Heatwave Season)", "Heatwave Season Pass"]
-    }
-  ],
   "addedDate": "01/08/2021",
   "blueprints1Star": 0,
   "blueprints2Star": 28,

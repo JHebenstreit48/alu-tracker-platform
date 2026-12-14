@@ -1,0 +1,19 @@
+{
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        "Campaign (Chapter 4 - Ultimate Experience, Race 13)",
+        "Garage Level 36",
+        "Legend Store (Credits: see Legend Store page, Credits dropdown)",
+        "Legend Store (Trade Coins: see Legend Store page, Trade Coins dropdown)"
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        "Special Event (Caribbean Update - Apr 2019, 25 days)"
+      ]
+    }
+  ]
+}

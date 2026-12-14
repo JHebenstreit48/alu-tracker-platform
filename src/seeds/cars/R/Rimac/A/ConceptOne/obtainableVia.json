@@ -1,0 +1,59 @@
+{
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "TMNT Spotlight (support car)",
+          "start": "2026-12-10",
+          "end": "2027-01-07"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 56 (see Legend Store page: Credits dropdown)"
+        },
+        {
+          "area": "Shop",
+          "section": "Packs",
+          "name": "Collector Pack II (Garage Level 56)"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "A+",
+          "from": [
+            "Deluxe Class Cup"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Seasonal Revving",
+          "name": "Starway: Rimac Concept_One (Korean Spring Update)",
+          "start": "2025-04-03",
+          "end": "2025-05-01"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Rimac Concept One Special Event (Electric Season Update)",
+          "start": "2021-09-23",
+          "end": "2021-10-22"
+        }
+      ]
+    }
+  ]
+}

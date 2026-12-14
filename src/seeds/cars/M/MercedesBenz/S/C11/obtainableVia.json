@@ -1,0 +1,24 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "World League Platinum I Triumph Reward (Porsche of Legends Update)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "World League Triumph Reward",
+        "EVO Special Event (Jul 21 - Aug 4, 2026)"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "EVO Special Event (Sep 15 - 29, 2026)",
+        "IMSA Endurance (Sep 15 - Oct 14, 2026)"
+      ]
+    }
+  ]
+}

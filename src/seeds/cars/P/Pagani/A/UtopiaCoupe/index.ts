@@ -1,6 +1,7 @@
 import car from '@/seeds/cars/P/Pagani/A/utopiaCoupe/car.json';
+import obtainableVia from '@/seeds/cars/P/Pagani/A/utopiaCoupe/obtainableVia.json';
 import stats from '@/seeds/cars/P/Pagani/A/utopiaCoupe/stats';
 import upgrades from '@/seeds/cars/P/Pagani/A/utopiaCoupe/upgrades';
 import deltas from '@/seeds/cars/P/Pagani/A/utopiaCoupe/deltas';
 
-export default {...car, ...stats, ...upgrades, ...deltas};
+export default {...car, ...obtainableVia, ...stats, ...upgrades, ...deltas};

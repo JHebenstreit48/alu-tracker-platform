@@ -13,7 +13,6 @@
   "stars": 6,
   "keyCar": true,
   "country": ["China"],
-  "obtainableVia": ["Grand Prix"],
   "added": "Grand Prix",
   "addedWith": "Grand Prix",
   "addedDate": "05/02/2020",

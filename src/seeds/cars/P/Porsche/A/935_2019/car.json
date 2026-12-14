@@ -13,16 +13,6 @@
   "stars": 6,
   "keyCar": true,
   "country": ["Germany"],
-  "obtainableVia": [
-    {
-      "status": "inactive",
-      "methods": ["Grand Prix", "Grand Prix Rerun (Festive Sparks and Dragon Race Update)", "Special Hunt (Oct 7-22, 2025)"]
-    },
-    {
-      "status": "original",
-      "methods": ["Grand Prix (Wanderlust and Fifth Anniversary Season Update)"]
-    }
-  ],
   "addedDate": "31/05/2023",
   "blueprints1Star": 0,
   "blueprints2Star": 28,

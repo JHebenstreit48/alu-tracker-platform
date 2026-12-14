@@ -12,20 +12,6 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["United States of America"],
-  "obtainableVia": [
-    {
-      "status": "upcoming",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "name": "Teenage Mutant Ninja Turtles Spotlight (Shell & Snow Season - main car)",
-          "start": "2026-12-10",
-          "end": "2027-01-07"
-        }
-      ]
-    }
-  ],
   "addedDate": "09/12/2026",
   "blueprints1Star": 30,
   "blueprints2Star": 35,

@@ -13,20 +13,6 @@
   "stars": 6,
   "keyCar": true,
   "country": ["United Kingdom"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Bentley Speed 8 Grand Prix (Audi Season Update, Raw Circuit Season - key)",
-          "start": "2026-07-06",
-          "end": "2026-07-23"
-        }
-      ]
-    }
-  ],
   "addedDate": "24/05/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 40,

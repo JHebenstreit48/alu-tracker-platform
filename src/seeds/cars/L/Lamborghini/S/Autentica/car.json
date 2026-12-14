@@ -13,56 +13,6 @@
   "stars": 5,
   "keyCar": true,
   "country": ["Italy"],
-  "obtainableVia": [
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Crimson Equinox Season (key at Tier 1, 10 blueprints at later tiers)",
-          "start": "2025-09-18",
-          "end": "2025-10-16"
-        },
-        {
-          "area": "Daily Events",
-          "section": "Star Hunt",
-          "name": "Lamborghini Autentica (8 blueprints)",
-          "start": "2025-09-18",
-          "end": "2025-09-28"
-        },
-        {
-          "area": "Daily Events",
-          "section": "Epic Hunt",
-          "name": "Lamborghini Autentica (1 Epic Import Part)",
-          "start": "2025-09-28",
-          "end": "2025-10-09"
-        },
-        {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "name": "Holi Fest (Flames of Fortune Update)",
-          "start": "2026-03-03",
-          "end": "2026-03-30"
-        }
-      ]
-    },
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Grand Prix",
-          "name": "Lamborghini Autentica Grand Prix (Asphalt Legends Unite Expansion Update - key)"
-        },
-        {
-          "area": "Daily Events",
-          "section": "TLE",
-          "name": "Lamborghini Autentica Showcase (blueprints and Epic Import Parts)"
-        }
-      ]
-    }
-  ],
   "addedDate": "16/07/2024",
   "blueprints1Star": 0,
   "blueprints2Star": 35,

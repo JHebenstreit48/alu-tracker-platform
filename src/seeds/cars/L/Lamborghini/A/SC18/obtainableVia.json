@@ -1,0 +1,23 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        "Grand Prix (Lamborghini Season Update)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Limited-Time Packs (Raging Bull Season Update)",
+        "Special Hunt (Legacy of Speed Update)"
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        "Ultimate Pass Featured Key (Audi Season)"
+      ]
+    }
+  ]
+}

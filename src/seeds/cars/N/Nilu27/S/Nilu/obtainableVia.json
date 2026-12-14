@@ -1,0 +1,60 @@
+{
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Spotlight"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "DragonForce Spotlight",
+          "name": "DragonForce Pass",
+          "from": [
+            "40 Epic Blueprints"
+          ],
+          "start": "2026-02-03",
+          "end": "2026-03-03"
+        },
+        {
+          "area": "Special Events",
+          "section": "DragonForce Spotlight",
+          "name": "Spotlight stages",
+          "from": [
+            "50 Epic Blueprints"
+          ],
+          "start": "2026-02-03",
+          "end": "2026-03-03"
+        },
+        {
+          "area": "Special Events",
+          "section": "DragonForce Spotlight",
+          "name": "Collector Rewards",
+          "from": [
+            "8 Epic Blueprints"
+          ],
+          "start": "2026-02-03",
+          "end": "2026-03-03"
+        },
+        {
+          "area": "Special Events",
+          "section": "DragonForce Spotlight",
+          "name": "DragonForce Market",
+          "currency": "DragonForce Tokens",
+          "from": [
+            "Epic Blueprints available through the rotating market inventory"
+          ],
+          "start": "2026-02-03",
+          "end": "2026-03-03"
+        }
+      ]
+    }
+  ]
+}

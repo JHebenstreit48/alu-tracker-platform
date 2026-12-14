@@ -1,0 +1,18 @@
+{
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        "Grand Prix",
+        "Grand Prix Rerun (Festive Sparks and Dragon Race Update)",
+        "Special Hunt (Oct 7-22, 2025)"
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        "Grand Prix (Wanderlust and Fifth Anniversary Season Update)"
+      ]
+    }
+  ]
+}

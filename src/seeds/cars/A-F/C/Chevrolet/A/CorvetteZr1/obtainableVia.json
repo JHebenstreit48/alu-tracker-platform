@@ -1,0 +1,66 @@
+{
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Classic World Series: Platinum & Legend packs (Grand Prix Update - Asphalt Legends Unite Expansion Update)"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Gold, Platinum & Legend packs (Festive Fury Update)",
+          "start": "2024-12-11",
+          "end": "2025-02-05"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Hunt",
+          "name": "Korean Spring Update",
+          "start": "2025-04-22",
+          "end": "2025-05-06"
+        },
+        {
+          "area": "Gameloft Shop",
+          "section": "Free Daily Gift",
+          "name": "2 blueprints daily (Gameloft ID accounts)",
+          "start": "2025-04-24",
+          "end": "2025-05-05"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Stars & Stripes Reignited (Pinnacle of Speed Update)",
+          "start": "2025-07-03",
+          "end": "2025-07-14"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "World League 2025: Gold, Platinum & Legend packs (Heatwave: Afterburn - Flames of Fortune Update)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Seasonal Revving",
+          "name": "EVO Special Event: Ferrari SF90 Stradale (up to 15 blueprints, Phantom Riders Update)",
+          "start": "2025-10-16",
+          "end": "2025-10-27"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "name": "Drive Syndicate 2: Rimac C_Two, now Nevera (Stalwart Monkey chapters - 10 blueprints, plus the Corvette ZR1 Card Pack in the Syndicate Store)",
+          "start": "2019-12-13",
+          "end": "2020-01-24"
+        }
+      ]
+    }
+  ]
+}

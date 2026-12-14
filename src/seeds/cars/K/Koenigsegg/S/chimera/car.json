@@ -13,12 +13,6 @@
   "stars": 6,
   "keyCar": true,
   "country": ["Sweden"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": ["Drive Syndicate 13 (Holiday Overdrive Update - Dec 16, 2025 - Jan 18, 2026)"]
-    }
-  ],
   "addedDate": "08/12/2025",
   "blueprints1Star": 0,
   "blueprints2Star": 45,
