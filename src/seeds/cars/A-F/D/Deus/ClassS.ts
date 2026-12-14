@@ -1,3 +1,3 @@
-import vayanne from '@/seeds/cars/A-F/D/Deus/S/Vayanne';
+import vayanne from '@/seeds/cars/A-F/D/Deus/S/vayanne';
 
 export default [vayanne];
