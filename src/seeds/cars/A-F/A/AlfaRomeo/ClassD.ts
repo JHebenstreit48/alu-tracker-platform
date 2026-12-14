@@ -1,3 +1,3 @@
-import guiliaGtaM from '@/seeds/cars/A/AlfaRomeo/D/GuiliaGTAM';
+import guiliaGtaM from '@/seeds/cars/A-F/A/AlfaRomeo/D/GuiliaGTAM';
 
 export default [guiliaGtaM];

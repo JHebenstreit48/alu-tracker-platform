@@ -1,3 +1,3 @@
-import owl from '@/seeds/cars/A/Aspark/S/Owl';
+import owl from '@/seeds/cars/A-F/A/Aspark/S/Owl';
 
 export default  [owl];

@@ -1,3 +1,3 @@
-import panther from '@/seeds/cars/A/Ares/B/Panther';
+import panther from '@/seeds/cars/A-F/A/Ares/B/Panther';
 
 export default [panther];
