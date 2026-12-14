@@ -1,0 +1,17 @@
+{
+  "obtainableVia": [
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Stars & Stripes Reignited 2026 Spotlight Rerun (Audi Season Update - featured car)",
+          "currency": "Star Tokens",
+          "start": "2026-07-03",
+          "end": "2026-07-12"
+        }
+      ]
+    }
+  ]
+}

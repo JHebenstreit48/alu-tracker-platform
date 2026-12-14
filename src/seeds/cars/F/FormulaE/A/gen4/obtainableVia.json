@@ -1,0 +1,17 @@
+{
+  "obtainableVia": [
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Tour",
+          "name": "Formula E GEN4 Tour (Shell & Snow Update - main car; added to the garage in the Brawl of the Deep Update but first obtainable here; blueprint count to confirm)",
+          "start": "2026-12-10",
+          "end": "2026-12-27",
+          "debut": true
+        }
+      ]
+    }
+  ]
+}

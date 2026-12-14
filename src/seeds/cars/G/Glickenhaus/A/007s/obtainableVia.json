@@ -1,0 +1,26 @@
+{
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        "Prototype Racing Spotlight (Audi Season)"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Grand Prix Rerun",
+        "Special Hunt",
+        "My Hero Academia Special Event",
+        "Multiplayer - (Festive Fury Update)",
+        "Spotlight"
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        "Grand Prix (Festive Season)"
+      ]
+    }
+  ]
+}

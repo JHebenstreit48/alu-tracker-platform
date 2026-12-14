@@ -1,0 +1,18 @@
+{
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        "Limited-Time Packs (Raging Bull Season Update)",
+        "Dragon Boat TLE (Audi Season - Jun 19-26)"
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        "Grand Prix (Heatwave Season)",
+        "Heatwave Season Pass"
+      ]
+    }
+  ]
+}

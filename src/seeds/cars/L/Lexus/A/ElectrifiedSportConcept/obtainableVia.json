@@ -1,0 +1,25 @@
+{
+  "obtainableVia": [
+    {
+      "status": "obsolete",
+      "methods": [
+        "Bugatti Mistral Seasonal Revving (Support Car)",
+        "Elite: Class A TLEs"
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        "Special Events",
+        "Team Pursuit",
+        "Hololive Spotlight"
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        "Special Event (Korean Spring Update)"
+      ]
+    }
+  ]
+}

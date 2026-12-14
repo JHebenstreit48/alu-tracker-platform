@@ -12,43 +12,6 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["United Kingdom"],
-  "obtainableVia": [
-    {
-      "status": "current",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Cups",
-          "pack": "A",
-          "from": ["Class A Cup", "Open Class Cup"]
-        }
-      ]
-    },
-    {
-      "status": "inactive",
-      "methods": [
-        {
-          "area": "Special Events",
-          "section": "Special Event",
-          "name": "McMurtry Spéirling (Festive Fury Update - up to 73 blueprints)",
-          "start": "2025-01-05",
-          "end": "2025-01-17"
-        }
-      ]
-    },
-    {
-      "status": "original",
-      "methods": [
-        {
-          "area": "Daily Events",
-          "section": "Unleashed",
-          "name": "McMurtry Spéirling: Trial, Unleashed & Contest (Supercharged Summer Update - up to 30 blueprints)",
-          "start": "2024-07-10",
-          "end": "2024-07-24"
-        }
-      ]
-    }
-  ],
   "addedDate": "27/05/2024",
   "blueprints1Star": 50,
   "blueprints2Star": 23,

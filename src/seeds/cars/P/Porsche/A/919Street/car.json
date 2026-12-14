@@ -13,16 +13,6 @@
   "stars": 6,
   "keyCar": true,
   "country": ["Germany"],
-  "obtainableVia": [
-    {
-      "status": "original",
-      "methods": ["Special Event (Road to Glory Update - Apr 24 - May 12, 2026)"]
-    },
-    {
-      "status": "inactive",
-      "methods": ["Special Event", "Limited-Time Packs"]
-    }
-  ],
   "addedDate": "30/03/2026",
   "blueprints1Star": 0,
   "blueprints2Star": 40,

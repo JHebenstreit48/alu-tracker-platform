@@ -1,0 +1,53 @@
+{
+  "obtainableVia": [
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 12 (see Legend Store page: Credits dropdown)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Cups",
+          "pack": "A+",
+          "from": [
+            "Class A Cup"
+          ],
+          "name": "Removed in Brawl of the Deep Update"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "pack": "A+",
+          "name": "Club, Solo & Rank rewards (removed in Brawl of the Deep Update)"
+        },
+        {
+          "area": "Special Events",
+          "pack": "A+",
+          "name": "Events with Class A support cars (removed in Brawl of the Deep Update)"
+        },
+        {
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Platinum & Legend League Packs (from Apr 23, 2021)"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "name": "Soft Launch"
+        }
+      ]
+    }
+  ]
+}
