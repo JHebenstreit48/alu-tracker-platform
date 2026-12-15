@@ -1,5 +1,5 @@
-GARAGE ORDER — CLASS B (83) · ✅ 48 · 🔄 0 · ☐ 35
-Generated: 12/15/2026, 12:43:02 PM · numbers are the correct order; marks show what still needs work
+GARAGE ORDER — CLASS B (83) · ✅ 51 · 🔄 0 · ☐ 32
+Generated: 12/15/2026, 1:36:22 PM · numbers are the correct order; marks show what still needs work
 
  114  Porsche 911 GTS Coupé
  115  Aston Martin DB11
@@ -14,7 +14,7 @@ Generated: 12/15/2026, 12:43:02 PM · numbers are the correct order; marks show 
  124  Arash AF10
  125  BMW M4 GT3
  126  Cadillac Cien Concept  ☐ add this number
- 127  Aston Martin Valour  ☐ add this number
+ 127  Aston Martin Valour
  128  Ford GT MK II  ☐ add this number
  129  Lamborghini Huracán STO
  130  Italdesign Zerouno  ☐ add this number
@@ -38,14 +38,14 @@ Generated: 12/15/2026, 12:43:02 PM · numbers are the correct order; marks show 
  148  Chevrolet Corvette Grand Sport
  149  Lamborghini Murciélago LP 640 Roadster
  150  Apex AP-0
- 151  Aston Martin Vantage GT12  ☐ add this number
+ 151  Aston Martin Vantage GT12
  152  Ferrari F12 Berlinetta  ☐ add this number
  153  Apollo IE
  154  SIN R1 550  ☐ add this number
  155  Lamborghini Reventón Roadster  ☐ add this number
  156  McLaren 750S Coupé
  157  Ferrari Enzo Ferrari  ☐ add this number
- 158  Aston Martin One-77  ☐ add this number
+ 158  Aston Martin One-77
  159  Porsche 917 Living Legend  ☐ add this number
  160  Toyota Supra RZ Mark IV
  161  Apollo N

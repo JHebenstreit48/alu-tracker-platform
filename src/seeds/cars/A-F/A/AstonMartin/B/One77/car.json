@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/AstonMartin/one77.webp",
   "class": "B",
+  "garageOrder": 158,
   "brand": "Aston Martin",
   "model": "One-77",
   "normalizedKey": "aston_martin_one_77",
