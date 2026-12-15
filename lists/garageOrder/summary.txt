@@ -1,13 +1,13 @@
-GARAGE ORDER — SUMMARY · generated 12/15/2026, 12:09:09 PM
-Cars in database: 364 · with garageOrder: 326 · without: 38
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 38
+GARAGE ORDER — SUMMARY · generated 12/15/2026, 12:43:02 PM
+Cars in database: 364 · with garageOrder: 329 · without: 35
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 35
 Each class has its own file (classD.txt to classS.txt).
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 326 · 🔄 need a new number: 0 · ☐ still to add: 38
+✅ correct: 329 · 🔄 need a new number: 0 · ☐ still to add: 35
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
-  Class B: ✅ 45 · 🔄 0 · ☐ 38
+  Class B: ✅ 48 · 🔄 0 · ☐ 35
   Class A: ✅ 75 · 🔄 0 · ☐ 0
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
@@ -20,7 +20,7 @@ In correctGarageOrder.ts but no matching car: none
 Problems in correctGarageOrder.ts: none
 
 ── Gaps (numbers 1–364 no car has yet) ──
-123-124, 126-128, 130, 134-138, 140-144, 146-147, 151-152, 154-155, 157-159, 173-181, 183, 186-188
+126-128, 130, 134-138, 141-144, 146-147, 151-152, 154-155, 157-159, 173-181, 183, 186-188
 
 ── Out of range (not 1–364) ──
 none
@@ -28,9 +28,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (38) ──
-  B  Arash AF10  [arash_af10]
-  B  Aston Martin DB12  [aston_martin_db12]
+── Without garageOrder (35) ──
   B  Aston Martin One-77  [aston_martin_one_77]
   B  Aston Martin Valour  [aston_martin_valour]
   B  Aston Martin Vantage GT12  [aston_martin_vantage_gt12]
@@ -42,7 +40,6 @@ none
   B  Ferrari Enzo Ferrari  [ferrari_enzo_ferrari]
   B  Ferrari F12 Berlinetta  [ferrari_f12_berlinetta]
   B  Ferrari F12tdf  [ferrari_f12tdf]
-  B  Ferrari Roma  [ferrari_roma]
   B  Ford GT MK II  [ford_gt_mk_ii]
   B  Ford GT MK IV  [ford_gt_mk_iv]
   B  Formula E Gen 3 Evo Championship Edition  [formula_e_gen_3_evo_championship_edition]
