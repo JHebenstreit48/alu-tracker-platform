@@ -1,8 +1,0 @@
-import oneStar from "@/seeds/cars/R/Rimac/S/neveraTimeAttack/stats/stages/1star.json";
-import twoStar from "@/seeds/cars/R/Rimac/S/neveraTimeAttack/stats/stages/2star.json";
-import threeStar from "@/seeds/cars/R/Rimac/S/neveraTimeAttack/stats/stages/3star.json";
-import fourStar from "@/seeds/cars/R/Rimac/S/neveraTimeAttack/stats/stages/4star.json";
-import fiveStar from "@/seeds/cars/R/Rimac/S/neveraTimeAttack/stats/stages/5star.json";
-import sixStar from "@/seeds/cars/R/Rimac/S/neveraTimeAttack/stats/stages/6star.json";
-
-export default { stages: { oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar } };
