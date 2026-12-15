@@ -4,10 +4,10 @@ import { logConfig } from "@/utils/scripts/carData/seedConfig";
 import {
   buildBrandDocs,
   applyBrandDocs,
-} from "@/scripts/databaseImports/Brands/seedBrands";
+} from "@/scripts/databaseImports/brands/seedBrands";
 
 (async function main(): Promise<void> {
-  console.log("🌱 Seeding brands/manufacturers into Firebase");
+  console.log("🌱 Seeding brands into Firebase");
   logConfig(adminBucket?.name);
 
   const build = await buildBrandDocs();

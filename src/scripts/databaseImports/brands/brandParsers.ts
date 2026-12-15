@@ -1,5 +1,5 @@
 import path from "path";
-import { SeedBrand } from "@/scripts/databaseImports/Brands/seedTypes";
+import { SeedBrand } from "@/scripts/databaseImports/brands/seedTypes";
 
 export type BrandLocation = { lat: number; lng: number };
 export type BrandResource = { text: string; url: string };
