@@ -2,6 +2,7 @@
   "id": 10,
   "image": "/images/cars/L/Lamborghini/sestoelemento.webp",
   "class": "B",
+  "garageOrder": 178,
   "brand": "Lamborghini",
   "model": "Sesto Elemento",
   "normalizedKey": "lamborghini_sesto_elemento",

@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/F/Ford/gtmkiv.webp",
   "class": "B",
+  "garageOrder": 186,
   "brand": "Ford",
   "model": "GT MK IV",
   "normalizedKey": "ford_gt_mk_iv",

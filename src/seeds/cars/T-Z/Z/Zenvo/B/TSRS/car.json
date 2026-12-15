@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/Z/Zenvo/tsrs.webp",
   "class": "B",
+  "garageOrder": 177,
   "brand": "Zenvo",
   "model": "TSR-S",
   "normalizedKey": "zenvo_tsr_s",
@@ -19,6 +20,5 @@
   "blueprints2Star": 26,
   "blueprints3Star": 34,
   "blueprints4Star": 40,
-  "blueprints5Star": 62,
-  "Tags": "Europe; Hybrid"
+  "blueprints5Star": 62
 }

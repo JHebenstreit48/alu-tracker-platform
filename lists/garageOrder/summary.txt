@@ -1,13 +1,13 @@
-GARAGE ORDER — SUMMARY · generated 12/15/2026, 5:23:24 PM
-Cars in database: 364 · with garageOrder: 356 · without: 8
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 8
+GARAGE ORDER — SUMMARY · generated 12/15/2026, 5:38:17 PM
+Cars in database: 364 · with garageOrder: 364 · without: 0
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 0
 Each class has its own file (classD.txt to classS.txt).
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 356 · 🔄 need a new number: 0 · ☐ still to add: 8
+✅ correct: 364 · 🔄 need a new number: 0 · ☐ still to add: 0
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
-  Class B: ✅ 75 · 🔄 0 · ☐ 8
+  Class B: ✅ 83 · 🔄 0 · ☐ 0
   Class A: ✅ 75 · 🔄 0 · ☐ 0
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
@@ -20,7 +20,7 @@ In correctGarageOrder.ts but no matching car: none
 Problems in correctGarageOrder.ts: none
 
 ── Gaps (numbers 1–364 no car has yet) ──
-154-155, 173, 175, 177-178, 183, 186
+none
 
 ── Out of range (not 1–364) ──
 none
@@ -28,12 +28,4 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (8) ──
-  B  Ford GT MK IV  [ford_gt_mk_iv]
-  B  FV Frangivento GT65  [fv_frangivento_gt65]
-  B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
-  B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
-  B  Lamborghini Sesto Elemento  [lamborghini_sesto_elemento]
-  B  Lotus Evija  [lotus_evija]
-  B  SIN R1 550  [sin_r1_550]
-  B  Zenvo TSR-S  [zenvo_tsr_s]
+── Without garageOrder (0) ──
