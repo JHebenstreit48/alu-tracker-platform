@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/D/Drako/gte.webp",
   "class": "B",
+  "garageOrder": 136,
   "brand": "Drako",
   "model": "GTE",
   "normalizedKey": "drako_gte",
@@ -11,13 +12,11 @@
   "rarity": "Rare",
   "stars": 4,
   "country": ["United States of America"],
-  "epics": 8,
   "added": "Electric Season",
   "addedWith": "Car Hunt",
   "addedDate": "23/09/2021",
   "blueprints1Star": 40,
   "blueprints2Star": 12,
   "blueprints3Star": 22,
-  "blueprints4Star": 36,
-  "Tags": "Electric; Super Car"
+  "blueprints4Star": 36
 }

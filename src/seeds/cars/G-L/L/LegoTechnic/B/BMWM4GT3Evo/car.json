@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/L/LegoTechnic/bmwm4gt3evo.webp",
   "class": "B",
+  "garageOrder": 147,
   "brand": "LEGO Technic",
   "model": "BMW M4 GT3 Evo",
   "normalizedKey": "lego_technic_bmw_m4_gt3_evo",

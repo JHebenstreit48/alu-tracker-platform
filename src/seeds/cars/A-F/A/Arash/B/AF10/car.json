@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/A/Arash/af10.webp",
   "class": "B",
+  "garageOrder": 124,
   "brand": "Arash",
   "model": "AF10",
   "normalizedKey": "arash_af10",

@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/F/Ferrari/f12tdf.webp",
   "class": "B",
+  "garageOrder": 143,
   "brand": "Ferrari",
   "model": "F12tdf",
   "normalizedKey": "ferrari_f12tdf",
@@ -11,15 +12,11 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["Italy"],
-  "epics": 8,
   "added": "Soft Launch",
-  "addedWith": null,
   "addedDate": "26/02/2018",
   "blueprints1Star": 30,
   "blueprints2Star": 9,
   "blueprints3Star": 13,
   "blueprints4Star": 21,
-  "blueprints5Star": 32,
-  "Garage_Lvl": 13,
-  "Tags": "Europe; Super Car"
+  "blueprints5Star": 32
 }

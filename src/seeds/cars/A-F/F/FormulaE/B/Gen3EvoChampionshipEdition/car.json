@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/F/FormulaE/gen3evochampionshipedition.webp",
   "class": "B",
+  "garageOrder": 146,
   "brand": "Formula E",
   "model": "Gen 3 Evo Championship Edition",
   "normalizedKey": "formula_e_gen_3_evo_championship_edition",

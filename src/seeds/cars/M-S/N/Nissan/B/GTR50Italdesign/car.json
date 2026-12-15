@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/N/Nissan/gtr50italdesign.webp",
   "class": "B",
+  "garageOrder": 176,
   "brand": "Nissan",
   "model": "GT-R50 Italdesign",
   "normalizedKey": "nissan_gt_r50_italdesign",

@@ -2,6 +2,7 @@
   "id": 6,
   "image": "/images/cars/A/AstonMartin/db12.webp",
   "class": "B",
+  "garageOrder": 140,
   "brand": "Aston Martin",
   "model": "DB12",
   "normalizedKey": "aston_martin_db12",

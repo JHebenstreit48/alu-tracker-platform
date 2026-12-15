@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/B/BMW/m4gt3.webp",
   "class": "B",
+  "garageOrder": 125,
   "brand": "BMW",
   "model": "M4 GT3",
   "normalizedKey": "bmw_m4_gt3",

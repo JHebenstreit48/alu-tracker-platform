@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/A/Apollo/ie.webp",
   "class": "B",
+  "garageOrder": 153,
   "brand": "Apollo",
   "model": "IE",
   "normalizedKey": "apollo_ie",

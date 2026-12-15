@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/P/Porsche/carreragt.webp",
   "class": "B",
+  "garageOrder": 174,
   "brand": "Porsche",
   "model": "Carrera GT",
   "normalizedKey": "porsche_carrera_gt",

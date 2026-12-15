@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/C/Cadillac/cienconcept.webp",
   "class": "B",
+  "garageOrder": 126,
   "brand": "Cadillac",
   "model": "Cien Concept",
   "normalizedKey": "cadillac_cien_concept",

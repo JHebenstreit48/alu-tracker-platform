@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/F/Ferrari/296gt3evo.webp",
   "class": "B",
+  "garageOrder": 188,
   "brand": "Ferrari",
   "model": "296 GT3 Evo",
   "normalizedKey": "ferrari_296_gt3_evo",

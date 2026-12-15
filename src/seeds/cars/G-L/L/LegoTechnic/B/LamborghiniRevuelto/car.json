@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/L/LegoTechnic/lamborghinirevuelto.webp",
   "class": "B",
+  "garageOrder": 181,
   "brand": "LEGO Technic",
   "model": "Lamborghini Revuelto",
   "normalizedKey": "lego_technic_lamborghini_revuelto",

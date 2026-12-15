@@ -2,6 +2,7 @@
   "id": 6,
   "image": "/images/cars/P/Porsche/917livinglegend.webp",
   "class": "B",
+  "garageOrder": 159,
   "brand": "Porsche",
   "model": "917 Living Legend",
   "normalizedKey": "porsche_917_living_legend",

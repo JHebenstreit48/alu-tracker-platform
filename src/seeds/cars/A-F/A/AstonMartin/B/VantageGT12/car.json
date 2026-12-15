@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/A/AstonMartin/vantagegt12.webp",
   "class": "B",
+  "garageOrder": 151,
   "brand": "Aston Martin",
   "model": "Vantage GT12",
   "normalizedKey": "aston_martin_vantage_gt12",
