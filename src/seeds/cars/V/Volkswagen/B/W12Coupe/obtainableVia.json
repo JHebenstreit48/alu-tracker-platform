@@ -1,28 +1,72 @@
 {
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "current",
       "methods": [
-        "Special Event (European Season)"
+        {
+          "area": "Special Events",
+          "section": "Showroom",
+          "name": "Volkswagen W12 Coupé Max-Out Event (New Tech and Black Friday Update - blueprints and Epic Import Parts)",
+          "objective": "Available from Garage Level 17. The key comes from the separate Unlock Event, which opens only after all 245 blueprints are collected in the Max-Out Event"
+        },
+        {
+          "area": "Special Events",
+          "section": "Showroom",
+          "name": "Volkswagen W12 Coupé Unlock Event (New Tech and Black Friday Update - key)",
+          "objective": "Opens after all 245 blueprints are collected in the Max-Out Event"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "currency": "Tokens",
+          "name": "Volkswagen W12 Coupé Pack (Showroom - 90 Tokens single, 900 Tokens 10 pull, 15 and 3 blueprints, extended pool)",
+          "objective": "Shown in the Limited-Time Packs tab while the Volkswagen W12 Coupé is the player's selected Showroom car"
+        },
+        {
+          "area": "Shop",
+          "section": "Car Offers",
+          "name": "Volkswagen W12 Coupé Exclusive Pack (Showroom)",
+          "objective": "Shown while the Volkswagen W12 Coupé is the player's selected Showroom car"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "currency": "Tokens",
+          "name": "Lamborghini Sián FKP 37 Supports Pack (Showroom - 85 Tokens single, 850 Tokens 10 pull, 4 or 15 blueprints)",
+          "objective": "Shown while the Lamborghini Sián FKP 37 is the player's selected Showroom car. Featured cars: Volkswagen W12 Coupé, McLaren 570S Spider, Genty Akylone and Lamborghini Veneno (15% drop rate)"
+        }
       ]
     },
     {
       "status": "inactive",
       "methods": [
-        "Grand Prix (Raging Bull Season Update)",
-        "Mayhem Event"
+        {
+          "area": "Special Events",
+          "section": "Mayhem",
+          "name": "Volkswagen W12 Coupé Mayhem Event (Heatwave: Afterburn Update)",
+          "start": "2025-09-04",
+          "end": "2025-09-24"
+        },
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Volkswagen W12 Coupé Grand Prix (Raging Bull Season Update - 4th Anniversary! Season - main car, key on the Final Rounds leaderboard)",
+          "start": "2022-07-10",
+          "end": "2022-07-25"
+        }
       ]
     },
     {
-      "status": "current",
+      "status": "original",
       "methods": [
-        "Showroom - Special Event (Garage Level 17)"
-      ]
-    },
-    {
-      "status": "upcoming",
-      "methods": [
-        "Time Limited Event (Audi Season)"
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Volkswagen W12 Coupé (European Season Update - main car, 19 stages, key at 400 conditions)",
+          "start": "2021-06-04",
+          "end": "2021-07-02",
+          "objective": "Blueprints from race time conditions in most stages, plus 1 each at 50, 100, 150 and 200 conditions; Epic Import Parts from stages 15 - 18, the stage 19 leaderboard and 250 - 350 conditions"
+        }
       ]
     }
   ]

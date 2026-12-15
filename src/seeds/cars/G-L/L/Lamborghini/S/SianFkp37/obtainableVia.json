@@ -6,7 +6,15 @@
         {
           "area": "Special Events",
           "section": "Showroom",
-          "name": "Lamborghini Sián FKP 37 Max-Out Event (from New Tech and Black Friday Update - unlocks after the Volkswagen W12 Coupé and Garage Level 18; playable until all 300 blueprints are collected)"
+          "name": "Lamborghini Sián FKP 37 Max-Out Event (New Tech and Black Friday Update - 22 stages, 14 days once started; playable until all 300 blueprints are collected)",
+          "objective": "Unlock condition in game: get the key for the Volkswagen W12 Coupé. The wiki also lists a garage level requirement (17 or 18, depending on the page). Stage 1 lends a maxed Sián FKP 37 as a free try"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "currency": "Tokens",
+          "name": "Lamborghini Sián FKP 37 Pack (Showroom - 90 Tokens single, 900 Tokens 10 pull)",
+          "objective": "Available while the Sián FKP 37 Showroom is the player's active Showroom event"
         },
         {
           "area": "Shop",
@@ -17,7 +25,7 @@
           "area": "Shop",
           "section": "Legend Store",
           "currency": "Credits",
-          "name": "From Garage Level 60 (see Legend Store page: Credits dropdown)"
+          "name": "From Garage Level 60 (Collector Stage II - see Legend Store page: Credits dropdown)"
         }
       ]
     },
@@ -27,9 +35,10 @@
         {
           "area": "Special Events",
           "section": "Special Event",
-          "name": "Lamborghini Sesto Elemento (Raging Bull Season Update - Sián and Sesto Elemento as joint main cars)",
+          "name": "Lamborghini Sesto Elemento (Raging Bull Season Update - featured car alongside the Sesto Elemento and Miura Concept)",
           "start": "2022-06-02",
-          "end": "2022-06-23"
+          "end": "2022-06-23",
+          "objective": "Sián blueprints in stages 1, 2, 4, 5 and 7 - 10, plus 1 at 50 conditions and 1 at 100 conditions"
         }
       ]
     },
@@ -39,16 +48,17 @@
         {
           "area": "Special Events",
           "section": "Special Event",
-          "name": "Lamborghini Veneno (Lamborghini Season Update - up to 6 blueprints per stage in stages 9 - 13, May 16 - 20)",
-          "start": "2020-05-08",
-          "end": "2020-05-28"
+          "name": "Lamborghini Sián FKP 37 (Lamborghini Season Update - main car)",
+          "start": "2020-06-05",
+          "end": "2020-06-27"
         },
         {
           "area": "Special Events",
           "section": "Special Event",
-          "name": "Lamborghini Sián FKP 37 (Lamborghini Season Update)",
-          "start": "2020-06-05",
-          "end": "2020-06-27"
+          "name": "Lamborghini Veneno (Lamborghini Season Update - up to 6 Sián blueprints per stage in stages 9 - 13)",
+          "start": "2020-05-08",
+          "end": "2020-05-28",
+          "objective": "Stages 9 - 13 were available May 16 - 20, 2020"
         }
       ]
     }
