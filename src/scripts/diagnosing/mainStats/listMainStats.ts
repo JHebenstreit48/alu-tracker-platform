@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
-import { CAR_CLASSES, isComplete, readMainStatsCars, unmatchedNotOnMei } from '@/scripts/Diagnosing/mainStats/mainStatsCars';
-import { formatClassFile, formatSummary } from '@/scripts/Diagnosing/mainStats/mainStatsReportFormatter';
+import { CAR_CLASSES, isComplete, readMainStatsCars, unmatchedNotOnMei } from '@/scripts/diagnosing/mainStats/mainStatsCars';
+import { formatClassFile, formatSummary } from '@/scripts/diagnosing/mainStats/mainStatsReportFormatter';
 
 const SEEDS_DIR = path.resolve(__dirname, '../../../seeds/cars');
 const OUT_DIR = path.resolve(__dirname, '../../../../lists/mainStats');

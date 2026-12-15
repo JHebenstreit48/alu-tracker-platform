@@ -1,5 +1,5 @@
-import { isFormatOnly } from '@/scripts/Diagnosing/mainStats/mainStatsChecks';
-import { CAR_CLASSES, isComplete, type MainStatsCar } from '@/scripts/Diagnosing/mainStats/mainStatsCars';
+import { isFormatOnly } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
+import { CAR_CLASSES, isComplete, type MainStatsCar } from '@/scripts/diagnosing/mainStats/mainStatsCars';
 
 interface Counts {
   total: number;

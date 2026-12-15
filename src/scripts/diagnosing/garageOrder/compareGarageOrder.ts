@@ -1,5 +1,5 @@
 import type { GarageCar } from '@/types/scripts';
-import { CORRECT_GARAGE_ORDER } from '@/scripts/Diagnosing/garageOrder/correctGarageOrder';
+import { CORRECT_GARAGE_ORDER } from '@/scripts/diagnosing/garageOrder/correctGarageOrder';
 
 export const GARAGE_CLASSES = ['D', 'C', 'B', 'A', 'S'] as const;
 

@@ -3,19 +3,19 @@ import path from 'path';
 
 import { CURRENT_UPDATE } from '@/shared/data/newUpdateCars';
 
-import { findCarFiles, readCarFile } from '@/scripts/Diagnosing/obtainableVia/obtainableViaCarUtils';
+import { findCarFiles, readCarFile } from '@/scripts/diagnosing/obtainableVia/obtainableViaCarUtils';
 
 import {
   groupByClass,
   splitUpdateCars,
   validateNewUpdateCars,
-} from '@/scripts/Diagnosing/obtainableVia/obtainableViaReportUtils';
+} from '@/scripts/diagnosing/obtainableVia/obtainableViaReportUtils';
 
 import {
   countMoved,
   formatClassFile,
   formatSummary,
-} from '@/scripts/Diagnosing/obtainableVia/obtainableViaReportFormatter';
+} from '@/scripts/diagnosing/obtainableVia/obtainableViaReportFormatter';
 
 const SEEDS_DIR = path.resolve(__dirname, '../../../seeds/cars');
 const OUT_DIR = path.resolve(__dirname, '../../../../lists/obtainableVia');

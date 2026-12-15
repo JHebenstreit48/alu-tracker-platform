@@ -1,6 +1,6 @@
 import { NEW_UPDATE_CARS } from '@/shared/data/newUpdateCars';
 
-import { BUCKETS } from '@/scripts/Diagnosing/obtainableVia/obtainableViaCarUtils';
+import { BUCKETS } from '@/scripts/diagnosing/obtainableVia/obtainableViaCarUtils';
 
 import type { BucketCounts, CarRecord } from '@/types/scripts/carData/obtainableVia';
 

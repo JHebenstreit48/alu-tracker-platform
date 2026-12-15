@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import type { GarageCar } from '@/types/scripts';
 import { findGarageCarFiles, findGarageDuplicates, findGarageGaps, readGarageCar } from '@/utils/scripts/carData';
-import { compareGarageOrder, GARAGE_CLASSES, garageRow } from '@/scripts/Diagnosing/garageOrder/compareGarageOrder';
+import { compareGarageOrder, GARAGE_CLASSES, garageRow } from '@/scripts/diagnosing/garageOrder/compareGarageOrder';
 
 const SEEDS_DIR = path.resolve(__dirname, '../../../seeds/cars');
 const OUT_DIR = path.resolve(__dirname, '../../../../lists/garageOrder');

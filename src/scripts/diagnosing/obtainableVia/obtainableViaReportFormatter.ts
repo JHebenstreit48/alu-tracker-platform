@@ -1,5 +1,5 @@
-import { BUCKETS } from '@/scripts/Diagnosing/obtainableVia/obtainableViaCarUtils';
-import { countBuckets, groupByClass } from '@/scripts/Diagnosing/obtainableVia/obtainableViaReportUtils';
+import { BUCKETS } from '@/scripts/diagnosing/obtainableVia/obtainableViaCarUtils';
+import { countBuckets, groupByClass } from '@/scripts/diagnosing/obtainableVia/obtainableViaReportUtils';
 import type { Bucket, CarRecord } from '@/types/scripts/carData/obtainableVia';
 
 export const BUCKET_LABELS: Record<Bucket, string> = {

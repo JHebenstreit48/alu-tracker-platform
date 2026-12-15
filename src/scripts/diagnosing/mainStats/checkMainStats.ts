@@ -1,7 +1,7 @@
 import path from 'path';
 import { NOT_ON_MEI } from '@/scripts/maintenance/removeMei/notOnMei';
-import { isFormatOnly } from '@/scripts/Diagnosing/mainStats/mainStatsChecks';
-import { isComplete, readMainStatsCars, type MainStatsCar } from '@/scripts/Diagnosing/mainStats/mainStatsCars';
+import { isFormatOnly } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
+import { isComplete, readMainStatsCars, type MainStatsCar } from '@/scripts/diagnosing/mainStats/mainStatsCars';
 
 const SEEDS_DIR = path.resolve(__dirname, '../../../seeds/cars');
 const DETAILS = process.argv.includes('--details');

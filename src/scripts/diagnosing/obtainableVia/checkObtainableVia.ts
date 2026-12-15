@@ -1,10 +1,10 @@
 import path from 'path';
 
-import { findCarFiles, readCarFile } from '@/scripts/Diagnosing/obtainableVia/obtainableViaCarUtils';
+import { findCarFiles, readCarFile } from '@/scripts/diagnosing/obtainableVia/obtainableViaCarUtils';
 
-import { countMoved, countSummary } from '@/scripts/Diagnosing/obtainableVia/obtainableViaReportFormatter';
+import { countMoved, countSummary } from '@/scripts/diagnosing/obtainableVia/obtainableViaReportFormatter';
 
-import { groupByClass } from '@/scripts/Diagnosing/obtainableVia/obtainableViaReportUtils';
+import { groupByClass } from '@/scripts/diagnosing/obtainableVia/obtainableViaReportUtils';
 
 import type { Bucket, CarRecord } from '@/types/scripts/carData/obtainableVia';
 

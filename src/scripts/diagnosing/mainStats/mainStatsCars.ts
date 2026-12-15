@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { NOT_ON_MEI } from '@/scripts/maintenance/removeMei/notOnMei';
-import { checkCarStats, readJson, type CheckResult } from '@/scripts/Diagnosing/mainStats/mainStatsChecks';
+import { checkCarStats, readJson, type CheckResult } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
 
 export const CAR_CLASSES = ['D', 'C', 'B', 'A', 'S'] as const;
 
