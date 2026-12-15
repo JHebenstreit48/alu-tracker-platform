@@ -1,13 +1,13 @@
-GARAGE ORDER — SUMMARY · generated 12/15/2026, 1:36:22 PM
-Cars in database: 364 · with garageOrder: 332 · without: 32
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 32
+GARAGE ORDER — SUMMARY · generated 12/15/2026, 1:46:39 PM
+Cars in database: 364 · with garageOrder: 335 · without: 29
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 29
 Each class has its own file (classD.txt to classS.txt).
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 332 · 🔄 need a new number: 0 · ☐ still to add: 32
+✅ correct: 335 · 🔄 need a new number: 0 · ☐ still to add: 29
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
-  Class B: ✅ 51 · 🔄 0 · ☐ 32
+  Class B: ✅ 54 · 🔄 0 · ☐ 29
   Class A: ✅ 75 · 🔄 0 · ☐ 0
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
@@ -20,7 +20,7 @@ In correctGarageOrder.ts but no matching car: none
 Problems in correctGarageOrder.ts: none
 
 ── Gaps (numbers 1–364 no car has yet) ──
-126, 128, 130, 134-138, 141-144, 146-147, 152, 154-155, 157, 159, 173-181, 183, 186-188
+134-138, 141-144, 146-147, 152, 154-155, 157, 159, 173-181, 183, 186-188
 
 ── Out of range (not 1–364) ──
 none
@@ -28,8 +28,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (32) ──
-  B  Cadillac Cien Concept  [cadillac_cien_concept]
+── Without garageOrder (29) ──
   B  Drako GTE  [drako_gte]
   B  Ferrari 296 GT3 Evo  [ferrari_296_gt3_evo]
   B  Ferrari 488 Challenge Evo  [ferrari_488_challenge_evo]
@@ -37,12 +36,10 @@ none
   B  Ferrari Enzo Ferrari  [ferrari_enzo_ferrari]
   B  Ferrari F12 Berlinetta  [ferrari_f12_berlinetta]
   B  Ferrari F12tdf  [ferrari_f12tdf]
-  B  Ford GT MK II  [ford_gt_mk_ii]
   B  Ford GT MK IV  [ford_gt_mk_iv]
   B  Formula E Gen 3 Evo Championship Edition  [formula_e_gen_3_evo_championship_edition]
   B  FV Frangivento GT65  [fv_frangivento_gt65]
   B  Glickenhaus 003S  [glickenhaus_003s]
-  B  Italdesign Zerouno  [italdesign_zerouno]
   B  Kepler Motion  [kepler_motion]
   B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
   B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
