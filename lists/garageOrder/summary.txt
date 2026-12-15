@@ -1,13 +1,13 @@
-GARAGE ORDER — SUMMARY · generated 12/14/2026, 9:01:13 PM
-Cars in database: 364 · with garageOrder: 322 · without: 42
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 42
+GARAGE ORDER — SUMMARY · generated 12/14/2026, 9:10:29 PM
+Cars in database: 364 · with garageOrder: 323 · without: 41
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 41
 Each class has its own file (classD.txt to classS.txt).
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 322 · 🔄 need a new number: 0 · ☐ still to add: 42
+✅ correct: 323 · 🔄 need a new number: 0 · ☐ still to add: 41
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
-  Class B: ✅ 41 · 🔄 0 · ☐ 42
+  Class B: ✅ 42 · 🔄 0 · ☐ 41
   Class A: ✅ 75 · 🔄 0 · ☐ 0
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
@@ -20,7 +20,7 @@ In correctGarageOrder.ts but no matching car: none
 Problems in correctGarageOrder.ts: none
 
 ── Gaps (numbers 1–364 no car has yet) ──
-122-128, 130, 134-138, 140-144, 146-147, 151-155, 157-159, 173-183, 186-188
+123-128, 130, 134-138, 140-144, 146-147, 151-155, 157-159, 173-183, 186-188
 
 ── Out of range (not 1–364) ──
 none
@@ -28,7 +28,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (42) ──
+── Without garageOrder (41) ──
   B  Apollo Evo  [apollo_evo]
   B  Apollo IE  [apollo_ie]
   B  Arash AF10  [arash_af10]
@@ -48,7 +48,6 @@ none
   B  Ferrari Roma  [ferrari_roma]
   B  Ford GT MK II  [ford_gt_mk_ii]
   B  Ford GT MK IV  [ford_gt_mk_iv]
-  B  Ford Mustang RTR Spec 5 10th Anniversary  [ford_mustang_rtr_spec_5_10th_anniversary]
   B  Formula E Gen 3 Evo Championship Edition  [formula_e_gen_3_evo_championship_edition]
   B  FV Frangivento GT65  [fv_frangivento_gt65]
   B  Glickenhaus 003S  [glickenhaus_003s]

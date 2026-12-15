@@ -6,23 +6,27 @@ import { compareGarageOrder, GARAGE_CLASSES, garageRow } from '@/scripts/Diagnos
 
 const SEEDS_DIR = path.resolve(__dirname, '../../../seeds/cars');
 const OUT_DIR = path.resolve(__dirname, '../../../../lists/garageOrder');
-const JSON_DIR = path.join(OUT_DIR, 'json');
 const SHOW_MISSING = process.argv.includes('--missing');
-const WRITE_JSON = process.argv.includes('--json');
+const TIMESTAMP_PATTERN = /\d{1,2}\/\d{1,2}\/\d{4},\s\d{1,2}:\d{2}:\d{2}\s?[AP]M/g;
 
-function writeClassJson(numbered: GarageCar[]): void {
-  fs.mkdirSync(JSON_DIR, { recursive: true });
-  for (const carClass of GARAGE_CLASSES) {
-    const json = numbered
-      .filter((c) => c.carClass === carClass)
-      .map((c) => ({ garageOrder: c.order, name: c.name, normalizedKey: c.key, folder: c.folder.replace(/\\/g, '/') }));
-    fs.writeFileSync(path.join(JSON_DIR, `Class${carClass}.json`), JSON.stringify(json, null, 2) + '\n');
-  }
+interface ReportFile {
+  name: string;
+  text: string;
 }
 
-function writeText(name: string, text: string): void {
+function withoutTimestamp(text: string): string {
+  return text.replace(TIMESTAMP_PATTERN, '').trimEnd();
+}
+
+function hasChanged({ name, text }: ReportFile): boolean {
+  const file = path.join(OUT_DIR, name);
+  if (!fs.existsSync(file)) return true;
+  return withoutTimestamp(fs.readFileSync(file, 'utf8')) !== withoutTimestamp(text);
+}
+
+function writeText({ name, text }: ReportFile): void {
   fs.writeFileSync(path.join(OUT_DIR, name), text);
-  console.log(`  ${name} (${text.split('\n').length - 1} lines)`);
+  console.log(`  ${name} (${text.split('\n').length} lines)`);
 }
 
 function main(): void {
@@ -61,16 +65,29 @@ function main(): void {
     lines.push(...unnumbered.map((c) => `  ${c.carClass}  ${c.name}  [${c.key}]`));
   }
 
+  const summary: ReportFile = { name: 'summary.txt', text: lines.join('\n') };
+  const classFiles: ReportFile[] = GARAGE_CLASSES.map((carClass) => ({
+    name: `class${carClass}.txt`,
+    text: compare.classFile(carClass, generated),
+  }));
+  const changedClasses = classFiles.filter(hasChanged);
+  const unchangedClasses = classFiles.filter((file) => !changedClasses.includes(file));
+
   fs.mkdirSync(OUT_DIR, { recursive: true });
-  console.log(`Wrote to lists/garageOrder:`);
-  writeText('summary.txt', lines.join('\n') + '\n');
-  GARAGE_CLASSES.forEach((carClass) => writeText(`class${carClass}.txt`, compare.classFile(carClass, generated)));
-  if (WRITE_JSON) {
-    writeClassJson(numbered);
-    console.log('  json/ClassD.json to json/ClassS.json');
-  }
   console.log(`  ${total} cars · ${numbered.length} numbered · ${unnumbered.length} without · ${gaps.count} gaps · ${outOfRange.length} out of range · ${duplicates.length} duplicates`);
   console.log(compare.summary);
+
+  if (changedClasses.length === 0 && !hasChanged(summary)) {
+    console.log('No changes since the last run · nothing written');
+    return;
+  }
+
+  console.log('Wrote to lists/garageOrder:');
+  writeText(summary);
+  changedClasses.forEach(writeText);
+  if (unchangedClasses.length > 0) {
+    console.log(`Unchanged: ${unchangedClasses.map((file) => file.name).join(', ')}`);
+  }
 }
 
 main();

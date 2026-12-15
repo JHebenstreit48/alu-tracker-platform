@@ -73,7 +73,7 @@ export function compareGarageOrder(cars: GarageCar[]) {
       `Generated: ${generated} · numbers are the correct order; marks show what still needs work`,
       '',
       ...inClass.map((c) => `${String(correctNumber(c) ?? c.order ?? '').padStart(4)}  ${c.name}${marker[status.get(c) ?? 'unlisted'](c)}`),
-    ].join('\n') + '\n';
+    ].join('\n');
   };
 
   return { lines, summary: `  vs correct order: ${totals}`, classFile };
