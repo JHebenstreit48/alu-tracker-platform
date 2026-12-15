@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/P/Porsche/718caymanpacmanedition.webp",
   "class": "B",
+  "garageOrder": 187,
   "brand": "Porsche",
   "model": "718 Cayman Pac-Man Edition",
   "normalizedKey": "porsche_718_cayman_pac_man_edition",
@@ -17,6 +18,5 @@
   "blueprints3Star": 35,
   "blueprints4Star": 40,
   "blueprints5Star": 50,
-  "blueprints6Star": 60,
-  "Tags": "Europe"
+  "blueprints6Star": 60
 }

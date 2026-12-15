@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/P/Porsche/911gt3rs.webp",
   "class": "B",
+  "garageOrder": 179,
   "brand": "Porsche",
   "model": "911 GT3 RS",
   "normalizedKey": "porsche_911_gt3_rs",
@@ -11,15 +12,12 @@
   "rarity": "Epic",
   "stars": 6,
   "country": ["Germany"],
-  "epics": 12,
   "added": "Tune It Up",
-  "addedWith": null,
   "addedDate": "27/07/2019",
   "blueprints1Star": 55,
   "blueprints2Star": 18,
   "blueprints3Star": 24,
   "blueprints4Star": 32,
   "blueprints5Star": 47,
-  "blueprints6Star": 50,
-  "Tags": "Europe"
+  "blueprints6Star": 50
 }

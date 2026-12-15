@@ -1,13 +1,13 @@
-GARAGE ORDER — SUMMARY · generated 12/15/2026, 4:54:38 PM
-Cars in database: 364 · with garageOrder: 350 · without: 14
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 14
+GARAGE ORDER — SUMMARY · generated 12/15/2026, 5:05:25 PM
+Cars in database: 364 · with garageOrder: 354 · without: 10
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 10
 Each class has its own file (classD.txt to classS.txt).
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 350 · 🔄 need a new number: 0 · ☐ still to add: 14
+✅ correct: 354 · 🔄 need a new number: 0 · ☐ still to add: 10
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
-  Class B: ✅ 69 · 🔄 0 · ☐ 14
+  Class B: ✅ 73 · 🔄 0 · ☐ 10
   Class A: ✅ 75 · 🔄 0 · ☐ 0
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
@@ -20,7 +20,7 @@ In correctGarageOrder.ts but no matching car: none
 Problems in correctGarageOrder.ts: none
 
 ── Gaps (numbers 1–364 no car has yet) ──
-141, 154-155, 159, 173-179, 183, 186-187
+141, 154-155, 173, 175-178, 183, 186
 
 ── Out of range (not 1–364) ──
 none
@@ -28,7 +28,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (14) ──
+── Without garageOrder (10) ──
   B  Ford GT MK IV  [ford_gt_mk_iv]
   B  FV Frangivento GT65  [fv_frangivento_gt65]
   B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
@@ -37,9 +37,5 @@ none
   B  Lotus Evija  [lotus_evija]
   B  Nissan GT-R50 Italdesign  [nissan_gt_r50_italdesign]
   B  Nissan R390 GT1  [nissan_r390_gt1]
-  B  Porsche 718 Cayman Pac-Man Edition  [porsche_718_cayman_pac_man_edition]
-  B  Porsche 911 GT3 RS  [porsche_911_gt3_rs]
-  B  Porsche 917 Living Legend  [porsche_917_living_legend]
-  B  Porsche Carrera GT  [porsche_carrera_gt]
   B  SIN R1 550  [sin_r1_550]
   B  Zenvo TSR-S  [zenvo_tsr_s]
