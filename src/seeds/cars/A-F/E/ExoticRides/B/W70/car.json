@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/E/ExoticRides/w70.webp",
   "class": "B",
+  "garageOrder": 118,
   "brand": "Exotic Rides",
   "model": "W70",
   "normalizedKey": "exotic_rides_w70",

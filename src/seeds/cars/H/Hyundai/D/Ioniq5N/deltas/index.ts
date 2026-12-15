@@ -1,4 +1,0 @@
-import importDeltas from '@/seeds/cars/H/Hyundai/D/Ioniq5N/deltas/imports';
-import stageDeltas from '@/seeds/cars/H/Hyundai/D/Ioniq5N/deltas/stages';
-
-export default { ...importDeltas, ...stageDeltas };

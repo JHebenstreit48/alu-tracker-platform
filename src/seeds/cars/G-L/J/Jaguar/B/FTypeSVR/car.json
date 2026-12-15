@@ -1,0 +1,20 @@
+{
+  "id": 1,
+  "image": "/images/cars/J/Jaguar/ftypesvr.webp",
+  "class": "B",
+  "garageOrder": 116,
+  "brand": "Jaguar",
+  "model": "F-Type SVR",
+  "normalizedKey": "jaguar_f_type_svr",
+  "status": "in progress",
+  "message": "Still adding data",
+  "sources": ["MEI", "Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet"],
+  "rarity": "Rare",
+  "stars": 4,
+  "country": ["United Kingdom"],
+  "addedDate": "26/02/2018",
+  "blueprints1Star": 30,
+  "blueprints2Star": 12,
+  "blueprints3Star": 24,
+  "blueprints4Star": 36
+}

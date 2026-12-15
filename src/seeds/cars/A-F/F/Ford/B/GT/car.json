@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/F/Ford/gt.webp",
   "class": "B",
+  "garageOrder": 120,
   "brand": "Ford",
   "model": "GT",
   "normalizedKey": "ford_gt",
