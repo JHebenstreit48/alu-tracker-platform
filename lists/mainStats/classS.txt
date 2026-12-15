@@ -1,13 +1,11 @@
 MAIN STATS — CLASS S (93) · ✅ 27 complete · ☐ 66 incomplete (20 format only)
-Generated: 12/14/2026, 10:22:33 PM
+Generated: 12/14/2026, 10:46:03 PM
 
 INCOMPLETE (66)
 
 Ajlani Drakuma [ajlani_drakuma]
   Path: A-F\A\Ajlani\S\Drakuma
   - stock format: topSpeed 419, acceleration 77.5
-  - maxStar format: oneStar topSpeed 422, twoStar topSpeed 425.3, threeStar topSpeed 428.9, fourStar topSpeed 432.5, fourStar nitro 55, fiveStar topSpeed 436.4, fiveStar handling 46.4, sixStar topSpeed 441
-  - gold format: topSpeed 441
 
 Aspark Owl [aspark_owl]
   Path: A-F\A\Aspark\S\Owl
