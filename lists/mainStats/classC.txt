@@ -1,7 +1,7 @@
-MAIN STATS — CLASS C (65) · ✅ 12 complete · ☐ 53 incomplete (6 format only)
-Generated: 12/14/2026, 10:22:33 PM
+MAIN STATS — CLASS C (65) · ✅ 13 complete · ☐ 52 incomplete (6 format only)
+Generated: 12/14/2026, 10:34:41 PM
 
-INCOMPLETE (53)
+INCOMPLETE (52)
 
 Arrinera Hussarya 33 [arrinera_hussarya_33]
   Path: A-F\A\Arrinera\C\Hussarya33
@@ -228,11 +228,6 @@ Mercedes-Benz C 63 AMG DTM [mercedes_benz_c_63_amg_dtm]  (new)
   - maxStar format: oneStar topSpeed 308.1
   - gold unfinished: gold
 
-Mercedes-Benz CLK-GTR [mercedes_benz_clk_gtr]
-  Path: M-S\M\MercedesBenz\C\ClkGtr
-  - stock unfinished: stock
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
-
 Mitsubishi Lancer Evolution X Tekken Edition [mitsubishi_lancer_evolution_x_tekken_edition]  (new)
   Path: M-S\M\Mitsubishi\C\LancerEvolutionXTekkenEdition
   - stock format: topSpeed 327.5
@@ -318,7 +313,7 @@ Vencer Sarthe [vencer_sarthe]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 350.5
 
-COMPLETE (12)
+COMPLETE (13)
   Acura 2017 NSX
   Acura NSX GT3 Evo
   Ares S1
@@ -330,4 +325,5 @@ COMPLETE (12)
   Dodge Charger SRT® Hellcat Redeye Widebody  (new)
   Lucid Air Sapphire  (new)
   Mercedes-Benz AMG GT Black Series
+  Mercedes-Benz CLK-GTR
   Praga Bohema
