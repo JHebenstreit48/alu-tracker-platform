@@ -26,7 +26,6 @@
     "check:normalized-keys": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/checkNormalizedKeys.ts",
     "seed:diagnose": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/diagnoseCarSet.ts",
 
-    "list:cars": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/listCars.ts",
     "list:carNames": "ts-node -r tsconfig-paths/register src/scripts/listCarNames.ts",
     "list:garage-order": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/garageOrder/listGarageOrder.ts",
     "list:obtainable": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/obtainableVia/listObtainableVia.ts",
