@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/F/Ferrari/enzoferrari.webp",
   "class": "B",
+  "garageOrder": 157,
   "brand": "Ferrari",
   "model": "Enzo Ferrari",
   "normalizedKey": "ferrari_enzo_ferrari",
@@ -11,7 +12,6 @@
   "rarity": "Epic",
   "stars": 5,
   "country": ["Italy"],
-  "epics": 8,
   "added": "Ferrari Season",
   "addedWith": "LP car",
   "addedDate": "20/10/2020",
@@ -19,7 +19,5 @@
   "blueprints2Star": 17,
   "blueprints3Star": 23,
   "blueprints4Star": 32,
-  "blueprints5Star": 45,
-  "Garage_Lvl": 48,
-  "Tags": "Europe"
+  "blueprints5Star": 45
 }

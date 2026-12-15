@@ -1,13 +1,13 @@
-GARAGE ORDER — SUMMARY · generated 12/15/2026, 2:02:50 PM
-Cars in database: 364 · with garageOrder: 338 · without: 26
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 26
+GARAGE ORDER — SUMMARY · generated 12/15/2026, 4:16:12 PM
+Cars in database: 364 · with garageOrder: 342 · without: 22
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 22
 Each class has its own file (classD.txt to classS.txt).
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 338 · 🔄 need a new number: 0 · ☐ still to add: 26
+✅ correct: 342 · 🔄 need a new number: 0 · ☐ still to add: 22
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
-  Class B: ✅ 57 · 🔄 0 · ☐ 26
+  Class B: ✅ 61 · 🔄 0 · ☐ 22
   Class A: ✅ 75 · 🔄 0 · ☐ 0
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
@@ -20,7 +20,7 @@ In correctGarageOrder.ts but no matching car: none
 Problems in correctGarageOrder.ts: none
 
 ── Gaps (numbers 1–364 no car has yet) ──
-134-138, 141, 143-144, 146, 152, 154-155, 157, 159, 173-180, 183, 186-188
+135-138, 141, 143-144, 146, 152, 154-155, 159, 173-179, 183, 186-187
 
 ── Out of range (not 1–364) ──
 none
@@ -28,12 +28,8 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (26) ──
+── Without garageOrder (22) ──
   B  Drako GTE  [drako_gte]
-  B  Ferrari 296 GT3 Evo  [ferrari_296_gt3_evo]
-  B  Ferrari 488 Challenge Evo  [ferrari_488_challenge_evo]
-  B  Ferrari 488 GTB  [ferrari_488_gtb]
-  B  Ferrari Enzo Ferrari  [ferrari_enzo_ferrari]
   B  Ferrari F12 Berlinetta  [ferrari_f12_berlinetta]
   B  Ferrari F12tdf  [ferrari_f12tdf]
   B  Ford GT MK IV  [ford_gt_mk_iv]

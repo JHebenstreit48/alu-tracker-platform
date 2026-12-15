@@ -2,6 +2,7 @@
   "id": 5,
   "image": "/images/cars/F/Ferrari/488gtb.webp",
   "class": "B",
+  "garageOrder": 134,
   "brand": "Ferrari",
   "model": "488 GTB",
   "normalizedKey": "ferrari_488_gtb",
@@ -11,13 +12,10 @@
   "rarity": "Rare",
   "stars": 4,
   "country": ["Italy"],
-  "epics": 8,
   "added": "Soft Launch",
-  "addedWith": null,
   "addedDate": "26/02/2018",
   "blueprints1Star": 40,
   "blueprints2Star": 12,
   "blueprints3Star": 22,
-  "blueprints4Star": 36,
-  "Tags": "Europe; Super Car"
+  "blueprints4Star": 36
 }
