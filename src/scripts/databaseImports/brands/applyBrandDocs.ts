@@ -1,5 +1,5 @@
 import { adminDb } from "@/firebase/firebaseAdmin";
-import type { BrandBuildResult } from "@/scripts/databaseImports/Brands/seedBrands";
+import type { BrandBuildResult } from "@/scripts/databaseImports/brands/seedBrands";
 
 export async function applyBrandDocs(
   build: BrandBuildResult

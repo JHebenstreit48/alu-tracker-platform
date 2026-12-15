@@ -3,7 +3,7 @@ import path from "path";
 
 export const BRANDS_ROOT_DIR = path.resolve(
   process.cwd(),
-  "src/seeds/Manufacturers"
+  "src/seeds/brands"
 );
 
 function* walk(dir: string): Generator<string> {

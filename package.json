@@ -32,8 +32,8 @@
     "list:main-stats": "ts-node -r tsconfig-paths/register src/scripts/diagnosing/mainStats/listMainStats.ts",
 
     "format:car-json": "ts-node -r tsconfig-paths/register src/scripts/maintenance/expandCarJson.ts",
-    "format:brands": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Brands/formatBrandFiles.ts",
-    "template:brands": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Brands/fillBrandTemplates.ts",
+    "format:brands": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/brands/formatBrandFiles.ts",
+    "template:brands": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/brands/fillBrandTemplates.ts",
 
     "scaffold:car": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts",
     "scaffold:car:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts --dry",
