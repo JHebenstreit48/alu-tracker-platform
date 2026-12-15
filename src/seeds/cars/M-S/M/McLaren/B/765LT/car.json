@@ -2,6 +2,7 @@
   "id": 4,
   "image": "/images/cars/M/McLaren/765lt.webp",
   "class": "B",
+  "garageOrder": 145,
   "brand": "McLaren",
   "model": "765LT",
   "normalizedKey": "mclaren_765lt",

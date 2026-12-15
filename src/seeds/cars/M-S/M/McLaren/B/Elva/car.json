@@ -2,6 +2,7 @@
   "id": 3,
   "image": "/images/cars/M/McLaren/elva.webp",
   "class": "B",
+  "garageOrder": 139,
   "brand": "McLaren",
   "model": "Elva",
   "normalizedKey": "mclaren_elva",

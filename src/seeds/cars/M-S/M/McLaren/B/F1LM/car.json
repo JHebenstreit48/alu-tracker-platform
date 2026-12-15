@@ -2,6 +2,7 @@
   "id": 6,
   "image": "/images/cars/M/McLaren/f1lm.webp",
   "class": "B",
+  "garageOrder": 185,
   "brand": "McLaren",
   "model": "F1 LM",
   "normalizedKey": "mclaren_f1_lm",
@@ -12,7 +13,6 @@
   "stars": 6,
   "keyCar": true,
   "country": ["United Kingdom"],
-  "epics": 12,
   "added": "Lamborghini Season",
   "addedWith": "Grand Prix",
   "addedDate": "05/05/2020",
@@ -21,6 +21,5 @@
   "blueprints3Star": 34,
   "blueprints4Star": 46,
   "blueprints5Star": 61,
-  "blueprints6Star": 73,
-  "Tags": "Europe"
+  "blueprints6Star": 73
 }

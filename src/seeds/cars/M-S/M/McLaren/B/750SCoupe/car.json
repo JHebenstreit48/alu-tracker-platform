@@ -2,6 +2,7 @@
   "id": 7,
   "image": "/images/cars/M/McLaren/750scoupe.webp",
   "class": "B",
+  "garageOrder": 156,
   "brand": "McLaren",
   "model": "750S Coupé",
   "normalizedKey": "mclaren_750s_coupe",

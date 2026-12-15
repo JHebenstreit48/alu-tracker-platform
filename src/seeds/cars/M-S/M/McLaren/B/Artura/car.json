@@ -2,6 +2,7 @@
   "id": 2,
   "image": "/images/cars/M/McLaren/artura.webp",
   "class": "B",
+  "garageOrder": 131,
   "brand": "McLaren",
   "model": "Artura",
   "normalizedKey": "mclaren_artura",
