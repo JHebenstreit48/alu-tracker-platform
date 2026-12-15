@@ -8,17 +8,16 @@
   "normalizedKey": "volkswagen_w12_coupe",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["MEI", "Community spreadsheet"],
+  "sources": ["MEI", "Community spreadsheet", "Asphalt Fandom Wiki", "My own in-game research"],
   "rarity": "Epic",
   "stars": 6,
   "keyCar": true,
   "country": ["Germany"],
-  "epics": 12,
   "addedDate": "01/06/2021",
   "blueprints1Star": 0,
   "blueprints2Star": 26,
   "blueprints3Star": 34,
   "blueprints4Star": 46,
   "blueprints5Star": 61,
-  "blueprints6Star": 73
+  "blueprints6Star": 78
 }

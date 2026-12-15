@@ -1,3 +1,43 @@
 {
-  "obtainableVia": []
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Lamborghini Huracán Super Trofeo Evo Unleashed (Holiday Overdrive Update - main car, blueprints in the Trial and Unleashed stages, key in the Unleashed stage)",
+          "start": "2026-01-29",
+          "end": "2026-02-12",
+          "objective": "Key for beating 1:13s in the Unleashed stage with a 5-star car (rank 2,074 or higher). Contest stage gave Epic Import Parts on the leaderboard"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "20 Years (Legacy of Speed Update - Bugatti Chiron Special Event rerun, featured car, blueprints in Stage 6 and the 20th Market)",
+          "start": "2025-07-24",
+          "end": "2025-08-20",
+          "objective": "Stage 6: 5 Epic Blueprints for collecting 15 Gifts (5 times). 20th Market: 2 blueprints for 300 Anniversary Tokens. The key was only available through a real-money offer"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "name": "Season Packs (Festive Season Update - key and blueprints, dates pending)"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Lamborghini Huracán Super Trofeo Evo Grand Prix (Full Throttle Update - 13th Grand Prix, main car, key on the Final Round leaderboard)",
+          "start": "2021-01-18",
+          "end": "2021-02-04",
+          "objective": "Blueprints from the qualifying rounds (3 at 1:31s, 5 for completing all conditions) and from each of the 7 Final Rounds"
+        }
+      ]
+    }
+  ]
 }

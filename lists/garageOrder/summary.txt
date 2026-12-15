@@ -1,13 +1,13 @@
-GARAGE ORDER — SUMMARY · generated 12/13/2026, 10:18:25 PM
-Cars in database: 364 · with garageOrder: 317 · without: 47
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 47
+GARAGE ORDER — SUMMARY · generated 12/14/2026, 9:10:29 PM
+Cars in database: 364 · with garageOrder: 323 · without: 41
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 41
 Each class has its own file (classD.txt to classS.txt).
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 317 · 🔄 need a new number: 0 · ☐ still to add: 47
+✅ correct: 323 · 🔄 need a new number: 0 · ☐ still to add: 41
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
-  Class B: ✅ 36 · 🔄 0 · ☐ 47
+  Class B: ✅ 42 · 🔄 0 · ☐ 41
   Class A: ✅ 75 · 🔄 0 · ☐ 0
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
@@ -20,10 +20,53 @@ In correctGarageOrder.ts but no matching car: none
 Problems in correctGarageOrder.ts: none
 
 ── Gaps (numbers 1–364 no car has yet) ──
-122-128, 130-131, 134-147, 151-159, 173-183, 185-188
+123-128, 130, 134-138, 140-144, 146-147, 151-155, 157-159, 173-183, 186-188
 
 ── Out of range (not 1–364) ──
 none
 
 ── Duplicates ──
 none
+
+── Without garageOrder (41) ──
+  B  Apollo Evo  [apollo_evo]
+  B  Apollo IE  [apollo_ie]
+  B  Arash AF10  [arash_af10]
+  B  Aston Martin DB12  [aston_martin_db12]
+  B  Aston Martin One-77  [aston_martin_one_77]
+  B  Aston Martin Valour  [aston_martin_valour]
+  B  Aston Martin Vantage GT12  [aston_martin_vantage_gt12]
+  B  BMW M4 GT3  [bmw_m4_gt3]
+  B  Cadillac Cien Concept  [cadillac_cien_concept]
+  B  Drako GTE  [drako_gte]
+  B  Ferrari 296 GT3 Evo  [ferrari_296_gt3_evo]
+  B  Ferrari 488 Challenge Evo  [ferrari_488_challenge_evo]
+  B  Ferrari 488 GTB  [ferrari_488_gtb]
+  B  Ferrari Enzo Ferrari  [ferrari_enzo_ferrari]
+  B  Ferrari F12 Berlinetta  [ferrari_f12_berlinetta]
+  B  Ferrari F12tdf  [ferrari_f12tdf]
+  B  Ferrari Roma  [ferrari_roma]
+  B  Ford GT MK II  [ford_gt_mk_ii]
+  B  Ford GT MK IV  [ford_gt_mk_iv]
+  B  Formula E Gen 3 Evo Championship Edition  [formula_e_gen_3_evo_championship_edition]
+  B  FV Frangivento GT65  [fv_frangivento_gt65]
+  B  Glickenhaus 003S  [glickenhaus_003s]
+  B  Italdesign Zerouno  [italdesign_zerouno]
+  B  Kepler Motion  [kepler_motion]
+  B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
+  B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
+  B  Lamborghini Sesto Elemento  [lamborghini_sesto_elemento]
+  B  LEGO Technic BMW M4 GT3 Evo  [lego_technic_bmw_m4_gt3_evo]
+  B  LEGO Technic Chevrolet Corvette Stingray  [lego_technic_chevrolet_corvette_stingray]
+  B  LEGO Technic Lamborghini Revuelto  [lego_technic_lamborghini_revuelto]
+  B  Lotus Evija  [lotus_evija]
+  B  Maserati MC20  [maserati_mc20]
+  B  Nissan GT-R50 Italdesign  [nissan_gt_r50_italdesign]
+  B  Nissan R390 GT1  [nissan_r390_gt1]
+  B  Porsche 718 Cayman Pac-Man Edition  [porsche_718_cayman_pac_man_edition]
+  B  Porsche 911 GT3 RS  [porsche_911_gt3_rs]
+  B  Porsche 911 Turbo 50 Years  [porsche_911_turbo_50_years]
+  B  Porsche 917 Living Legend  [porsche_917_living_legend]
+  B  Porsche Carrera GT  [porsche_carrera_gt]
+  B  SIN R1 550  [sin_r1_550]
+  B  Zenvo TSR-S  [zenvo_tsr_s]

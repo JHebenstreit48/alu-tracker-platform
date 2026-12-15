@@ -1,0 +1,21 @@
+{
+  "id": 3,
+  "image": "/images/cars/M/MercedesBenz/clkgtr.webp",
+  "class": "C",
+  "garageOrder": 83,
+  "brand": "Mercedes-Benz",
+  "model": "CLK-GTR",
+  "normalizedKey": "mercedes_benz_clk_gtr",
+  "status": "in progress",
+  "message": "Still adding data",
+  "sources": ["MEI", "Asphalt Fandom Wiki", "A9 Garage", "ASEC", "Official patch notes", "Nox Fury Patch Notes Video", "My own in-game research", "Community spreadsheet", "asphalt9.info", "YouTube video - GamingWithAwesome"],
+  "rarity": "Epic",
+  "stars": 5,
+  "country": ["Germany"],
+  "addedDate": "28/05/2023",
+  "blueprints1Star": 35,
+  "blueprints2Star": 15,
+  "blueprints3Star": 21,
+  "blueprints4Star": 28,
+  "blueprints5Star": 35
+}

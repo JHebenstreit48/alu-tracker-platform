@@ -1,0 +1,20 @@
+{
+  "id": 2,
+  "image": "/images/cars/M/McLaren/artura.webp",
+  "class": "B",
+  "garageOrder": 131,
+  "brand": "McLaren",
+  "model": "Artura",
+  "normalizedKey": "mclaren_artura",
+  "status": "in progress",
+  "message": "Still adding data",
+  "sources": ["MEI", "Asphalt Fandom Wiki", "My own in-game research", "Community spreadsheet"],
+  "rarity": "Rare",
+  "stars": 4,
+  "country": ["United Kingdom"],
+  "addedDate": "25/09/2023",
+  "blueprints1Star": 55,
+  "blueprints2Star": 35,
+  "blueprints3Star": 44,
+  "blueprints4Star": 54
+}

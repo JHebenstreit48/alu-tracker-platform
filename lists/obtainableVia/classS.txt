@@ -1,5 +1,5 @@
 OBTAINABLE VIA — CLASS S (93)
-Generated: 12/13/2026, 10:17:49 PM · Moved to obtainableVia.json: 93 of 93
+Generated: 12/14/2026, 7:10:29 PM · Moved to obtainableVia.json: 93 of 93
 NEW FORMAT 55 · PARTIAL 17 · OLD FORMAT 15 · EMPTY [] 6 · NULL 0 · NO FIELD 0
 
 [NEW FORMAT]  Ajlani Drakuma

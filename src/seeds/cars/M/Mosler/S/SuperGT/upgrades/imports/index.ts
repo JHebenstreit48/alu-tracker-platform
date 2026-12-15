@@ -1,5 +1,0 @@
-import costs from "@/seeds/cars/M/Mosler/S/SuperGT/upgrades/imports/costs.json";
-import garageLevelXp from "@/seeds/cars/M/Mosler/S/SuperGT/upgrades/imports/garageLevelXp.json";
-import requirements from "@/seeds/cars/M/Mosler/S/SuperGT/upgrades/imports/requirements.json";
-
-export default { imports: { costs, garageLevelXp, requirements } };

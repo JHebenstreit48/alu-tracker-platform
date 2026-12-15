@@ -1,6 +1,6 @@
 OBTAINABLE VIA — CLASS B (83)
-Generated: 12/13/2026, 10:17:49 PM · Moved to obtainableVia.json: 83 of 83
-NEW FORMAT 41 · PARTIAL 10 · OLD FORMAT 16 · EMPTY [] 16 · NULL 0 · NO FIELD 0
+Generated: 12/14/2026, 7:10:29 PM · Moved to obtainableVia.json: 83 of 83
+NEW FORMAT 42 · PARTIAL 9 · OLD FORMAT 16 · EMPTY [] 16 · NULL 0 · NO FIELD 0
 
 [NEW FORMAT]  Apex AP-0
 [PARTIAL]     Apollo Evo
@@ -83,5 +83,5 @@ NEW FORMAT 41 · PARTIAL 10 · OLD FORMAT 16 · EMPTY [] 16 · NULL 0 · NO FIEL
 [OLD FORMAT]  SIN R1 550
 [EMPTY []]    Toyota GR Super Sport Concept
 [NEW FORMAT]  Toyota Supra RZ Mark IV
-[PARTIAL]     Volkswagen W12 Coupé
+[NEW FORMAT]  Volkswagen W12 Coupé
 [OLD FORMAT]  Zenvo TSR-S
