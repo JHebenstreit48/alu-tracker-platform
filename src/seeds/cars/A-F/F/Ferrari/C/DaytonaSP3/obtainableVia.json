@@ -1,3 +1,46 @@
 {
-  "obtainableVia": []
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Ferrari 849 Testarossa (Ferrari Season - support car, rewards to confirm)",
+          "start": "2026-11-11",
+          "end": "2026-11-26",
+          "objective": "Named as a support car in the official patch notes. Remove this entry if the Daytona SP3 was drive-only"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Qixi Festival TLE (Pixel Pursuit Season - featured car with the Ferrari F40 and Ferrari LaFerrari, rewards to confirm)",
+          "start": "2026-08-19",
+          "end": "2026-08-22",
+          "objective": "Named in the official patch notes. Remove this entry if the Daytona SP3 was drive-only"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "20 Years (Legacy of Speed Update - Bugatti Chiron Special Event rerun, featured car, blueprints in Stage 7, the 20th Pass and the 20th Market, key at Stage 7)",
+          "start": "2025-07-24",
+          "end": "2025-08-20",
+          "objective": "Stage 7: 5 Epic Blueprints (twice, collecting 70 Gifts with a 4★ Arrinera Hussarya 33) and the key for collecting 120 Gifts with a 5★ Daytona SP3. 20th Pass Tier 11: 1 blueprint free, 5 premium. 20th Market: 3 blueprints for 1,125 or 2 for 750 Anniversary Tokens"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Grand Prix",
+          "name": "Ferrari Daytona SP3 Grand Prix (Italian Revolution Season II - main car, new Class C rank king)",
+          "start": "2024-03-22",
+          "end": "2024-04-06",
+          "objective": "End date worked out from the standard 15-day Grand Prix (3 qualification days + 6 two-day Final Rounds); matches gameplay video round dates"
+        }
+      ]
+    }
+  ]
 }

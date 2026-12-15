@@ -1,6 +1,6 @@
 OBTAINABLE VIA — CLASS C (65)
-Generated: 12/14/2026, 7:10:29 PM · Moved to obtainableVia.json: 65 of 65
-NEW FORMAT 37 · PARTIAL 7 · OLD FORMAT 15 · EMPTY [] 6 · NULL 0 · NO FIELD 0
+Generated: 12/14/2026, 8:17:43 PM · Moved to obtainableVia.json: 65 of 65
+NEW FORMAT 38 · PARTIAL 7 · OLD FORMAT 15 · EMPTY [] 5 · NULL 0 · NO FIELD 0
 
 [NEW FORMAT]  Acura 2017 NSX
 [NEW FORMAT]  Acura NSX GT3 Evo
@@ -29,7 +29,7 @@ NEW FORMAT 37 · PARTIAL 7 · OLD FORMAT 15 · EMPTY [] 6 · NULL 0 · NO FIELD 
 [NEW FORMAT]  Ferrari 296 GTB
 [PARTIAL]     Ferrari 599XX Evo
 [NEW FORMAT]  Ferrari Amalfi  (new)
-[EMPTY []]    Ferrari Daytona SP3
+[NEW FORMAT]  Ferrari Daytona SP3
 [OLD FORMAT]  Ferrari F40
 [NEW FORMAT]  Ferrari Monza SP1
 [NEW FORMAT]  Ford Shelby GR-1
