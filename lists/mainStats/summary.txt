@@ -1,5 +1,5 @@
 MAIN STATS — SUMMARY
-Generated: 12/14/2026, 10:34:41 PM
+Generated: 12/14/2026, 10:46:03 PM
 
                        Total  Complete  Incomplete  Format only
 All cars                 364        84         280           50
