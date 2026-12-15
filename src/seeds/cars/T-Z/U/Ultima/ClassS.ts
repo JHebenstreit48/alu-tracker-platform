@@ -1,3 +1,3 @@
-import ultima from '@/seeds/cars/U/Ultima/S/RS';
+import ultima from '@/seeds/cars/T-Z/U/Ultima/S/RS';
 
 export default [ultima];
