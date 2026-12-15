@@ -1,5 +1,5 @@
-GARAGE ORDER — CLASS B (83) · ✅ 54 · 🔄 0 · ☐ 29
-Generated: 12/15/2026, 1:46:39 PM · numbers are the correct order; marks show what still needs work
+GARAGE ORDER — CLASS B (83) · ✅ 57 · 🔄 0 · ☐ 26
+Generated: 12/15/2026, 2:02:50 PM · numbers are the correct order; marks show what still needs work
 
  114  Porsche 911 GTS Coupé
  115  Aston Martin DB11
@@ -29,12 +29,12 @@ Generated: 12/15/2026, 1:46:39 PM · numbers are the correct order; marks show w
  139  McLaren Elva
  140  Aston Martin DB12
  141  Nissan R390 GT1  ☐ add this number
- 142  LEGO Technic Chevrolet Corvette Stingray  ☐ add this number
+ 142  LEGO Technic Chevrolet Corvette Stingray
  143  Ferrari F12tdf  ☐ add this number
  144  Maserati MC20  ☐ add this number
  145  McLaren 765LT
  146  Formula E Gen 3 Evo Championship Edition  ☐ add this number
- 147  LEGO Technic BMW M4 GT3 Evo  ☐ add this number
+ 147  LEGO Technic BMW M4 GT3 Evo
  148  Chevrolet Corvette Grand Sport
  149  Lamborghini Murciélago LP 640 Roadster
  150  Apex AP-0
@@ -68,7 +68,7 @@ Generated: 12/15/2026, 1:46:39 PM · numbers are the correct order; marks show w
  178  Lamborghini Sesto Elemento  ☐ add this number
  179  Porsche 911 GT3 RS  ☐ add this number
  180  Ferrari 488 Challenge Evo  ☐ add this number
- 181  LEGO Technic Lamborghini Revuelto  ☐ add this number
+ 181  LEGO Technic Lamborghini Revuelto
  182  Apollo Evo
  183  Lotus Evija  ☐ add this number
  184  Ferrari 12 Cilindri

@@ -1,13 +1,13 @@
-GARAGE ORDER — SUMMARY · generated 12/15/2026, 1:46:39 PM
-Cars in database: 364 · with garageOrder: 335 · without: 29
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 29
+GARAGE ORDER — SUMMARY · generated 12/15/2026, 2:02:50 PM
+Cars in database: 364 · with garageOrder: 338 · without: 26
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 26
 Each class has its own file (classD.txt to classS.txt).
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 335 · 🔄 need a new number: 0 · ☐ still to add: 29
+✅ correct: 338 · 🔄 need a new number: 0 · ☐ still to add: 26
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
-  Class B: ✅ 54 · 🔄 0 · ☐ 29
+  Class B: ✅ 57 · 🔄 0 · ☐ 26
   Class A: ✅ 75 · 🔄 0 · ☐ 0
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
@@ -20,7 +20,7 @@ In correctGarageOrder.ts but no matching car: none
 Problems in correctGarageOrder.ts: none
 
 ── Gaps (numbers 1–364 no car has yet) ──
-134-138, 141-144, 146-147, 152, 154-155, 157, 159, 173-181, 183, 186-188
+134-138, 141, 143-144, 146, 152, 154-155, 157, 159, 173-180, 183, 186-188
 
 ── Out of range (not 1–364) ──
 none
@@ -28,7 +28,7 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (29) ──
+── Without garageOrder (26) ──
   B  Drako GTE  [drako_gte]
   B  Ferrari 296 GT3 Evo  [ferrari_296_gt3_evo]
   B  Ferrari 488 Challenge Evo  [ferrari_488_challenge_evo]
@@ -44,9 +44,6 @@ none
   B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
   B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
   B  Lamborghini Sesto Elemento  [lamborghini_sesto_elemento]
-  B  LEGO Technic BMW M4 GT3 Evo  [lego_technic_bmw_m4_gt3_evo]
-  B  LEGO Technic Chevrolet Corvette Stingray  [lego_technic_chevrolet_corvette_stingray]
-  B  LEGO Technic Lamborghini Revuelto  [lego_technic_lamborghini_revuelto]
   B  Lotus Evija  [lotus_evija]
   B  Maserati MC20  [maserati_mc20]
   B  Nissan GT-R50 Italdesign  [nissan_gt_r50_italdesign]
