@@ -2,6 +2,7 @@
   "id": 1,
   "image": "/images/cars/K/Kepler/motion.webp",
   "class": "B",
+  "garageOrder": 135,
   "brand": "Kepler",
   "model": "Motion",
   "normalizedKey": "kepler_motion",

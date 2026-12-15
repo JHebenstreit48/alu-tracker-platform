@@ -1,13 +1,13 @@
-GARAGE ORDER — SUMMARY · generated 12/15/2026, 4:43:09 PM
-Cars in database: 364 · with garageOrder: 346 · without: 18
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 18
+GARAGE ORDER — SUMMARY · generated 12/15/2026, 4:54:38 PM
+Cars in database: 364 · with garageOrder: 350 · without: 14
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 14
 Each class has its own file (classD.txt to classS.txt).
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 346 · 🔄 need a new number: 0 · ☐ still to add: 18
+✅ correct: 350 · 🔄 need a new number: 0 · ☐ still to add: 14
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
-  Class B: ✅ 65 · 🔄 0 · ☐ 18
+  Class B: ✅ 69 · 🔄 0 · ☐ 14
   Class A: ✅ 75 · 🔄 0 · ☐ 0
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
@@ -20,7 +20,7 @@ In correctGarageOrder.ts but no matching car: none
 Problems in correctGarageOrder.ts: none
 
 ── Gaps (numbers 1–364 no car has yet) ──
-135-138, 141, 154-155, 159, 173-179, 183, 186-187
+141, 154-155, 159, 173-179, 183, 186-187
 
 ── Out of range (not 1–364) ──
 none
@@ -28,12 +28,9 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (18) ──
-  B  Drako GTE  [drako_gte]
+── Without garageOrder (14) ──
   B  Ford GT MK IV  [ford_gt_mk_iv]
   B  FV Frangivento GT65  [fv_frangivento_gt65]
-  B  Glickenhaus 003S  [glickenhaus_003s]
-  B  Kepler Motion  [kepler_motion]
   B  Lamborghini Huracán EVO Spyder  [lamborghini_huracan_evo_spyder]
   B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
   B  Lamborghini Sesto Elemento  [lamborghini_sesto_elemento]
@@ -42,7 +39,6 @@ none
   B  Nissan R390 GT1  [nissan_r390_gt1]
   B  Porsche 718 Cayman Pac-Man Edition  [porsche_718_cayman_pac_man_edition]
   B  Porsche 911 GT3 RS  [porsche_911_gt3_rs]
-  B  Porsche 911 Turbo 50 Years  [porsche_911_turbo_50_years]
   B  Porsche 917 Living Legend  [porsche_917_living_legend]
   B  Porsche Carrera GT  [porsche_carrera_gt]
   B  SIN R1 550  [sin_r1_550]
