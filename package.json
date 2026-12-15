@@ -61,12 +61,12 @@
     "add:spreadsheet-source": "ts-node -r tsconfig-paths/register src/scripts/maintenance/addSpreadsheetSource.ts",
     "remove:mei-new": "ts-node -r tsconfig-paths/register src/scripts/maintenance/removeMei/removeMeiFromNewCars.ts",
 
-    "fill:stage-stats": "ts-node -r tsconfig-paths/register src/scripts/Placeholders/fillStageStats.ts",
-    "fill:stage-stats:apply": "ts-node -r tsconfig-paths/register src/scripts/Placeholders/fillStageStats.ts --apply",
-    "fill:stage-deltas": "ts-node -r tsconfig-paths/register src/scripts/Placeholders/fillStageDeltas.ts",
-    "fill:stage-deltas:apply": "ts-node -r tsconfig-paths/register src/scripts/Placeholders/fillStageDeltas.ts --apply",
-    "fill:import-deltas": "ts-node -r tsconfig-paths/register src/scripts/Placeholders/fillImportDeltas.ts",
-    "fill:import-deltas:apply": "ts-node -r tsconfig-paths/register src/scripts/Placeholders/fillImportDeltas.ts --apply",
+    "fill:stage-stats": "ts-node -r tsconfig-paths/register src/scripts/placeholders/fillStageStats.ts",
+    "fill:stage-stats:apply": "ts-node -r tsconfig-paths/register src/scripts/placeholders/fillStageStats.ts --apply",
+    "fill:stage-deltas": "ts-node -r tsconfig-paths/register src/scripts/placeholders/fillStageDeltas.ts",
+    "fill:stage-deltas:apply": "ts-node -r tsconfig-paths/register src/scripts/placeholders/fillStageDeltas.ts --apply",
+    "fill:import-deltas": "ts-node -r tsconfig-paths/register src/scripts/placeholders/fillImportDeltas.ts",
+    "fill:import-deltas:apply": "ts-node -r tsconfig-paths/register src/scripts/placeholders/fillImportDeltas.ts --apply",
 
     "pull:submissions": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/pullApprovedSubmissions.ts",
     "pull:submissions:dry": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/pullApprovedSubmissions.ts --dry",
