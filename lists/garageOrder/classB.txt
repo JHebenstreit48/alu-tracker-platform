@@ -1,5 +1,5 @@
-GARAGE ORDER — CLASS B (83) · ✅ 44 · 🔄 0 · ☐ 39
-Generated: 12/15/2026, 12:04:07 PM · numbers are the correct order; marks show what still needs work
+GARAGE ORDER — CLASS B (83) · ✅ 45 · 🔄 0 · ☐ 38
+Generated: 12/15/2026, 12:09:09 PM · numbers are the correct order; marks show what still needs work
 
  114  Porsche 911 GTS Coupé
  115  Aston Martin DB11
@@ -12,7 +12,7 @@ Generated: 12/15/2026, 12:04:07 PM · numbers are the correct order; marks show 
  122  Ford Mustang RTR Spec 5 10th Anniversary
  123  Ferrari Roma  ☐ add this number
  124  Arash AF10  ☐ add this number
- 125  BMW M4 GT3  ☐ add this number
+ 125  BMW M4 GT3
  126  Cadillac Cien Concept  ☐ add this number
  127  Aston Martin Valour  ☐ add this number
  128  Ford GT MK II  ☐ add this number

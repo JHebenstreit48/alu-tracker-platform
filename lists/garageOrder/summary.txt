@@ -1,13 +1,13 @@
-GARAGE ORDER — SUMMARY · generated 12/15/2026, 12:04:07 PM
-Cars in database: 364 · with garageOrder: 325 · without: 39
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 39
+GARAGE ORDER — SUMMARY · generated 12/15/2026, 12:09:09 PM
+Cars in database: 364 · with garageOrder: 326 · without: 38
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 38
 Each class has its own file (classD.txt to classS.txt).
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 325 · 🔄 need a new number: 0 · ☐ still to add: 39
+✅ correct: 326 · 🔄 need a new number: 0 · ☐ still to add: 38
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
-  Class B: ✅ 44 · 🔄 0 · ☐ 39
+  Class B: ✅ 45 · 🔄 0 · ☐ 38
   Class A: ✅ 75 · 🔄 0 · ☐ 0
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
@@ -20,7 +20,7 @@ In correctGarageOrder.ts but no matching car: none
 Problems in correctGarageOrder.ts: none
 
 ── Gaps (numbers 1–364 no car has yet) ──
-123-128, 130, 134-138, 140-144, 146-147, 151-152, 154-155, 157-159, 173-181, 183, 186-188
+123-124, 126-128, 130, 134-138, 140-144, 146-147, 151-152, 154-155, 157-159, 173-181, 183, 186-188
 
 ── Out of range (not 1–364) ──
 none
@@ -28,13 +28,12 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (39) ──
+── Without garageOrder (38) ──
   B  Arash AF10  [arash_af10]
   B  Aston Martin DB12  [aston_martin_db12]
   B  Aston Martin One-77  [aston_martin_one_77]
   B  Aston Martin Valour  [aston_martin_valour]
   B  Aston Martin Vantage GT12  [aston_martin_vantage_gt12]
-  B  BMW M4 GT3  [bmw_m4_gt3]
   B  Cadillac Cien Concept  [cadillac_cien_concept]
   B  Drako GTE  [drako_gte]
   B  Ferrari 296 GT3 Evo  [ferrari_296_gt3_evo]
