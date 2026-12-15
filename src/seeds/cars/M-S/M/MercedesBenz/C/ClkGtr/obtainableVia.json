@@ -22,6 +22,12 @@
           "area": "Special Events",
           "pack": "C+",
           "name": "Events with Class C support cars"
+        },
+        {
+          "area": "Multiplayer",
+          "pack": "C+",
+          "name": "Season Series milestone rewards",
+          "objective": "Turbo Flow (Shell & Snow Season) gives a Class C+ pack at 600 score"
         }
       ]
     },
@@ -29,18 +35,26 @@
       "status": "inactive",
       "methods": [
         {
-          "area": "Daily Events",
-          "section": "Star Hunt",
-          "name": "Ferrari Season",
-          "start": "2026-11-19",
-          "end": "2026-11-30"
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "currency": "Tokens",
+          "name": "Mercedes-Benz CLK-GTR featured car pack (Ferrari Season - 75 Tokens single, 750 Tokens 10 pull, standard pool)",
+          "end": "2026-12-11",
+          "objective": "Start date unknown. The timer on Dec 10, 2026 showed 6 hours 34 minutes left"
         },
         {
           "area": "Daily Events",
           "section": "Epic Hunt",
-          "name": "Ferrari Season",
+          "name": "Mercedes-Benz CLK-GTR Epic Hunt (Ferrari Season)",
           "start": "2026-11-29",
           "end": "2026-12-11"
+        },
+        {
+          "area": "Daily Events",
+          "section": "Star Hunt",
+          "name": "Mercedes-Benz CLK-GTR Star Hunt (Ferrari Season)",
+          "start": "2026-11-19",
+          "end": "2026-11-30"
         }
       ]
     },
@@ -48,9 +62,11 @@
       "status": "original",
       "methods": [
         {
-          "area": "Passes",
-          "section": "Legend Pass",
-          "name": "Fifth Anniversary Season (direct unlock)"
+          "area": "Legend Pass",
+          "section": "Ultimate Pass",
+          "name": "Fifth Anniversary Season Legend Pass (Wanderlust and Fifth Anniversary Season Update - direct unlock)",
+          "start": "2023-06-28",
+          "end": "2023-07-26"
         }
       ]
     }

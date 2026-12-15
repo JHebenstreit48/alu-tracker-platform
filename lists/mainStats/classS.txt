@@ -1,0 +1,429 @@
+MAIN STATS — CLASS S (93) · ✅ 27 complete · ☐ 66 incomplete (20 format only)
+Generated: 12/14/2026, 10:22:33 PM
+
+INCOMPLETE (66)
+
+Ajlani Drakuma [ajlani_drakuma]
+  Path: A-F\A\Ajlani\S\Drakuma
+  - stock format: topSpeed 419, acceleration 77.5
+  - maxStar format: oneStar topSpeed 422, twoStar topSpeed 425.3, threeStar topSpeed 428.9, fourStar topSpeed 432.5, fourStar nitro 55, fiveStar topSpeed 436.4, fiveStar handling 46.4, sixStar topSpeed 441
+  - gold format: topSpeed 441
+
+Aspark Owl [aspark_owl]
+  Path: A-F\A\Aspark\S\Owl
+  - stock format: topSpeed 400
+  - maxStar unfinished: twoStar, threeStar, fourStar, fiveStar, sixStar
+  - maxStar format: oneStar topSpeed 401.8
+  - gold format: topSpeed 414.7, acceleration 89.4
+
+Aston Martin Valkyrie [aston_martin_valkyrie]
+  Path: A-F\A\AstonMartin\S\Valkyrie
+  - stock format: topSpeed 360, acceleration 73, handling 52.9
+  - maxStar unfinished: threeStar, fourStar, fiveStar, sixStar
+  - maxStar format: oneStar topSpeed 362.4, twoStar topSpeed 365.2, twoStar nitro 63.3
+  - gold format: topSpeed 378.2, acceleration 80.3, nitro 76.7
+
+ATS Automobili GT [ats_automobili_gt]
+  Path: A-F\A\ATSAutomobili\S\GT
+  - stock format: topSpeed 380, acceleration 76.6
+  - maxStar unfinished: threeStar, fourStar, fiveStar, sixStar
+  - maxStar format: oneStar topSpeed 381.2, oneStar handling 41.6, twoStar topSpeed 382.8
+  - gold format: topSpeed 391.1
+
+Automobili Pininfarina Battista [automobili_pininfarina_battista]
+  Path: A-F\A\AutomobiliPininfarina\S\Battista
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 368.5
+
+Bugatti Centodieci [bugatti_centodieci]
+  Path: A-F\B\Bugatti\S\Centodieci
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 402.7
+
+Bugatti Chiron [bugatti_chiron]
+  Path: A-F\B\Bugatti\S\Chiron
+  - stock format: topSpeed 420
+
+Bugatti Chiron Pur Sport [bugatti_chiron_pur_sport]
+  Path: A-F\B\Bugatti\S\ChironPurSport
+  - stock unfinished: stock
+  - maxStar format: oneStar topSpeed 382.4, oneStar acceleration 80.3, threeStar topSpeed 388.1, fourStar topSpeed 390.0, fourStar acceleration 84.1, fiveStar topSpeed 394.1
+  - gold format: topSpeed 397.8
+
+Bugatti Chiron Super Sport 300+ [bugatti_chiron_super_sport_300_plus]
+  Path: A-F\B\Bugatti\S\ChironSuperSport300Plus
+  - stock format: topSpeed 440
+  - maxStar format: oneStar topSpeed 441.8, twoStar topSpeed 443.9, threeStar topSpeed 446.1, fourStar topSpeed 448.2, fiveStar topSpeed 450.7, sixStar topSpeed 451.2
+  - gold format: topSpeed 453.6, nitro 41.7
+
+Bugatti Mistral [bugatti_mistral]
+  Path: A-F\B\Bugatti\S\Mistral
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 459.8
+
+Bugatti Veyron 16.4 Grand Sport Vitesse [bugatti_veyron_164_grand_sport_vitesse]
+  Path: A-F\B\Bugatti\S\Veyron16Point4GrandSportVitesse
+  - stock format: topSpeed 410, acceleration 76.6, handling 40.2, nitro 37
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 419
+
+BXR Bailey Blade GT1 [bxr_bailey_blade_gt1]
+  Path: A-F\B\BXR\S\BaileyBladeGT1
+  - stock format: topSpeed 434, acceleration 74.8
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 449.5
+
+Chrysler ME 412 [chrysler_me_412]
+  Path: A-F\C\Chrysler\S\me412
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 399.1, acceleration 74.9
+
+Czinger 21C [czinger_21c]
+  Path: A-F\C\Czinger\S\21C
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 423.4
+
+Ferrari FXX K [ferrari_fxx_k]
+  Path: A-F\F\Ferrari\S\FXXK
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
+  - gold format: topSpeed 363.1, acceleration 83.9
+
+Ferrari SF90 Stradale [ferrari_sf90_stradale]
+  Path: A-F\F\Ferrari\S\SF90Stradale
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 355.4
+
+Ford Mustang RTR Spec 5-FD [ford_mustang_rtr_spec_5_fd]  (new)
+  Path: A-F\F\Ford\S\MustangRTRSpec5FD
+  - stock format: topSpeed 403, acceleration 73.9
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold unfinished: gold
+
+FV Frangivento Sorpasso GT3 [fv_frangivento_sorpasso_gt3]
+  Path: A-F\F\FVFrangivento\S\SorpassoGT3
+  - stock format: topSpeed 382.2, acceleration 78.4
+  - maxStar unfinished: sixStar
+  - maxStar format: oneStar topSpeed 383.4, twoStar topSpeed 384.7, threeStar topSpeed 386.2, threeStar nitro 30.6, fourStar topSpeed 387.7, fiveStar topSpeed 389.4
+  - gold format: topSpeed 391.3, acceleration 85.7
+
+Hennessey Venom F5 [hennessey_venom_f5]
+  Path: G-L\H\Hennessey\S\VenomF5
+  - stock format: topSpeed 500, acceleration 76.6
+  - maxStar format: oneStar topSpeed 501.8, oneStar handling 42.7, twoStar topSpeed 503.8, threeStar topSpeed 505.8, fourStar topSpeed 507.8, fiveStar topSpeed 509.9, sixStar topSpeed 510.3
+  - gold format: topSpeed 512.3
+
+HTT Locus Pléthore LC750 [htt_locus_plethore_lc750]
+  Path: G-L\H\HTT\S\LocusPlethoreLC750
+  - stock format: topSpeed 398, acceleration 74.8, handling 59.9, nitro 55.7
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 415.5
+
+Hyundai N Vision 74 Concept [hyundai_n_vision_74_concept]
+  Path: G-L\H\Hyundai\S\NVision74Concept
+  - stock format: topSpeed 390, acceleration 70.3, nitro 35
+  - maxStar format: oneStar topSpeed 391.8, twoStar topSpeed 394, threeStar topSpeed 396.4, fourStar topSpeed 398.7, fiveStar topSpeed 401.4, fiveStar handling 50.1, sixStar topSpeed 402.1
+  - gold format: topSpeed 404.5
+
+Icona Vulcano Spyder [icona_vulcano_spyder]  (new)
+  Path: G-L\I\Icona\S\VulcanoSpyder
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold unfinished: gold
+
+Icona Vulcano Titanium [icona_vulcano_titanium]
+  Path: G-L\I\Icona\S\VulcanoTitanium
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
+  - gold format: topSpeed 381.7
+
+Inferno Automobili Inferno [inferno_automobili_inferno]
+  Path: G-L\I\InfernoAutomobili\S\Inferno
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 412.6
+
+Inferno Automobili Settimo Cerchio [inferno_automobili_settimo_cerchio]
+  Path: G-L\I\InfernoAutomobili\S\SettimoCerchio
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 447.1
+
+Koenigsegg Agera RS [koenigsegg_agera_rs]
+  Path: G-L\K\Koenigsegg\S\ageraRS
+  - stock format: topSpeed 447.2, acceleration 74.8
+  - maxStar format: oneStar topSpeed 452, twoStar topSpeed 457.7, threeStar topSpeed 463.8, fourStar topSpeed 469.9, fiveStar topSpeed 476.8, sixStar topSpeed 478
+  - gold format: topSpeed 484.8
+
+Koenigsegg CC850 [koenigsegg_cc850]
+  Path: G-L\K\Koenigsegg\S\cc850
+  - stock format: topSpeed 465
+  - maxStar format: oneStar topSpeed 466.8, twoStar topSpeed 468.8, threeStar topSpeed 470.9, fourStar topSpeed 473.1, fiveStar topSpeed 475.5, sixStar topSpeed 475.9
+  - gold format: topSpeed 478.3
+
+Koenigsegg CCXR [koenigsegg_ccxr]
+  Path: G-L\K\Koenigsegg\S\CCXR
+  - stock format: topSpeed 400
+  - maxStar format: oneStar topSpeed 401.8, oneStar nitro 56, twoStar topSpeed 403.8, threeStar topSpeed 405.8, fourStar topSpeed 407.7, fiveStar topSpeed 409.8, sixStar topSpeed 410.2
+  - gold format: topSpeed 412.2, acceleration 79.4
+
+Koenigsegg Gemera [koenigsegg_gemera]
+  Path: G-L\K\Koenigsegg\S\gemera
+  - stock format: topSpeed 400
+  - maxStar format: oneStar topSpeed 401.8, twoStar topSpeed 403.8, threeStar topSpeed 405.9, fourStar topSpeed 408, fourStar handling 60, fiveStar topSpeed 410.4, sixStar topSpeed 410.7
+  - gold format: topSpeed 413.1
+
+Koenigsegg Jesko [koenigsegg_jesko]
+  Path: G-L\K\Koenigsegg\S\jesko
+  - stock format: topSpeed 484.0
+  - maxStar format: oneStar topSpeed 485.7, oneStar acceleration 75.5, twoStar topSpeed 487.7, threeStar topSpeed 489.7, fourStar topSpeed 491.8, fiveStar topSpeed 494, sixStar topSpeed 494.2
+  - gold format: topSpeed 496.6
+
+Koenigsegg Jesko Absolut [koenigsegg_jesko_absolut]
+  Path: G-L\K\Koenigsegg\S\jeskoAbsolut
+  - stock format: topSpeed 530
+  - maxStar format: oneStar topSpeed 531.2, twoStar topSpeed 532.8, threeStar topSpeed 534.5, fourStar topSpeed 536.3, fiveStar topSpeed 538.4, sixStar topSpeed 539
+  - gold format: topSpeed 541
+
+Koenigsegg One:1 [koenigsegg_one1]  (new)
+  Path: G-L\K\Koenigsegg\S\OneTo1
+  - stock format: topSpeed 440
+  - maxStar format: oneStar topSpeed 441.8, twoStar topSpeed 444, threeStar topSpeed 446.4, fourStar topSpeed 448.8, fiveStar topSpeed 451.6, sixStar topSpeed 452
+  - gold format: topSpeed 454.8
+
+Koenigsegg Regera [koenigsegg_regera]
+  Path: G-L\K\Koenigsegg\S\Regera
+  - stock format: topSpeed 440
+  - maxStar format: oneStar topSpeed 442.1, twoStar topSpeed 444.6, threeStar topSpeed 447.4, fourStar topSpeed 450.2, fiveStar topSpeed 453.4, sixStar topSpeed 453.9
+
+Koenigsegg Sadair's Spear [koenigsegg_sadairs_spear]  (new)
+  Path: G-L\K\Koenigsegg\S\SadairsSpear
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+
+Lamborghini Autentica [lamborghini_autentica]
+  Path: G-L\L\Lamborghini\S\Autentica
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
+  - gold format: topSpeed 366.9
+
+Lamborghini Centenario [lamborghini_centenario]
+  Path: G-L\L\Lamborghini\S\Centenario
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
+  - gold format: topSpeed 363.9
+
+Lamborghini Egoista [lamborghini_egoista]
+  Path: G-L\L\Lamborghini\S\Egoista
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 366.4
+
+Lamborghini Sián FKP 37 [lamborghini_sian_fkp_37]
+  Path: G-L\L\Lamborghini\S\SianFkp37
+  - stock format: topSpeed 350, acceleration 74.8
+  - maxStar unfinished: twoStar, threeStar, fourStar, fiveStar, sixStar
+  - maxStar format: oneStar topSpeed 352.4
+  - gold format: topSpeed 368.1, acceleration 82.1
+
+Lamborghini Terzo Millennio [lamborghini_terzo_millennio]
+  Path: G-L\L\Lamborghini\S\TerzoMillennio
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 394.3
+
+Lamborghini Veneno [lamborghini_veneno]
+  Path: G-L\L\Lamborghini\S\Veneno
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 370.2, acceleration 81.2
+
+LEGO Technic Bugatti Chiron Pur Sport [lego_technic_bugatti_chiron_pur_sport]  (new)
+  Path: G-L\L\LegoTechnic\S\BugattiChironPurSport
+  - maxStar format: sixStar topSpeed 392.0
+  - gold format: topSpeed 394.8
+
+Mazzanti Evantra Millecavalli [mazzanti_evantra_millecavalli]
+  Path: M-S\M\Mazzanti\S\EvantraMillecavalli
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 412.5, acceleration 82.6
+
+McLaren Senna [mclaren_senna]
+  Path: M-S\M\McLaren\S\Senna
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 358.7
+
+McLaren Speedtail [mclaren_speedtail]
+  Path: M-S\M\McLaren\S\Speedtail
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 416.7, nitro 74.2
+
+Mercedes-Benz C11 [mercedes_benz_c11]  (new)
+  Path: M-S\M\MercedesBenz\S\C11
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold unfinished: gold
+
+Mosler Super GT [mosler_super_gt]  (new)
+  Path: M-S\M\Mosler\S\SuperGT
+  - stock format: topSpeed 491, acceleration 78.4
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 506.7
+
+Naran Hyper Coupe [naran_hyper_coupe]
+  Path: N\Naran\S\HyperCoupe
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 383.4
+
+Nissan GT-R Neon Edition [nissan_gt_r_neon_edition]
+  Path: N\Nissan\S\GTRNeonEdition
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 361.4
+
+Pininfarina Teorema [pininfarina_teorema]
+  Path: P\Pininfarina\S\Teorema
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold unfinished: gold
+  - gold format: topSpeed 422.9
+
+Porsche 918 Spyder Asphalt Edition [porsche_918_spyder_asphalt_edition]  (new)
+  Path: P\Porsche\S\918SpyderAsphaltEdition
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold unfinished: gold
+
+Raesr Aglaia [raesr_aglaia]  (new)
+  Path: R\Raesr\S\Aglaia
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold unfinished: gold
+
+Raesr Tachyon Speed [raesr_tachyon_speed]
+  Path: R\Raesr\S\TachyonSpeed
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 400.3
+
+Rimac Concept S [rimac_concept_s]
+  Path: R\Rimac\S\ConceptS
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 376.3, handling 79.9
+
+Rimac Nevera [rimac_nevera]
+  Path: R\Rimac\S\Nevera
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 421.6
+
+Rimac Nevera R [rimac_nevera_r]  (new)
+  Path: R\Rimac\S\NeveraR
+  - stock format: topSpeed 431, handling 39.3
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold unfinished: gold
+
+Saleen S7 Twin Turbo [saleen_s7_twin_turbo]
+  Path: S\Saleen\S\S7TwinTurbo
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 429.9, acceleration 69.5
+
+Spania GTA 2015 GTA Spano [spania_gta_2015_gta_spano]
+  Path: S\SpaniaGTA\S\2015GTASpano
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 383.7, acceleration 81.2
+
+SSC Tuatara Striker [ssc_tuatara_striker]
+  Path: S\SSC\S\TuataraStriker
+  - stock format: topSpeed 435
+  - maxStar format: oneStar topSpeed 438, twoStar topSpeed 441.6, threeStar topSpeed 445.4, fourStar topSpeed 449.3, fiveStar topSpeed 453.8, sixStar topSpeed 454.6
+  - gold format: topSpeed 459
+
+SSC Ultimate Aero TT [ssc_ultimate_aero_tt]  (new)
+  Path: S\SSC\S\UltimateAeroTT
+  - stock format: topSpeed 414
+  - maxStar format: oneStar topSpeed 415.8, twoStar topSpeed 418, threeStar topSpeed 420.4, fourStar topSpeed 422.8, fiveStar topSpeed 425.6, sixStar topSpeed 426
+  - gold format: topSpeed 428.8
+
+Toroidion 1MW [toroidion_1mw]
+  Path: T\Toroidion\S\1MW
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 460.6
+
+Trion Nemesis [trion_nemesis]
+  Path: T\Trion\S\Nemesis
+  - stock format: topSpeed 434, acceleration 73.9
+  - maxStar format: oneStar topSpeed 436.3, twoStar topSpeed 438.9, threeStar topSpeed 441.7, fourStar topSpeed 444.3, fourStar acceleration 77.7, fiveStar topSpeed 447.2, sixStar topSpeed 447.9, sixStar acceleration 78.9
+  - gold format: topSpeed 450.7
+
+Tushek TS 900 Racer Pro [tushek_ts_900_racer_pro]
+  Path: T\Tushek\S\TS900RacerPro
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - gold format: topSpeed 395.2, acceleration 86
+
+Ultima RS [ultima_rs]
+  Path: U\Ultima\S\RS
+  - stock format: topSpeed 402, acceleration 75.7
+  - maxStar format: oneStar topSpeed 404.2, twoStar topSpeed 406.7, threeStar topSpeed 409.4, fourStar topSpeed 412.1, fourStar handling 58.5, fiveStar topSpeed 414.9, sixStar topSpeed 415.4
+  - gold format: topSpeed 418.2
+
+W Motors Fenyr SuperSport [w_motors_fenyr_supersport]
+  Path: W\WMotors\S\FenyrSuperSport
+  - stock format: topSpeed 405.0
+  - maxStar format: oneStar topSpeed 406.7, twoStar topSpeed 408.6, threeStar topSpeed 410.6, fourStar topSpeed 412.4, fiveStar topSpeed 414.5, fiveStar nitro 67, sixStar topSpeed 414.9
+  - gold format: topSpeed 416.9, nitro 68.6
+
+W Motors Lykan HyperSport [w_motors_lykan_hypersport]
+  Path: W\WMotors\S\LykanHyperSport
+  - stock unfinished: stock
+  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
+  - gold format: topSpeed 407.5
+
+W Motors Lykan Neon Edition [w_motors_lykan_neon_edition]
+  Path: W\WMotors\S\LykanNeonEdition
+  - stock format: topSpeed 395, acceleration 74.8
+  - maxStar format: oneStar topSpeed 399.5, twoStar topSpeed 404.8, twoStar acceleration 77.1, threeStar topSpeed 410.4, fourStar topSpeed 416, fourStar nitro 54.6, fiveStar topSpeed 422.2, fiveStar handling 50.4, sixStar topSpeed 423.3
+  - gold format: topSpeed 429.3
+
+COMPLETE (27)
+  Arash Imperium  (new)
+  Aston Martin Valkyrie AMR Pro  (new)
+  Audi R18 e-tron quattro 2012  (new)
+  Audi R8 LMP1 2000  (new)
+  Bugatti Bolide
+  Bugatti Divo
+  Bugatti La Voiture Noire
+  Bugatti Tourbillon  (new)
+  Deus Vayanne
+  Devel Sixteen
+  Faraday Future FFZERO1
+  Ferrante Design Elytron  (new)
+  Ferrari F80  (new)
+  Hennessey Venom GT  (new)
+  Jaguar XJ220S TWR
+  Koenigsegg Chimera  (new)
+  Nilu27 Nilu  (new)
+  Raesr Tartarus
+  Rimac Nevera Time Attack
+  SSC Tuatara
+  Torino Design Super Sport
+  Tushek Aeon E  (new)
+  Tushek Aeon R  (new)
+  TVR Cerbera Speed 12  (new)
+  Vision 1789
+  Zenvo Aurora Tur
+  Zenvo TS1 GT Anniversary Edition
