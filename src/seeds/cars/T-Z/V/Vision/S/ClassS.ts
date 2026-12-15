@@ -1,3 +1,3 @@
-import seventeenEightyNine from '@/seeds/cars/V/Vision/S/1789';
+import seventeenEightyNine from '@/seeds/cars/T-Z/V/Vision/S/1789';
 
 export default [seventeenEightyNine];
