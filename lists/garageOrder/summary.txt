@@ -1,13 +1,13 @@
-GARAGE ORDER — SUMMARY · generated 12/15/2026, 4:34:30 PM
-Cars in database: 364 · with garageOrder: 344 · without: 20
-Garage numbers: 1–364 · highest used: 364 · missing numbers: 20
+GARAGE ORDER — SUMMARY · generated 12/15/2026, 4:43:09 PM
+Cars in database: 364 · with garageOrder: 346 · without: 18
+Garage numbers: 1–364 · highest used: 364 · missing numbers: 18
 Each class has its own file (classD.txt to classS.txt).
 
 ── Compared with correct order (correctGarageOrder.ts) ──
-✅ correct: 344 · 🔄 need a new number: 0 · ☐ still to add: 20
+✅ correct: 346 · 🔄 need a new number: 0 · ☐ still to add: 18
   Class D: ✅ 48 · 🔄 0 · ☐ 0
   Class C: ✅ 65 · 🔄 0 · ☐ 0
-  Class B: ✅ 63 · 🔄 0 · ☐ 20
+  Class B: ✅ 65 · 🔄 0 · ☐ 18
   Class A: ✅ 75 · 🔄 0 · ☐ 0
   Class S: ✅ 93 · 🔄 0 · ☐ 0
 
@@ -20,7 +20,7 @@ In correctGarageOrder.ts but no matching car: none
 Problems in correctGarageOrder.ts: none
 
 ── Gaps (numbers 1–364 no car has yet) ──
-135-138, 141, 144, 146, 154-155, 159, 173-179, 183, 186-187
+135-138, 141, 154-155, 159, 173-179, 183, 186-187
 
 ── Out of range (not 1–364) ──
 none
@@ -28,10 +28,9 @@ none
 ── Duplicates ──
 none
 
-── Without garageOrder (20) ──
+── Without garageOrder (18) ──
   B  Drako GTE  [drako_gte]
   B  Ford GT MK IV  [ford_gt_mk_iv]
-  B  Formula E Gen 3 Evo Championship Edition  [formula_e_gen_3_evo_championship_edition]
   B  FV Frangivento GT65  [fv_frangivento_gt65]
   B  Glickenhaus 003S  [glickenhaus_003s]
   B  Kepler Motion  [kepler_motion]
@@ -39,7 +38,6 @@ none
   B  Lamborghini Reventón Roadster  [lamborghini_reventon_roadster]
   B  Lamborghini Sesto Elemento  [lamborghini_sesto_elemento]
   B  Lotus Evija  [lotus_evija]
-  B  Maserati MC20  [maserati_mc20]
   B  Nissan GT-R50 Italdesign  [nissan_gt_r50_italdesign]
   B  Nissan R390 GT1  [nissan_r390_gt1]
   B  Porsche 718 Cayman Pac-Man Edition  [porsche_718_cayman_pac_man_edition]
