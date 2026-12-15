@@ -1,3 +1,3 @@
-import lancerEvolutionXTekkenEdition from '@/seeds/cars/M/Mitsubishi/C/LancerEvolutionXTekkenEdition';
+import lancerEvolutionXTekkenEdition from '@/seeds/cars/M-S/M/Mitsubishi/C/LancerEvolutionXTekkenEdition';
 
 export default [lancerEvolutionXTekkenEdition];
