@@ -17,18 +17,18 @@ try {
 import {
   logGarageLevelsConfig,
   ROOT_DIR,
-} from "@/scripts/DatabaseImports/GarageLevels/seedConfig";
+} from "@/scripts/databaseImports/GarageLevels/seedConfig";
 import {
   getAllSeedFiles,
   isCollector,
   isPerLevelJson,
   parentFolderName,
-} from "@/scripts/DatabaseImports/GarageLevels/seedFs";
-import { loadLevelsFromFile } from "@/scripts/DatabaseImports/GarageLevels/seedLoadLevels";
+} from "@/scripts/databaseImports/GarageLevels/seedFs";
+import { loadLevelsFromFile } from "@/scripts/databaseImports/GarageLevels/seedLoadLevels";
 import {
   enhanceLevels,
   rel as relPath,
-} from "@/scripts/DatabaseImports/GarageLevels/seedEnhance";
+} from "@/scripts/databaseImports/GarageLevels/seedEnhance";
 
 const LEGACY_FILE = path.join(ROOT_DIR, "GarageLevels.json");
 const COLL_NAME = "garagelevels"; // 1:1 with old GarageLevel collection

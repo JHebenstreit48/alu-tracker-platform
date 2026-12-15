@@ -1,10 +1,10 @@
 import "dotenv/config";
 import fs from "fs";
 import { adminDb } from "@/firebase/firebaseAdmin";
-import { logLegendStoreConfig } from "@/scripts/DatabaseImports/LegendStore/seedConfig";
-import { getBlueprintCreditFiles } from "@/scripts/DatabaseImports/LegendStore/seedFs";
-import { toBlueprintDoc } from "@/scripts/DatabaseImports/LegendStore/seedNormalize";
-import type { BlueprintSeed } from "@/scripts/DatabaseImports/LegendStore/seedTypes";
+import { logLegendStoreConfig } from "@/scripts/databaseImports/LegendStore/seedConfig";
+import { getBlueprintCreditFiles } from "@/scripts/databaseImports/LegendStore/seedFs";
+import { toBlueprintDoc } from "@/scripts/databaseImports/LegendStore/seedNormalize";
+import type { BlueprintSeed } from "@/scripts/databaseImports/LegendStore/seedTypes";
 
 const COLL = "blueprintCredits";
 

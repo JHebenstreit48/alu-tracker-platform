@@ -4,19 +4,19 @@
   "description": "Database for all ALU car data",
   "main": "dist/index.js",
   "scripts": {
-    "seed:cars": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importCars/importCars.ts",
-    "seed:cars:selected": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importCars/importCarsSelected.ts",
-    "seed:images": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importCarImages.ts",
-    "seed:brands": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importBrands.ts",
-    "seed:garage-levels": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importGarageLevels.ts",
-    "seed:legend-store": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importLegendStore.ts",
-    "seed:blueprint-credits": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/LegendStore/importBlueprintCredits.ts",
-    "seed:trade-coins": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/LegendStore/importTradeCoins.ts",
-    "seed:icons": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importIcons.ts",
-    "seed:logos": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/importLogos.ts",
+    "seed:cars": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importCars/importCars.ts",
+    "seed:cars:selected": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importCars/importCarsSelected.ts",
+    "seed:images": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importCarImages.ts",
+    "seed:brands": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importBrands.ts",
+    "seed:garage-levels": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importGarageLevels.ts",
+    "seed:legend-store": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importLegendStore.ts",
+    "seed:blueprint-credits": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/LegendStore/importBlueprintCredits.ts",
+    "seed:trade-coins": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/LegendStore/importTradeCoins.ts",
+    "seed:icons": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importIcons.ts",
+    "seed:logos": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/importLogos.ts",
 
-    "seed:normalize": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/Cars/seedNormalize.ts",
-    "seed:normalize:apply": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/Cars/seedNormalize.ts --apply",
+    "seed:normalize": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Cars/seedNormalize.ts",
+    "seed:normalize:apply": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Cars/seedNormalize.ts --apply",
 
     "check:main-stats": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/mainStats/checkMainStats.ts",
     "check:obtainable": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/obtainableVia/checkObtainableVia.ts",
@@ -32,8 +32,8 @@
     "list:main-stats": "ts-node -r tsconfig-paths/register src/scripts/Diagnosing/mainStats/listMainStats.ts",
 
     "format:car-json": "ts-node -r tsconfig-paths/register src/scripts/maintenance/expandCarJson.ts",
-    "format:brands": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/Brands/formatBrandFiles.ts",
-    "template:brands": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/Brands/fillBrandTemplates.ts",
+    "format:brands": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Brands/formatBrandFiles.ts",
+    "template:brands": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/Brands/fillBrandTemplates.ts",
 
     "scaffold:car": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts",
     "scaffold:car:dry": "ts-node -r tsconfig-paths/register src/scripts/maintenance/scaffoldCar.ts --dry",
@@ -68,8 +68,8 @@
     "fill:import-deltas": "ts-node -r tsconfig-paths/register src/scripts/Placeholders/fillImportDeltas.ts",
     "fill:import-deltas:apply": "ts-node -r tsconfig-paths/register src/scripts/Placeholders/fillImportDeltas.ts --apply",
 
-    "pull:submissions": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/pullApprovedSubmissions.ts",
-    "pull:submissions:dry": "ts-node -r tsconfig-paths/register src/scripts/DatabaseImports/pullApprovedSubmissions.ts --dry",
+    "pull:submissions": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/pullApprovedSubmissions.ts",
+    "pull:submissions:dry": "ts-node -r tsconfig-paths/register src/scripts/databaseImports/pullApprovedSubmissions.ts --dry",
 
     "ping:firebase": "ts-node -r tsconfig-paths/register src/scripts/pingFirestore.ts",
     "ts": "ts-node",

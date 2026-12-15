@@ -1,5 +1,5 @@
 import fs from "fs";
-import { getBrandSeedFiles } from "@/scripts/DatabaseImports/Brands/seedFs";
+import { getBrandSeedFiles } from "@/scripts/databaseImports/Brands/seedFs";
 
 const DRY = process.argv.includes("--dry");
 

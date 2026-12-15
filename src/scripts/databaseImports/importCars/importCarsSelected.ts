@@ -5,8 +5,8 @@ import { getAllSeedFiles } from "@/utils/scripts/carData/seedFs";
 import { logConfig } from "@/utils/scripts/carData/seedConfig";
 import { buildBuckets, applyBuckets } from "@/utils/scripts/carData/seedBuckets";
 import { detectRenames, printRenameReport, applyRenames } from "@/utils/scripts/carData/seedRenames";
-import { resolveKeys } from "@/scripts/DatabaseImports/importCars/selectedKeys";
-import { selectSeedFiles } from "@/scripts/DatabaseImports/importCars/selectSeedFiles";
+import { resolveKeys } from "@/scripts/databaseImports/importCars/selectedKeys";
+import { selectSeedFiles } from "@/scripts/databaseImports/importCars/selectSeedFiles";
 
 (async function main(): Promise<void> {
   if (process.argv.includes("--verbose")) process.env.SEED_VERBOSE = "1";

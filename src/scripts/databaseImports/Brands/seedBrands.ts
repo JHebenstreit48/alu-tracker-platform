@@ -1,9 +1,9 @@
 import fs from "fs";
-import { getBrandSeedFiles } from "@/scripts/DatabaseImports/Brands/seedFs";
-import { BrandDoc, toArray } from "@/scripts/DatabaseImports/Brands/seedTypes";
-import { buildBrandDoc } from "@/scripts/DatabaseImports/Brands/buildBrandDoc";
+import { getBrandSeedFiles } from "@/scripts/databaseImports/Brands/seedFs";
+import { BrandDoc, toArray } from "@/scripts/databaseImports/Brands/seedTypes";
+import { buildBrandDoc } from "@/scripts/databaseImports/Brands/buildBrandDoc";
 
-export { applyBrandDocs } from "@/scripts/DatabaseImports/Brands/applyBrandDocs";
+export { applyBrandDocs } from "@/scripts/databaseImports/Brands/applyBrandDocs";
 
 export type BrandBuildResult = {
   docs: BrandDoc[];

@@ -1,7 +1,7 @@
 import "dotenv/config";
-import { logLegendStoreConfig } from "@/scripts/DatabaseImports/LegendStore/seedConfig";
-import { seedBlueprintCredits } from "@/scripts/DatabaseImports/LegendStore/importBlueprintCredits";
-import { seedTradeCoins } from "@/scripts/DatabaseImports/LegendStore/importTradeCoins";
+import { logLegendStoreConfig } from "@/scripts/databaseImports/LegendStore/seedConfig";
+import { seedBlueprintCredits } from "@/scripts/databaseImports/LegendStore/importBlueprintCredits";
+import { seedTradeCoins } from "@/scripts/databaseImports/LegendStore/importTradeCoins";
 
 (async function main() {
   console.log("🌱 Seeding all Legend Store data into Firebase");

@@ -1,19 +1,19 @@
 import "dotenv/config";
 import fs from "fs";
 import { adminDb } from "@/firebase/firebaseAdmin";
-import { logLegendStoreConfig } from "@/scripts/DatabaseImports/LegendStore/seedConfig";
+import { logLegendStoreConfig } from "@/scripts/databaseImports/LegendStore/seedConfig";
 import {
   getTradeCoinFiles,
   getImportFiles,
-} from "@/scripts/DatabaseImports/LegendStore/seedFs";
+} from "@/scripts/databaseImports/LegendStore/seedFs";
 import {
   toTradeCoinDoc,
   toImportDoc,
-} from "@/scripts/DatabaseImports/LegendStore/seedNormalize";
+} from "@/scripts/databaseImports/LegendStore/seedNormalize";
 import type {
   TradeCoinSeed,
   ImportSeed,
-} from "@/scripts/DatabaseImports/LegendStore/seedTypes";
+} from "@/scripts/databaseImports/LegendStore/seedTypes";
 
 const TC_COLL = "blueprintTradeCoins";
 const IMPORT_COLL = "importTradeCoins";

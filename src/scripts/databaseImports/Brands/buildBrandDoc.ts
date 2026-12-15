@@ -1,4 +1,4 @@
-import { SeedBrand, BrandDoc, makeSlug } from "@/scripts/DatabaseImports/Brands/seedTypes";
+import { SeedBrand, BrandDoc, makeSlug } from "@/scripts/databaseImports/Brands/seedTypes";
 import {
   deriveBrandName,
   toTrimmedString,
@@ -6,7 +6,7 @@ import {
   toYearOrNull,
   toLocationOrNull,
   toResourcesOptional,
-} from "@/scripts/DatabaseImports/Brands/brandParsers";
+} from "@/scripts/databaseImports/Brands/brandParsers";
 
 export type BuiltBrand = { doc: BrandDoc; missing: string[] };
 

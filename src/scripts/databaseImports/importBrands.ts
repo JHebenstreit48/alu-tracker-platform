@@ -4,7 +4,7 @@ import { logConfig } from "@/utils/scripts/carData/seedConfig";
 import {
   buildBrandDocs,
   applyBrandDocs,
-} from "@/scripts/DatabaseImports/Brands/seedBrands";
+} from "@/scripts/databaseImports/Brands/seedBrands";
 
 (async function main(): Promise<void> {
   console.log("🌱 Seeding brands/manufacturers into Firebase");

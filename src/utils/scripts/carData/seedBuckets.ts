@@ -9,7 +9,7 @@ import type {
 } from '@/types/scripts/carData/seedBucketTypes';
 import { generateCarKey, cleanStatus } from '@/types/scripts/carData/seedHelpers';
 import { loadCarsFromFile } from '@/utils/scripts/carData/seedLoadCars';
-import { resolveImagePath } from '@/scripts/DatabaseImports/Images/seedImages';
+import { resolveImagePath } from '@/scripts/databaseImports/Images/seedImages';
 
 function inferPriorityFromFile(file: string): number {
   if (/[/\\]index\.ts$/i.test(file)) return 3;

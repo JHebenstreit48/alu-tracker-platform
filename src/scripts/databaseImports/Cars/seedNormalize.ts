@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-import { SEED_CAR_KEY_ORDER } from "@/scripts/DatabaseImports/Cars/seedKeyOrder";
+import { SEED_CAR_KEY_ORDER } from "@/scripts/databaseImports/Cars/seedKeyOrder";
 
 const ROOT = path.resolve(process.cwd(), "src/seeds/cars");
 const APPLY = process.argv.includes("--apply");
