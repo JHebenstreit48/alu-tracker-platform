@@ -1,13 +1,13 @@
 OBTAINABLE VIA — SUMMARY
-Current update: December 2026 · Generated: 12/14/2026, 7:10:29 PM
+Current update: December 2026 · Generated: 12/14/2026, 7:28:38 PM
 Moved to obtainableVia.json: 364 of 364
 
                    Total     New Partial     Old   Empty    Null NoField Missing
-All cars             364     206      45      75      38       0       0      38
-Main list            356     200      45      75      36       0       0      36
+All cars             364     207      45      75      37       0       0      37
+Main list            356     201      45      75      35       0       0      35
 Newest update          8       6       0       0       2       0       0       2
 
-Class D               48      30       4      12       2       0       0       2
+Class D               48      31       4      12       1       0       0       1
 Class C               65      37       7      15       6       0       0       6
 Class B               83      42       9      16      16       0       0      16
 Class A               75      42       8      17       8       0       0       8
