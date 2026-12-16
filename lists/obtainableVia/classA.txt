@@ -1,5 +1,5 @@
 OBTAINABLE VIA — CLASS A (75)
-Generated: 12/14/2026, 7:10:29 PM · Moved to obtainableVia.json: 75 of 75
+Generated: 12/15/2026, 7:19:24 PM · Moved to obtainableVia.json: 75 of 75
 NEW FORMAT 42 · PARTIAL 8 · OLD FORMAT 17 · EMPTY [] 8 · NULL 0 · NO FIELD 0
 
 [NEW FORMAT]  Aston Martin DBS GT Zagato

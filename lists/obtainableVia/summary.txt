@@ -1,17 +1,17 @@
 OBTAINABLE VIA — SUMMARY
-Current update: December 2026 · Generated: 12/14/2026, 8:17:43 PM
+Current update: December 2026 · Generated: 12/15/2026, 8:19:08 PM
 Moved to obtainableVia.json: 364 of 364
 
                    Total     New Partial     Old   Empty    Null NoField Missing
-All cars             364     208      45      75      36       0       0      36
-Main list            356     202      45      75      34       0       0      34
+All cars             364     210      45      73      36       0       0      36
+Main list            356     204      45      73      34       0       0      34
 Newest update          8       6       0       0       2       0       0       2
 
 Class D               48      31       4      12       1       0       0       1
 Class C               65      38       7      15       5       0       0       5
 Class B               83      42       9      16      16       0       0      16
 Class A               75      42       8      17       8       0       0       8
-Class S               93      55      17      15       6       0       0       6
+Class S               93      57      17      13       6       0       0       6
 
 NEWEST UPDATE CARS — DECEMBER 2026 (8)
 [EMPTY []]    D  Bertone Runabout  (new)

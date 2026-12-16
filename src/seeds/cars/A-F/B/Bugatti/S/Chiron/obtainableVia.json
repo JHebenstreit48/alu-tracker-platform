@@ -1,5 +1,83 @@
 {
   "obtainableVia": [
-    "Garage Level 20"
+    {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "XMAS Spotlight (Shell & Snow Season - featured car)",
+          "start": "2026-12-23",
+          "end": "2027-01-21",
+          "objective": "Blueprints to confirm. Other cars: Peugeot Inception (main car), Lamborghini Gallardo LP 560-4, Porsche 911 GT3 RS and Ferrari 499P Modificata"
+        }
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "currency": "Tokens",
+          "name": "Extended pool Token packs (90 Tokens single, 900 for 10)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "Bugatti Chiron Blueprints (Garage Level 20)"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "EVO Competition: Bugatti Chiron (Phantom Riders Update - rewards to confirm)",
+          "start": "2025-12-02",
+          "end": "2025-12-09"
+        },
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "20 Years Spotlight (Legacy of Speed Update - main car)",
+          "start": "2025-07-24",
+          "end": "2025-08-20",
+          "objective": "Blueprints and Epic Import Parts from stage conditions and the 20th Market (Anniversary Tokens, 1,000 for 2 blueprints). Chiron used in Stages 10 and 11"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Chiron Special Event - 2023 rerun (63rd Special Event)",
+          "start": "2023-11-17",
+          "end": "2023-12-10",
+          "objective": "Up to 52 blueprints from stages and progression rewards"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Chiron Special Event - rerun (31st Special Event)",
+          "start": "2021-12-21",
+          "end": "2022-01-14",
+          "objective": "Up to 46 blueprints from stages and progression rewards (3 at 160 conditions), plus Import Parts from the Stage 15 leaderboard"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Bugatti Chiron Special Event (1st Special Event)",
+          "start": "2018-12-20",
+          "end": "2019-01-13",
+          "objective": "Up to 90 blueprints from stages, plus Epic Import Parts from the Stage 15 leaderboard"
+        }
+      ]
+    }
   ]
 }

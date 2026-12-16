@@ -1,31 +1,61 @@
 {
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "upcoming",
       "methods": [
         {
-          "area": "Legend Pass",
-          "section": "Legend Pass",
-          "name": "Audi Season Legend Pass (Audi Season Update - featured car)",
-          "start": "2026-05-27"
-        },
-        {
-          "area": "Special Events",
-          "section": "Drive Syndicate",
-          "name": "Drive Syndicate: Operation Cerberus (Drive Syndicate 16 - support car, 20 blueprints at 15,000 and 15 at 73,000 Syndicate Points, plus Syndicate Store)",
-          "currency": "Syndicate Coins",
-          "start": "2026-06-02",
-          "end": "2026-07-08"
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Festive Countdown TLE 3 (Shell & Snow Season - featured car, rewards to confirm)",
+          "start": "2026-12-18",
+          "end": "2026-12-21",
+          "objective": "Remove this entry if the car is drive-only"
         }
       ]
     },
     {
-      "status": "inactive",
+      "status": "current",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Car Hunt",
+          "name": "Audi R8 Coupé V10 Performance Quattro Car Hunt (Shell & Snow Season)",
+          "start": "2026-12-10",
+          "end": "2026-12-23",
+          "objective": "The patch notes call it a Legend Pass exclusive car"
+        },
+        {
+          "area": "Shop",
+          "section": "Limited Time Packs",
+          "currency": "Tokens",
+          "name": "Audi R8 Coupé V10 Performance Quattro featured car pack (Shell & Snow Season - 75 Tokens single, 750 Tokens 10 pull, standard pool)",
+          "end": "2026-12-22",
+          "objective": "Already in the shop on Dec 10, 2026 with 11 days 6 hours left, so it probably started with the season"
+        }
+      ]
+    },
+    {
+      "status": "original",
       "methods": [
         {
           "area": "Legend Pass",
-          "section": "Legend Pass",
-          "name": "Raw Circuit Season Legend Pass (Audi Season Update - featured car, dates unknown)"
+          "section": "Ultimate Pass",
+          "name": "Raw Circuit Season Legend Pass (Audi Season Update - featured car, dates pending)"
+        },
+        {
+          "area": "Special Events",
+          "section": "Drive Syndicate",
+          "currency": "Syndicate Coins",
+          "name": "Drive Syndicate 16: Operation Cerberus (Audi Season Update - support car, 20 blueprints at 15,000 and 15 at 73,000 Syndicate Points, plus Syndicate Store)",
+          "start": "2026-06-02",
+          "end": "2026-07-08",
+          "objective": "The 20 blueprints at 15,000 Syndicate Points guarantee the unlock. The Syndicate Store also sells blueprints and Epic Import Parts"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Ultimate Pass",
+          "name": "Audi Season Legend Pass (Audi Season Update - featured car)",
+          "start": "2026-05-27"
         }
       ]
     }

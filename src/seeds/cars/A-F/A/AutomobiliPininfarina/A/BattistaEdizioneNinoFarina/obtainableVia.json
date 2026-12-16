@@ -4,11 +4,12 @@
       "status": "upcoming",
       "methods": [
         {
-          "area": "Special Events",
+          "area": "Daily Events",
           "section": "Unleashed",
           "name": "Battista Edizione Nino Farina Unleashed (Shell & Snow Season - main car)",
           "start": "2027-01-01",
-          "end": "2027-01-16"
+          "end": "2027-01-16",
+          "objective": "Other cars: Toyota GR Super Sport Concept, Chevrolet Corvette ZR1, McLaren Elva and Arash AF8 Falcon Edition"
         }
       ]
     },
@@ -20,28 +21,32 @@
           "section": "Spotlight",
           "name": "Easter Eggstravaganza - rerun (Porsche of Legends Update)",
           "start": "2026-04-03",
-          "end": "2026-04-12"
+          "end": "2026-04-12",
+          "objective": "25 blueprints from races (5 conditions × 5 repeats, 2★ to 5★ needed for later ones) plus the Easter Market (Easter Tokens). Other car: Bugatti Chiron Pur Sport"
         },
         {
           "area": "Daily Events",
           "section": "Epic Hunt",
           "name": "Automobili Pininfarina Battista Edizione Nino Farina (Phantom Riders Update - Epic Import Parts)",
           "start": "2025-10-30",
-          "end": "2025-11-10"
+          "end": "2025-11-10",
+          "objective": "1 Epic Import Part for winning with the Lotus Emeya, plus Epic Hunt Event Packs with the Nino Farina (3★ needed for the second condition)"
         },
         {
           "area": "Daily Events",
           "section": "Star Hunt",
           "name": "Automobili Pininfarina Battista Edizione Nino Farina (Phantom Riders Update - blueprints)",
           "start": "2025-10-20",
-          "end": "2025-10-30"
+          "end": "2025-10-30",
+          "objective": "8 blueprints from races (3 for finishing, 5 for winning), plus Star Hunt Event Packs"
         },
         {
           "area": "Special Events",
           "section": "Spotlight",
           "name": "Easter Eggstravaganza (Korean Spring Update - first Spotlight)",
           "start": "2025-04-14",
-          "end": "2025-04-28"
+          "end": "2025-04-28",
+          "objective": "40 blueprints from races (8 × 5), plus Easter Market blueprints (2, 3 or 5 per slot) and an Epic Import Part (3,000 Easter Tokens). Other cars: Bugatti Chiron Pur Sport (main car), Lamborghini Invencible, Porsche Mission R and TVR Griffith"
         }
       ]
     },
@@ -53,7 +58,8 @@
           "section": "Tour",
           "name": "Automobili Pininfarina Battista Edizione Nino Farina Tours (Mid-Season Update)",
           "start": "2024-11-12",
-          "end": "2024-11-20"
+          "end": "2024-11-20",
+          "objective": "12 blueprints and 1 Epic Import Part from Tour I and II, plus 3 to 15 blueprints from the Tour III leaderboard"
         }
       ]
     }

@@ -1,5 +1,5 @@
 OBTAINABLE VIA — CLASS C (65)
-Generated: 12/14/2026, 8:17:43 PM · Moved to obtainableVia.json: 65 of 65
+Generated: 12/15/2026, 7:19:24 PM · Moved to obtainableVia.json: 65 of 65
 NEW FORMAT 38 · PARTIAL 7 · OLD FORMAT 15 · EMPTY [] 5 · NULL 0 · NO FIELD 0
 
 [NEW FORMAT]  Acura 2017 NSX
