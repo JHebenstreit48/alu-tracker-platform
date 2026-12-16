@@ -1,6 +1,6 @@
 OBTAINABLE VIA — CLASS S (93)
-Generated: 12/14/2026, 7:10:29 PM · Moved to obtainableVia.json: 93 of 93
-NEW FORMAT 55 · PARTIAL 17 · OLD FORMAT 15 · EMPTY [] 6 · NULL 0 · NO FIELD 0
+Generated: 12/15/2026, 7:19:24 PM · Moved to obtainableVia.json: 93 of 93
+NEW FORMAT 56 · PARTIAL 17 · OLD FORMAT 14 · EMPTY [] 6 · NULL 0 · NO FIELD 0
 
 [NEW FORMAT]  Ajlani Drakuma
 [NEW FORMAT]  Arash Imperium
@@ -10,7 +10,7 @@ NEW FORMAT 55 · PARTIAL 17 · OLD FORMAT 15 · EMPTY [] 6 · NULL 0 · NO FIELD
 [OLD FORMAT]  ATS Automobili GT
 [NEW FORMAT]  Audi R18 e-tron quattro 2012
 [NEW FORMAT]  Audi R8 LMP1 2000
-[OLD FORMAT]  Automobili Pininfarina Battista
+[NEW FORMAT]  Automobili Pininfarina Battista
 [NEW FORMAT]  Bugatti Bolide
 [NEW FORMAT]  Bugatti Centodieci
 [OLD FORMAT]  Bugatti Chiron

@@ -1,5 +1,76 @@
 {
   "obtainableVia": [
-    "Garage Level 39"
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Spotlight",
+          "name": "Teenage Mutant Ninja Turtles Spotlight (Shell & Snow Season - featured car, Turtle-inspired decal)",
+          "start": "2026-12-10",
+          "end": "2027-01-07",
+          "objective": "Blueprint rewards to confirm"
+        },
+        {
+          "area": "Shop",
+          "section": "Card Packs",
+          "name": "Card Packs (from Garage Level 39, Collector Stage I)"
+        },
+        {
+          "area": "Shop",
+          "section": "Legend Store",
+          "currency": "Credits",
+          "name": "From Garage Level 39 (Collector Stage I - see Legend Store page: Credits dropdown)",
+          "objective": "Blueprints and Epic Import Parts"
+        }
+      ]
+    },
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Pininfarina Battista Special Event rerun (Festive Sparks and Dragon Race Update - main car)",
+          "start": "2023-12-15",
+          "end": "2024-01-24"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Pininfarina Battista Black Friday Special Event (Electric Season Update - main car, 19 stages)",
+          "start": "2021-11-26",
+          "end": "2021-12-17",
+          "objective": "1 blueprint at a time from race-time conditions with the support cars (stages 1, 2, 4, 5, 7 - 9 and 11 - 17). Epic Import Parts from stages 11 - 19 and 325 - 400 conditions"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Ultimate Pass",
+          "name": "Black Friday Season Legend Pass (Electric Season Update - Tier 25, 60 blueprints, unlock guaranteed)",
+          "start": "2021-11-17",
+          "end": "2021-12-16"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Season Pass",
+          "name": "Black Friday Season Legend Pass (Electric Season Update - Tier 25, 1 blueprint)",
+          "start": "2021-11-17",
+          "end": "2021-12-16"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Pininfarina Battista Special Event (King of the Fall Update - main car, 8th Special Event, 26 stages)",
+          "start": "2019-11-01",
+          "end": "2019-12-02",
+          "objective": "Third event of the King of the Fall series. Blueprints in stages 1 - 20, Epic Import Parts in stages 21 - 26. Skipped in the Nintendo Switch version"
+        }
+      ]
+    }
   ]
 }

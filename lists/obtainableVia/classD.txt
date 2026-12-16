@@ -1,5 +1,5 @@
 OBTAINABLE VIA — CLASS D (48)
-Generated: 12/14/2026, 7:28:38 PM · Moved to obtainableVia.json: 48 of 48
+Generated: 12/15/2026, 7:19:24 PM · Moved to obtainableVia.json: 48 of 48
 NEW FORMAT 31 · PARTIAL 4 · OLD FORMAT 12 · EMPTY [] 1 · NULL 0 · NO FIELD 0
 
 [NEW FORMAT]  Alfa Romeo Giulia GTAm
