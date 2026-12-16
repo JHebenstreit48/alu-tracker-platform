@@ -1,6 +1,6 @@
 OBTAINABLE VIA — CLASS S (93)
-Generated: 12/15/2026, 7:19:24 PM · Moved to obtainableVia.json: 93 of 93
-NEW FORMAT 56 · PARTIAL 17 · OLD FORMAT 14 · EMPTY [] 6 · NULL 0 · NO FIELD 0
+Generated: 12/15/2026, 8:19:08 PM · Moved to obtainableVia.json: 93 of 93
+NEW FORMAT 57 · PARTIAL 17 · OLD FORMAT 13 · EMPTY [] 6 · NULL 0 · NO FIELD 0
 
 [NEW FORMAT]  Ajlani Drakuma
 [NEW FORMAT]  Arash Imperium
@@ -13,7 +13,7 @@ NEW FORMAT 56 · PARTIAL 17 · OLD FORMAT 14 · EMPTY [] 6 · NULL 0 · NO FIELD
 [NEW FORMAT]  Automobili Pininfarina Battista
 [NEW FORMAT]  Bugatti Bolide
 [NEW FORMAT]  Bugatti Centodieci
-[OLD FORMAT]  Bugatti Chiron
+[NEW FORMAT]  Bugatti Chiron
 [NEW FORMAT]  Bugatti Chiron Pur Sport
 [NEW FORMAT]  Bugatti Chiron Super Sport 300+
 [NEW FORMAT]  Bugatti Divo
