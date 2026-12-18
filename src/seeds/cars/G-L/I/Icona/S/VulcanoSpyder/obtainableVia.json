@@ -1,3 +1,44 @@
 {
-  "obtainableVia": []
+  "obtainableVia": [
+    {
+      "status": "inactive",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Festive Countdown TLE (Shell & Snow Season - rewards to confirm)",
+          "start": "2026-12-12",
+          "end": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "status": "original",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "Icona Vulcano Spyder Special Event (Flames of Fortune Update - Voltage Rush Season, main car)",
+          "start": "2026-03-17",
+          "end": "2026-03-30",
+          "objective": "74 blueprints (64 from Stages 1–9, 10 from progression), 9 Epic Import Parts from conditions plus up to 6 in Stage 9 and 1–3 on the Stage 10 leaderboard. Icona Vulcano Spyder Pack (90 Tokens single, 900 for 10) from 167 conditions"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Season Pass",
+          "name": "Voltage Rush Season Legend Pass (Flames of Fortune Update)",
+          "start": "2026-03-03",
+          "end": "2026-03-31",
+          "objective": "Tier 20: 1 blueprint (free) and 8 (premium). Tier 21: 1 Epic Import Part"
+        },
+        {
+          "area": "Legend Pass",
+          "section": "Ultimate Pass",
+          "name": "Voltage Rush Season Ultimate Legend Pass (Flames of Fortune Update - blueprints to confirm)",
+          "start": "2026-03-03",
+          "end": "2026-03-31"
+        }
+      ]
+    }
+  ]
 }
