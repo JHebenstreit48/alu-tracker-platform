@@ -8,14 +8,14 @@
   "normalizedKey": "ferrari_amalfi",
   "status": "in progress",
   "message": "Still adding data",
-  "sources": ["Nox Fury Patch Notes Video", "Official patch notes", "My own in-game research"],
+  "sources": ["Nox Fury Patch Notes Video", "Official patch notes", "My own in-game research", "A9 Garage"],
   "rarity": "Epic",
   "stars": 5,
   "country": ["Italy"],
   "addedDate": "09/12/2026",
-  "blueprints1Star": 25,
-  "blueprints2Star": 0,
-  "blueprints3Star": 0,
-  "blueprints4Star": 0,
-  "blueprints5Star": 0
+  "blueprints1Star": 20,
+  "blueprints2Star": 25,
+  "blueprints3Star": 30,
+  "blueprints4Star": 35,
+  "blueprints5Star": 40
 }
