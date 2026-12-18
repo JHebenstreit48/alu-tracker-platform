@@ -1,5 +1,5 @@
 MAIN STATS — CLASS S (93) · ✅ 27 complete · ☐ 66 incomplete (20 format only)
-Generated: 12/14/2026, 10:46:03 PM
+Generated: 12/17/2026, 7:15:13 PM
 
 INCOMPLETE (66)
 
@@ -277,122 +277,122 @@ Mosler Super GT [mosler_super_gt]  (new)
   - gold format: topSpeed 506.7
 
 Naran Hyper Coupe [naran_hyper_coupe]
-  Path: N\Naran\S\HyperCoupe
+  Path: M-S\N\Naran\S\HyperCoupe
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 383.4
 
 Nissan GT-R Neon Edition [nissan_gt_r_neon_edition]
-  Path: N\Nissan\S\GTRNeonEdition
+  Path: M-S\N\Nissan\S\GTRNeonEdition
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 361.4
 
 Pininfarina Teorema [pininfarina_teorema]
-  Path: P\Pininfarina\S\Teorema
+  Path: M-S\P\Pininfarina\S\Teorema
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold unfinished: gold
   - gold format: topSpeed 422.9
 
 Porsche 918 Spyder Asphalt Edition [porsche_918_spyder_asphalt_edition]  (new)
-  Path: P\Porsche\S\918SpyderAsphaltEdition
+  Path: M-S\P\Porsche\S\918SpyderAsphaltEdition
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold unfinished: gold
 
 Raesr Aglaia [raesr_aglaia]  (new)
-  Path: R\Raesr\S\Aglaia
+  Path: M-S\R\Raesr\S\Aglaia
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold unfinished: gold
 
 Raesr Tachyon Speed [raesr_tachyon_speed]
-  Path: R\Raesr\S\TachyonSpeed
+  Path: M-S\R\Raesr\S\TachyonSpeed
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 400.3
 
 Rimac Concept S [rimac_concept_s]
-  Path: R\Rimac\S\ConceptS
+  Path: M-S\R\Rimac\S\ConceptS
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 376.3, handling 79.9
 
 Rimac Nevera [rimac_nevera]
-  Path: R\Rimac\S\Nevera
+  Path: M-S\R\Rimac\S\Nevera
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 421.6
 
 Rimac Nevera R [rimac_nevera_r]  (new)
-  Path: R\Rimac\S\NeveraR
+  Path: M-S\R\Rimac\S\NeveraR
   - stock format: topSpeed 431, handling 39.3
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold unfinished: gold
 
 Saleen S7 Twin Turbo [saleen_s7_twin_turbo]
-  Path: S\Saleen\S\S7TwinTurbo
+  Path: M-S\S\Saleen\S\S7TwinTurbo
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 429.9, acceleration 69.5
 
 Spania GTA 2015 GTA Spano [spania_gta_2015_gta_spano]
-  Path: S\SpaniaGTA\S\2015GTASpano
+  Path: M-S\S\SpaniaGTA\S\2015GTASpano
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 383.7, acceleration 81.2
 
 SSC Tuatara Striker [ssc_tuatara_striker]
-  Path: S\SSC\S\TuataraStriker
+  Path: M-S\S\SSC\S\TuataraStriker
   - stock format: topSpeed 435
   - maxStar format: oneStar topSpeed 438, twoStar topSpeed 441.6, threeStar topSpeed 445.4, fourStar topSpeed 449.3, fiveStar topSpeed 453.8, sixStar topSpeed 454.6
   - gold format: topSpeed 459
 
 SSC Ultimate Aero TT [ssc_ultimate_aero_tt]  (new)
-  Path: S\SSC\S\UltimateAeroTT
+  Path: M-S\S\SSC\S\UltimateAeroTT
   - stock format: topSpeed 414
   - maxStar format: oneStar topSpeed 415.8, twoStar topSpeed 418, threeStar topSpeed 420.4, fourStar topSpeed 422.8, fiveStar topSpeed 425.6, sixStar topSpeed 426
   - gold format: topSpeed 428.8
 
 Toroidion 1MW [toroidion_1mw]
-  Path: T\Toroidion\S\1MW
+  Path: T-Z\T\Toroidion\S\1MW
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 460.6
 
 Trion Nemesis [trion_nemesis]
-  Path: T\Trion\S\Nemesis
+  Path: T-Z\T\Trion\S\Nemesis
   - stock format: topSpeed 434, acceleration 73.9
   - maxStar format: oneStar topSpeed 436.3, twoStar topSpeed 438.9, threeStar topSpeed 441.7, fourStar topSpeed 444.3, fourStar acceleration 77.7, fiveStar topSpeed 447.2, sixStar topSpeed 447.9, sixStar acceleration 78.9
   - gold format: topSpeed 450.7
 
 Tushek TS 900 Racer Pro [tushek_ts_900_racer_pro]
-  Path: T\Tushek\S\TS900RacerPro
+  Path: T-Z\T\Tushek\S\TS900RacerPro
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 395.2, acceleration 86
 
 Ultima RS [ultima_rs]
-  Path: U\Ultima\S\RS
+  Path: T-Z\U\Ultima\S\RS
   - stock format: topSpeed 402, acceleration 75.7
   - maxStar format: oneStar topSpeed 404.2, twoStar topSpeed 406.7, threeStar topSpeed 409.4, fourStar topSpeed 412.1, fourStar handling 58.5, fiveStar topSpeed 414.9, sixStar topSpeed 415.4
   - gold format: topSpeed 418.2
 
 W Motors Fenyr SuperSport [w_motors_fenyr_supersport]
-  Path: W\WMotors\S\FenyrSuperSport
+  Path: T-Z\W\WMotors\S\FenyrSuperSport
   - stock format: topSpeed 405.0
   - maxStar format: oneStar topSpeed 406.7, twoStar topSpeed 408.6, threeStar topSpeed 410.6, fourStar topSpeed 412.4, fiveStar topSpeed 414.5, fiveStar nitro 67, sixStar topSpeed 414.9
   - gold format: topSpeed 416.9, nitro 68.6
 
 W Motors Lykan HyperSport [w_motors_lykan_hypersport]
-  Path: W\WMotors\S\LykanHyperSport
+  Path: T-Z\W\WMotors\S\LykanHyperSport
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 407.5
 
 W Motors Lykan Neon Edition [w_motors_lykan_neon_edition]
-  Path: W\WMotors\S\LykanNeonEdition
+  Path: T-Z\W\WMotors\S\LykanNeonEdition
   - stock format: topSpeed 395, acceleration 74.8
   - maxStar format: oneStar topSpeed 399.5, twoStar topSpeed 404.8, twoStar acceleration 77.1, threeStar topSpeed 410.4, fourStar topSpeed 416, fourStar nitro 54.6, fiveStar topSpeed 422.2, fiveStar handling 50.4, sixStar topSpeed 423.3
   - gold format: topSpeed 429.3

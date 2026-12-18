@@ -1,5 +1,5 @@
 MAIN STATS — CLASS B (83) · ✅ 18 complete · ☐ 65 incomplete (12 format only)
-Generated: 12/14/2026, 9:26:05 PM
+Generated: 12/17/2026, 7:15:13 PM
 
 INCOMPLETE (65)
 
@@ -304,91 +304,91 @@ Mercedes-Benz SLR McLaren [mercedes_benz_slr_mclaren]
   - gold format: topSpeed 353.3, handling 66.6
 
 Nissan GT-R50 Italdesign [nissan_gt_r50_italdesign]
-  Path: N\Nissan\B\GTR50Italdesign
+  Path: M-S\N\Nissan\B\GTR50Italdesign
   - stock format: topSpeed 330.0
   - maxStar format: oneStar topSpeed 332.7, twoStar topSpeed 336.5, threeStar topSpeed 339.7, fourStar topSpeed 344.5, fiveStar topSpeed 347.7, fiveStar acceleration 85.5, fiveStar handling 71.3
   - gold format: topSpeed 349.5
 
 Nissan R390 GT1 [nissan_r390_gt1]
-  Path: N\Nissan\B\R390GT1
+  Path: M-S\N\Nissan\B\R390GT1
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 373.5
 
 Pagani Huayra R [pagani_huayra_r]
-  Path: P\Pagani\B\HuayraR
+  Path: M-S\P\Pagani\B\HuayraR
   - stock format: topSpeed 360, acceleration 73
   - maxStar unfinished: sixStar
   - maxStar format: oneStar topSpeed 362.4, twoStar topSpeed 365, threeStar topSpeed 367.4, fourStar topSpeed 370.9, fourStar acceleration 78.7, fiveStar topSpeed 374.3, fiveStar handling 55.4
   - gold format: topSpeed 376.6
 
 Porsche 718 Cayman Pac-Man Edition [porsche_718_cayman_pac_man_edition]  (new)
-  Path: P\Porsche\B\718CaymanPacManEdition
+  Path: M-S\P\Porsche\B\718CaymanPacManEdition
   - stock format: topSpeed 336.5, acceleration 73
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 360
 
 Porsche 911 GT1 Evolution [porsche_911_gt1_evolution]
-  Path: P\Porsche\B\911GT1Evolution
+  Path: M-S\P\Porsche\B\911GT1Evolution
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 329.8, handling 53.7
 
 Porsche 911 GT3 RS [porsche_911_gt3_rs]
-  Path: P\Porsche\B\911GT3RS
+  Path: M-S\P\Porsche\B\911GT3RS
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 339.4
 
 Porsche 911 GTS Coupé [porsche_911_gts_coupe]
-  Path: P\Porsche\B\911GTSCoupe
+  Path: M-S\P\Porsche\B\911GTSCoupe
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar
   - gold format: topSpeed 328.8, nitro 56.6
 
 Porsche 911 Turbo 50 Years [porsche_911_turbo_50_years]
-  Path: P\Porsche\B\911Turbo50Years
+  Path: M-S\P\Porsche\B\911Turbo50Years
   - stock format: topSpeed 330, acceleration 75.7
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 343.5
 
 Porsche 963 [porsche_963]  (new)
-  Path: P\Porsche\B\963
+  Path: M-S\P\Porsche\B\963
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
 
 Porsche Carrera GT [porsche_carrera_gt]
-  Path: P\Porsche\B\CarreraGT
+  Path: M-S\P\Porsche\B\CarreraGT
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 347.8
 
 Puritalia Berlinetta [puritalia_berlinetta]
-  Path: P\Puritalia\B\Berlinetta
+  Path: M-S\P\Puritalia\B\Berlinetta
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 349.5
 
 SIN R1 550 [sin_r1_550]
-  Path: S\SIN\B\R1550
+  Path: M-S\S\SIN\B\R1550
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 370.6, nitro 85
 
 Toyota GR Super Sport Concept [toyota_gr_super_sport_concept]
-  Path: T\Toyota\B\GRSuperSportConcept
+  Path: T-Z\T\Toyota\B\GRSuperSportConcept
   - stock format: topSpeed 350, acceleration 77.5
   - maxStar unfinished: twoStar, threeStar, fourStar, fiveStar
   - maxStar format: oneStar topSpeed 352.1
   - gold unfinished: gold
 
 Volkswagen W12 Coupé [volkswagen_w12_coupe]
-  Path: V\Volkswagen\B\W12Coupe
+  Path: T-Z\V\Volkswagen\B\W12Coupe
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 370.5
 
 Zenvo TSR-S [zenvo_tsr_s]
-  Path: Z\Zenvo\B\TSRS
+  Path: T-Z\Z\Zenvo\B\TSRS
   - stock format: topSpeed 325, acceleration 74.8
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 342.4
