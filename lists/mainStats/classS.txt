@@ -1,7 +1,7 @@
-MAIN STATS — CLASS S (93) · ✅ 27 complete · ☐ 66 incomplete (20 format only)
-Generated: 12/17/2026, 7:15:13 PM
+MAIN STATS — CLASS S (93) · ✅ 28 complete · ☐ 65 incomplete (20 format only)
+Generated: 12/19/2026, 10:54:47 PM
 
-INCOMPLETE (66)
+INCOMPLETE (65)
 
 Ajlani Drakuma [ajlani_drakuma]
   Path: A-F\A\Ajlani\S\Drakuma
@@ -27,12 +27,6 @@ ATS Automobili GT [ats_automobili_gt]
   - maxStar unfinished: threeStar, fourStar, fiveStar, sixStar
   - maxStar format: oneStar topSpeed 381.2, oneStar handling 41.6, twoStar topSpeed 382.8
   - gold format: topSpeed 391.1
-
-Automobili Pininfarina Battista [automobili_pininfarina_battista]
-  Path: A-F\A\AutomobiliPininfarina\S\Battista
-  - stock unfinished: stock
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
-  - gold format: topSpeed 368.5
 
 Bugatti Centodieci [bugatti_centodieci]
   Path: A-F\B\Bugatti\S\Centodieci
@@ -202,7 +196,7 @@ Koenigsegg Regera [koenigsegg_regera]
 
 Koenigsegg Sadair's Spear [koenigsegg_sadairs_spear]  (new)
   Path: G-L\K\Koenigsegg\S\SadairsSpear
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
+  - maxStar unfinished: fiveStar, sixStar
 
 Lamborghini Autentica [lamborghini_autentica]
   Path: G-L\L\Lamborghini\S\Autentica
@@ -397,11 +391,12 @@ W Motors Lykan Neon Edition [w_motors_lykan_neon_edition]
   - maxStar format: oneStar topSpeed 399.5, twoStar topSpeed 404.8, twoStar acceleration 77.1, threeStar topSpeed 410.4, fourStar topSpeed 416, fourStar nitro 54.6, fiveStar topSpeed 422.2, fiveStar handling 50.4, sixStar topSpeed 423.3
   - gold format: topSpeed 429.3
 
-COMPLETE (27)
+COMPLETE (28)
   Arash Imperium  (new)
   Aston Martin Valkyrie AMR Pro  (new)
   Audi R18 e-tron quattro 2012  (new)
   Audi R8 LMP1 2000  (new)
+  Automobili Pininfarina Battista
   Bugatti Bolide
   Bugatti Divo
   Bugatti La Voiture Noire
