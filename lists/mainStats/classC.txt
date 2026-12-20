@@ -1,5 +1,5 @@
 MAIN STATS — CLASS C (65) · ✅ 13 complete · ☐ 52 incomplete (6 format only)
-Generated: 12/14/2026, 10:34:41 PM
+Generated: 12/17/2026, 7:15:13 PM
 
 INCOMPLETE (52)
 
@@ -27,8 +27,7 @@ Aston Martin V12 Speedster [aston_martin_v12_speedster]
 
 ATS Automobili Corsa RRTurbo [ats_automobili_corsa_rrturbo]
   Path: A-F\A\ATSAutomobili\C\CorsaRRTurbo
-  - stock unfinished: stock
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
+  - maxStar unfinished: fourStar
   - gold format: topSpeed 321.7
 
 BMW 3.0 CSL Hommage [bmw_30_csl_hommage]
@@ -105,7 +104,7 @@ Ferrari 599XX Evo [ferrari_599xx_evo]
 
 Ferrari Amalfi [ferrari_amalfi]  (new)
   Path: A-F\F\Ferrari\C\Amalfi
-  - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
+  - maxStar unfinished: threeStar, fourStar, fiveStar
 
 Ferrari Daytona SP3 [ferrari_daytona_sp3]
   Path: A-F\F\Ferrari\C\DaytonaSP3
@@ -235,80 +234,80 @@ Mitsubishi Lancer Evolution X Tekken Edition [mitsubishi_lancer_evolution_x_tekk
   - gold format: topSpeed 337.5
 
 Nissan Z GT4 [nissan_z_gt4]  (new)
-  Path: N\Nissan\C\ZGT4
+  Path: M-S\N\Nissan\C\ZGT4
   - stock format: topSpeed 335, acceleration 73
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold unfinished: gold
 
 Pininfarina H2 Speed [pininfarina_h2_speed]
-  Path: P\Pininfarina\C\H2Speed
+  Path: M-S\P\Pininfarina\C\H2Speed
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 317.9, handling 86.5
 
 Porsche 718 Cayman GT4 Clubsport [porsche_718_cayman_gt4_clubsport]
-  Path: P\Porsche\C\718CaymanGT4Clubsport
+  Path: M-S\P\Porsche\C\718CaymanGT4Clubsport
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 323.6
 
 Porsche 911 50 Years Porsche Design [porsche_911_50_years_porsche_design]
-  Path: P\Porsche\C\91150YearsPorscheDesign
+  Path: M-S\P\Porsche\C\91150YearsPorscheDesign
   - stock format: topSpeed 300, acceleration 68.5, handling 57.8
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold unfinished: gold
 
 Porsche 911 GT3 R Rennsport [porsche_911_gt3_r_rennsport]  (new)
-  Path: P\Porsche\C\911GT3RRennsport
+  Path: M-S\P\Porsche\C\911GT3RRennsport
   - stock format: topSpeed 310, acceleration 73
   - maxStar unfinished: twoStar, threeStar, fourStar, fiveStar
   - maxStar format: oneStar topSpeed 311.6
   - gold unfinished: gold
 
 Porsche Boxster 25th [porsche_boxster_25th]
-  Path: P\Porsche\C\Boxster25th
+  Path: M-S\P\Porsche\C\Boxster25th
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar
   - gold format: topSpeed 298.4
 
 Porsche Mission R [porsche_mission_r]
-  Path: P\Porsche\C\MissionR
+  Path: M-S\P\Porsche\C\MissionR
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 312.1
 
 Porsche Panamera Turbo S [porsche_panamera_turbo_s]
-  Path: P\Porsche\C\PanameraTurboS
+  Path: M-S\P\Porsche\C\PanameraTurboS
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 325.3
 
 Renault R.S. 01 [renault_rs_01]
-  Path: R\Renault\C\RS01
+  Path: M-S\R\Renault\C\RS01
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 320.7
 
 Rezvani Beast X [rezvani_beast_x]
-  Path: R\Rezvani\C\BeastX
+  Path: M-S\R\Rezvani\C\BeastX
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 299.5, handling 69.2
 
 Saleen S1 [saleen_s1]
-  Path: S\Saleen\C\S1
+  Path: M-S\S\Saleen\C\S1
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 305.3, handling 82.8
 
 TVR Sagaris [tvr_sagaris]
-  Path: T\TVR\C\Sagaris
+  Path: T-Z\T\TVR\C\Sagaris
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 312.8
 
 Vencer Sarthe [vencer_sarthe]
-  Path: V\Vencer\C\Sarthe
+  Path: T-Z\V\Vencer\C\Sarthe
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 350.5

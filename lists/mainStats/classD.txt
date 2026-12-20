@@ -1,5 +1,5 @@
 MAIN STATS — CLASS D (48) · ✅ 8 complete · ☐ 40 incomplete (5 format only)
-Generated: 12/14/2026, 9:26:05 PM
+Generated: 12/17/2026, 7:15:13 PM
 
 INCOMPLETE (40)
 
@@ -144,101 +144,101 @@ Mitsubishi Lancer Evolution X [mitsubishi_lancer_evolution_x]
   - gold format: topSpeed 270.1
 
 Nissan 370Z Neon Edition [nissan_370z_neon_edition]
-  Path: N\Nissan\D\370ZNeonEdition
+  Path: M-S\N\Nissan\D\370ZNeonEdition
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 271.1
 
 Nissan 370Z Nismo [nissan_370z_nismo]
-  Path: N\Nissan\D\370ZNismo
+  Path: M-S\N\Nissan\D\370ZNismo
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar
   - gold format: topSpeed 268.5
 
 Nissan Leaf Nismo RC [nissan_leaf_nismo_rc]
-  Path: N\Nissan\D\LeafNismoRC
+  Path: M-S\N\Nissan\D\LeafNismoRC
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar
   - gold format: topSpeed 244.5
 
 Peugeot Inception [peugeot_inception]  (new)
-  Path: P\Peugeot\D\Inception
+  Path: M-S\P\Peugeot\D\Inception
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
 
 Peugeot SR1 [peugeot_sr1]
-  Path: P\Peugeot\D\SR1
+  Path: M-S\P\Peugeot\D\SR1
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 310.5
 
 Porsche 718 Cayman [porsche_718_cayman]
-  Path: P\Porsche\D\718Cayman
+  Path: M-S\P\Porsche\D\718Cayman
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 295.7
 
 Porsche 911 Carrera RS 3.8 [porsche_911_carrera_rs_38]
-  Path: P\Porsche\D\911CarreraRS38
+  Path: M-S\P\Porsche\D\911CarreraRS38
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 296.9
 
 Porsche 911 Targa 4S [porsche_911_targa_4s]
-  Path: P\Porsche\D\911Targa4S
+  Path: M-S\P\Porsche\D\911Targa4S
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 315.1
 
 Porsche Taycan Turbo S [porsche_taycan_turbo_s]
-  Path: P\Porsche\D\TaycanTurboS
+  Path: M-S\P\Porsche\D\TaycanTurboS
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 279.2
 
 Praga R1 [praga_r1]
-  Path: P\Praga\D\R1
+  Path: M-S\P\Praga\D\R1
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 283.3, acceleration 87.8
 
 Renault Dezir [renault_dezir]
-  Path: R\Renault\D\Dezir
+  Path: M-S\R\Renault\D\Dezir
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 293.2
 
 Renault Trezor [renault_trezor]
-  Path: R\Renault\D\Trezor
+  Path: M-S\R\Renault\D\Trezor
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 294.5
 
 Toyota GR Supra 2023 [toyota_gr_supra_2023]
-  Path: T\Toyota\D\GRSupra2023
+  Path: T-Z\T\Toyota\D\GRSupra2023
   - stock format: topSpeed 250, acceleration 64.9
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold unfinished: gold
 
 Toyota GR Supra Racing Concept [toyota_gr_supra_racing_concept]  (new)
-  Path: T\Toyota\D\GRSupraRacingConcept
+  Path: T-Z\T\Toyota\D\GRSupraRacingConcept
   - stock format: topSpeed 298, acceleration 63.1
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold unfinished: gold
 
 TVR Griffith [tvr_griffith]
-  Path: T\TVR\D\Griffith
+  Path: T-Z\T\TVR\D\Griffith
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 338.7
 
 Volkswagen Electric R [volkswagen_electric_r]
-  Path: V\Volkswagen\D\ElectricR
+  Path: T-Z\V\Volkswagen\D\ElectricR
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 290.5, acceleration 88.5
 
 Volkswagen XL Sport Concept [volkswagen_xl_sport_concept]
-  Path: V\Volkswagen\D\XLSportConcept
+  Path: T-Z\V\Volkswagen\D\XLSportConcept
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar
   - gold format: topSpeed 291.2

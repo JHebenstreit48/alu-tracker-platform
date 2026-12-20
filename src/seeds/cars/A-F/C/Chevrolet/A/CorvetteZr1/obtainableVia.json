@@ -1,26 +1,44 @@
 {
   "obtainableVia": [
     {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "Unleashed",
+          "name": "Battista Edizione Nino Farina Unleashed (Shell & Snow Season - blueprints to confirm)",
+          "start": "2027-01-01",
+          "end": "2027-01-16",
+          "objective": "Main car: Automobili Pininfarina Battista Edizione Nino Farina. Other cars: Toyota GR Super Sport Concept, McLaren Elva and Arash AF8 Falcon Edition"
+        }
+      ]
+    },
+    {
       "status": "inactive",
       "methods": [
         {
-          "area": "Multiplayer",
-          "section": "League Card Packs",
-          "name": "Classic World Series: Platinum & Legend packs (Grand Prix Update - Asphalt Legends Unite Expansion Update)"
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "EVO Special Event: Ferrari SF90 Stradale (Phantom Riders Update)",
+          "start": "2025-10-16",
+          "end": "2025-10-27",
+          "objective": "Stage 2: up to 15 blueprints and 6 Epic Import Parts. Stage 5 (maxed-out car): 8 EVO Tickets"
         },
         {
           "area": "Multiplayer",
           "section": "League Card Packs",
-          "name": "Gold, Platinum & Legend packs (Festive Fury Update)",
-          "start": "2024-12-11",
-          "end": "2025-02-05"
+          "name": "World League 2025: Gold, Platinum & Legend packs (Heatwave: Afterburn Update to Flames of Fortune Update)",
+          "start": "2025-08-20",
+          "end": "2026-02-05",
+          "objective": "Blueprints from Gold, Platinum & Legend Card Packs, Epic Import Parts from the Epic Import Parts Pack"
         },
         {
           "area": "Special Events",
-          "section": "Special Hunt",
-          "name": "Korean Spring Update",
-          "start": "2025-04-22",
-          "end": "2025-05-06"
+          "section": "Spotlight",
+          "name": "Stars & Stripes Reignited (Pinnacle of Speed Update)",
+          "start": "2025-07-03",
+          "end": "2025-07-14",
+          "objective": "35 blueprints from conditions, plus blueprints and Epic Import Parts in the Reignited Market (Star Tokens). Main car: Hennessey Venom F5"
         },
         {
           "area": "Gameloft Shop",
@@ -30,23 +48,27 @@
           "end": "2025-05-05"
         },
         {
-          "area": "Special Events",
-          "section": "Spotlight",
-          "name": "Stars & Stripes Reignited (Pinnacle of Speed Update)",
-          "start": "2025-07-03",
-          "end": "2025-07-14"
+          "area": "Daily Events",
+          "section": "Special Hunt",
+          "name": "Chevrolet Corvette ZR1 Special Hunt (Korean Spring Update)",
+          "start": "2025-04-22",
+          "end": "2025-05-06",
+          "objective": "16 blueprints (8 from Stages 1–4, 8 from progression) and 7 Epic Import Parts (4 from Stage 6, 3 from progression), plus Event Packs"
         },
         {
           "area": "Multiplayer",
           "section": "League Card Packs",
-          "name": "World League 2025: Gold, Platinum & Legend packs (Heatwave: Afterburn - Flames of Fortune Update)"
+          "name": "Gold, Platinum & Legend packs (Festive Fury Update)",
+          "start": "2024-12-11",
+          "end": "2025-02-05"
         },
         {
-          "area": "Special Events",
-          "section": "Seasonal Revving",
-          "name": "EVO Special Event: Ferrari SF90 Stradale (up to 15 blueprints, Phantom Riders Update)",
-          "start": "2025-10-16",
-          "end": "2025-10-27"
+          "area": "Multiplayer",
+          "section": "League Card Packs",
+          "name": "Classic World Series: Platinum & Legend packs (Grand Prix Update to Asphalt Legends Unite Expansion Update)",
+          "start": "2020-02-05",
+          "end": "2024-07-17",
+          "objective": "Replaced the McLaren P1 in World Series rewards. Blueprints from Platinum & Legend League Card Packs, Epic Import Parts from the Epic Import Parts Pack"
         }
       ]
     },
@@ -58,7 +80,8 @@
           "section": "Drive Syndicate",
           "name": "Drive Syndicate 2: Rimac C_Two, now Nevera (Stalwart Monkey chapters - 10 blueprints, plus the Corvette ZR1 Card Pack in the Syndicate Store)",
           "start": "2019-12-13",
-          "end": "2020-01-24"
+          "end": "2020-01-24",
+          "objective": "2 blueprints at 608,200, 2 at 652,200 and 6 at 696,200 Syndicate Points. Card Pack unlocked at 540,000"
         }
       ]
     }

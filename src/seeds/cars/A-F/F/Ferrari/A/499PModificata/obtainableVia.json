@@ -1,14 +1,15 @@
 {
   "obtainableVia": [
     {
-      "status": "original",
+      "status": "upcoming",
       "methods": [
         {
           "area": "Special Events",
-          "section": "Mayhem Event",
-          "name": "Ferrari 499P Modificata Mayhem Event (Carnival Rush Update - main car)",
-          "start": "2025-03-06",
-          "end": "2025-03-26"
+          "section": "Spotlight",
+          "name": "XMAS Spotlight (Shell & Snow Season - featured car, blueprints to confirm)",
+          "start": "2026-12-23",
+          "end": "2027-01-21",
+          "objective": "Main car: Peugeot Inception. Other cars: Lamborghini Gallardo LP 560-4, Porsche 911 GT3 RS and Bugatti Chiron"
         }
       ]
     },
@@ -17,36 +18,48 @@
       "methods": [
         {
           "area": "Special Events",
-          "section": "Mayhem Event",
-          "name": "Ferrari 499P Modificata Mayhem Event rerun (Flames of Fortune Update)",
-          "start": "2026-03-25",
-          "end": "2026-04-06"
-        },
-        {
-          "area": "Daily Events",
-          "section": "Time-Limited Event",
-          "name": "Endurance Showdown - GT Le Mans Cars (Pinnacle of Speed Update - up to 18 blueprints and 2 Epic Import Parts)",
-          "start": "2025-06-12",
-          "end": "2025-06-18"
+          "section": "Spotlight",
+          "name": "IMSA Spotlight (Touge Masters Update - Sunset Speedway Season, support car)",
+          "start": "2026-09-15",
+          "end": "2026-10-14",
+          "objective": "IMSA Pass Tier 4: 5 blueprints (free) and 15 (premium). Stage 4: 4 blueprints, Stage 8: 30 blueprints, Stage 11: 3 Epic Import Parts (5★ and 6★ needed). More in the Endurance Market (Endurance Tokens). Main car: Aston Martin Valkyrie AMR Pro"
         },
         {
           "area": "Special Events",
-          "section": "Spotlight",
-          "name": "IMSA Spotlight (Flames of Fortune Update - support car, 6 stars required for all rewards)",
-          "start": "2026-09-15",
-          "end": "2026-10-14"
+          "section": "Mayhem Event",
+          "name": "Ferrari 499P Modificata Mayhem Event rerun (Flames of Fortune Update - Voltage Rush Season)",
+          "start": "2026-03-25",
+          "end": "2026-04-07",
+          "objective": "Same stages and rewards as the original, all cars free-try"
+        },
+        {
+          "area": "Special Events",
+          "section": "Special Event",
+          "name": "RAESR Aglaia Special Event (Phantom Riders Update - support car)",
+          "start": "2025-10-29",
+          "end": "2025-11-12",
+          "objective": "Stage 4: 1 Epic Import Part (5★ required). No blueprints"
+        },
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Endurance Showdown - GT Le Mans Cars (Pinnacle of Speed Update)",
+          "start": "2025-06-12",
+          "end": "2025-06-18",
+          "objective": "Up to 18 blueprints and 2 Epic Import Parts (5★ required for the Epic Import Parts)"
         }
       ]
     },
     {
-      "status": "obsolete",
+      "status": "original",
       "methods": [
         {
           "area": "Special Events",
-          "section": "Esports",
-          "name": "Ferrari HP Esports Asphalt Series Finals (December 18, 2024 - drive-only appearance; redeem code awarded a commemorative decal, not the car)",
-          "start": "2024-12-18",
-          "end": "2024-12-18"
+          "section": "Mayhem Event",
+          "name": "Ferrari 499P Modificata Mayhem Event (Carnival Rush Update - Gold Pursuit Season, main car)",
+          "start": "2025-03-06",
+          "end": "2025-03-26",
+          "objective": "Blueprints in Stages 2–4, 6, 7, 9–11 and 13–15, Epic Import Parts in Stages 9–16 and at 310 and 344 conditions. Ferrari 499P Modificata Pack (90 Tokens single, 900 for 10, from 115 conditions) and Multi-card Pack I (75 Tokens single, 750 for 10)"
         }
       ]
     }

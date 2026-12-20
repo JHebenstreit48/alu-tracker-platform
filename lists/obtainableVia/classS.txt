@@ -1,6 +1,6 @@
 OBTAINABLE VIA — CLASS S (93)
-Generated: 12/15/2026, 8:19:08 PM · Moved to obtainableVia.json: 93 of 93
-NEW FORMAT 57 · PARTIAL 17 · OLD FORMAT 13 · EMPTY [] 6 · NULL 0 · NO FIELD 0
+Generated: 12/17/2026, 7:57:39 PM · Moved to obtainableVia.json: 93 of 93
+NEW FORMAT 58 · PARTIAL 17 · OLD FORMAT 13 · EMPTY [] 5 · NULL 0 · NO FIELD 0
 
 [NEW FORMAT]  Ajlani Drakuma
 [NEW FORMAT]  Arash Imperium
@@ -37,7 +37,7 @@ NEW FORMAT 57 · PARTIAL 17 · OLD FORMAT 13 · EMPTY [] 6 · NULL 0 · NO FIELD
 [NEW FORMAT]  Hennessey Venom GT
 [NEW FORMAT]  HTT Locus Pléthore LC750
 [PARTIAL]     Hyundai N Vision 74 Concept
-[EMPTY []]    Icona Vulcano Spyder
+[NEW FORMAT]  Icona Vulcano Spyder
 [PARTIAL]     Icona Vulcano Titanium
 [NEW FORMAT]  Inferno Automobili Inferno
 [NEW FORMAT]  Inferno Automobili Settimo Cerchio

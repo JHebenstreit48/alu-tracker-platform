@@ -1,5 +1,5 @@
 MAIN STATS — CLASS A (75) · ✅ 18 complete · ☐ 57 incomplete (7 format only)
-Generated: 12/14/2026, 9:26:05 PM
+Generated: 12/17/2026, 7:15:13 PM
 
 INCOMPLETE (57)
 
@@ -248,96 +248,96 @@ Mercedes-Benz Vision One-Eleven [mercedes_benz_vision_one_eleven]
   - maxStar format: fourStar topSpeed 374.6
 
 Nio EP9 [nio_ep9]
-  Path: N\Nio\A\EP9
+  Path: M-S\N\Nio\A\EP9
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 326.1
 
 Nissan GT-R Nismo [nissan_gt_r_nismo]
-  Path: N\Nissan\A\GTRNismo
+  Path: M-S\N\Nissan\A\GTRNismo
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 329.7, nitro 60.6
 
 Noble M600 Speedster [noble_m600_speedster]
-  Path: N\Noble\A\M600Speedster
+  Path: M-S\N\Noble\A\M600Speedster
   - stock format: topSpeed 361, acceleration 73, handling 62
   - maxStar format: oneStar topSpeed 362.8, twoStar topSpeed 365.1, threeStar topSpeed 367.2, fourStar topSpeed 369.7, fourStar acceleration 78.2, fourStar nitro 49.5, fiveStar topSpeed 372.5, fiveStar nitro 55.2, sixStar topSpeed 372.9
   - gold format: topSpeed 375.7, acceleration 81.3
 
 Pagani Imola [pagani_imola]
-  Path: P\Pagani\A\Imola
+  Path: M-S\P\Pagani\A\Imola
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 378.9
 
 Pagani Utopia Coupe [pagani_utopia_coupe]
-  Path: P\Pagani\A\UtopiaCoupe
+  Path: M-S\P\Pagani\A\UtopiaCoupe
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 367.9
 
 Pagani Zonda Cinque [pagani_zonda_cinque]  (new)
-  Path: P\Pagani\A\ZondaCinque
+  Path: M-S\P\Pagani\A\ZondaCinque
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold unfinished: gold
 
 Pagani Zonda HP Barchetta [pagani_zonda_hp_barchetta]
-  Path: P\Pagani\A\ZondaHPBarchetta
+  Path: M-S\P\Pagani\A\ZondaHPBarchetta
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 350.1
 
 Peugeot 9X8 [peugeot_9x8]
-  Path: P\Peugeot\A\9X8
+  Path: M-S\P\Peugeot\A\9X8
   - stock format: topSpeed 330, acceleration 82
   - maxStar format: oneStar topSpeed 331.8, twoStar topSpeed 334.1, threeStar topSpeed 336.2, threeStar acceleration 85.5, fourStar topSpeed 338.7, fiveStar topSpeed 341.4, sixStar topSpeed 341.9, sixStar nitro 66.1
   - gold format: topSpeed 344.3
 
 Peugeot Onyx [peugeot_onyx]
-  Path: P\Peugeot\A\Onyx
+  Path: M-S\P\Peugeot\A\Onyx
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 370.6
 
 Porsche 918 Spyder [porsche_918_spyder]
-  Path: P\Porsche\A\918Spyder
+  Path: M-S\P\Porsche\A\918Spyder
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 362.4
 
 Porsche 919 Street [porsche_919_street]  (new)
-  Path: P\Porsche\A\919Street
+  Path: M-S\P\Porsche\A\919Street
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold unfinished: gold
 
 Porsche 935 (2019) [porsche_935_2019]
-  Path: P\Porsche\A\935_2019
+  Path: M-S\P\Porsche\A\935_2019
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 352
 
 Porsche 935 Dragonforce Edition [porsche_935_dragonforce_edition]  (new)
-  Path: P\Porsche\A\935DragonforceEdition
+  Path: M-S\P\Porsche\A\935DragonforceEdition
   - stock format: topSpeed 355
   - maxStar format: oneStar topSpeed 356.8, twoStar topSpeed 358.8, threeStar topSpeed 360.5, fourStar topSpeed 362.3, fiveStar topSpeed 364.4, sixStar topSpeed 364.8
   - gold format: topSpeed 366.8
 
 Techrules AT96 Track Version [techrules_at96_track_version]
-  Path: T\Techrules\A\AT96TrackVersion
+  Path: T-Z\T\Techrules\A\AT96TrackVersion
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 364.6
 
 Vanda Electrics Dendrobium [vanda_electrics_dendrobium]
-  Path: V\VandaElectrics\A\Dendrobium
+  Path: T-Z\V\VandaElectrics\A\Dendrobium
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 339.9, nitro 84.9
 
 VLF Force 1 V10 [vlf_force_1_v10]
-  Path: V\VLF\A\Force1V10
+  Path: T-Z\V\VLF\A\Force1V10
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 368.8
