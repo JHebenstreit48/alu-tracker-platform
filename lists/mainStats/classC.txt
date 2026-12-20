@@ -1,17 +1,13 @@
-MAIN STATS — CLASS C (65) · ✅ 14 complete · ☐ 51 incomplete (5 format only)
-Generated: 12/20/2026, 2:09:16 PM
+MAIN STATS — CLASS C (65) · ✅ 15 complete · ☐ 50 incomplete (4 format only)
+Generated: 12/20/2026, 2:20:34 PM
 
-INCOMPLETE (51)
+INCOMPLETE (50)
 
 Arrinera Hussarya 33 [arrinera_hussarya_33]
   Path: A-F\A\Arrinera\C\Hussarya33
   - stock format: topSpeed 340, acceleration 71.2, handling 44.4
   - maxStar format: oneStar topSpeed 341.5, twoStar topSpeed 344, threeStar topSpeed 346, fourStar topSpeed 347.8, fiveStar topSpeed 351.1
   - gold format: topSpeed 352.1
-
-Aston Martin DBS 770 Ultimate [aston_martin_dbs_770_ultimate]  (new)
-  Path: A-F\A\AstonMartin\C\DBS770Ultimate
-  - stock format: topSpeed 340
 
 Aston Martin V12 Speedster [aston_martin_v12_speedster]
   Path: A-F\A\AstonMartin\C\V12Speedster
@@ -306,12 +302,13 @@ Vencer Sarthe [vencer_sarthe]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 350.5
 
-COMPLETE (14)
+COMPLETE (15)
   Acura 2017 NSX
   Acura NSX GT3 Evo
   Ares S1
   Art Machines by Jannarelly Aella-60  (new)
   Artega Scalo Superelletra
+  Aston Martin DBS 770 Ultimate  (new)
   Audi R8 Coupé V10 Performance Quattro  (new)
   Bentley Mulliner Bacalar
   Brabham BT62
