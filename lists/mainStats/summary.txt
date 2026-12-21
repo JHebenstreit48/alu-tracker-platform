@@ -1,9 +1,9 @@
 MAIN STATS — SUMMARY
-Generated: 12/20/2026, 7:16:19 PM
+Generated: 12/20/2026, 9:59:02 PM
 
                        Total  Complete  Incomplete  Format only  Missing data
-All cars                 364        89         275           47           228
-Newer (not on MEI)        70        41          29            3            26
+All cars                 364        90         274           46           228
+Newer (not on MEI)        70        42          28            2            26
 New update cars            8         0           8            0             8
 Older cars               286        48         238           44           194
 
@@ -11,7 +11,7 @@ Class D                   48         8          40            5            35
 Class C                   65        15          50            4            46
 Class B                   83        18          65           12            53
 Class A                   75        18          57            7            50
-Class S                   93        30          63           19            44
+Class S                   93        31          62           18            44
 
 Unmatched notOnMei keys: none
 

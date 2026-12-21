@@ -1,7 +1,7 @@
-MAIN STATS — CLASS S (93) · ✅ 30 complete · 🟡 19 format only · ❌ 44 missing data
-Generated: 12/20/2026, 7:16:19 PM
+MAIN STATS — CLASS S (93) · ✅ 31 complete · 🟡 18 format only · ❌ 44 missing data
+Generated: 12/20/2026, 9:59:02 PM
 
-INCOMPLETE (63)
+INCOMPLETE (62)
 
 Ajlani Drakuma [ajlani_drakuma]
   Path: A-F\A\Ajlani\S\Drakuma
@@ -223,11 +223,6 @@ Lamborghini Veneno [lamborghini_veneno]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 370.2, acceleration 81.2
 
-LEGO Technic Bugatti Chiron Pur Sport [lego_technic_bugatti_chiron_pur_sport]  (newer)
-  Path: G-L\L\LegoTechnic\S\BugattiChironPurSport
-  - maxStar format: sixStar topSpeed 392.0
-  - gold format: topSpeed 394.8
-
 Mazzanti Evantra Millecavalli [mazzanti_evantra_millecavalli]
   Path: M-S\M\Mazzanti\S\EvantraMillecavalli
   - stock unfinished: stock
@@ -379,7 +374,7 @@ W Motors Lykan Neon Edition [w_motors_lykan_neon_edition]
   - maxStar format: oneStar topSpeed 399.5, twoStar topSpeed 404.8, twoStar acceleration 77.1, threeStar topSpeed 410.4, fourStar topSpeed 416, fourStar nitro 54.6, fiveStar topSpeed 422.2, fiveStar handling 50.4, sixStar topSpeed 423.3
   - gold format: topSpeed 429.3
 
-COMPLETE (30)
+COMPLETE (31)
   Arash Imperium  (newer)
   Aston Martin Valkyrie AMR Pro  (newer)
   Audi R18 e-tron quattro 2012  (newer)
@@ -399,6 +394,7 @@ COMPLETE (30)
   Jaguar XJ220S TWR
   Koenigsegg Chimera  (newer)
   Koenigsegg One:1  (newer)
+  LEGO Technic Bugatti Chiron Pur Sport  (newer)
   Nilu27 Nilu  (newer)
   Raesr Tartarus
   Rimac Nevera Time Attack
@@ -413,6 +409,6 @@ COMPLETE (30)
 
 BY GROUP
                        Total  Complete  Incomplete  Format only  Missing data
-Newer (not on MEI)        23        14           9            2             7
+Newer (not on MEI)        23        15           8            1             7
 New update cars            1         0           1            0             1
 Older cars                69        16          53           17            36
