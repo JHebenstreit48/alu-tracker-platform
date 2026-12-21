@@ -1,7 +1,7 @@
-MAIN STATS — CLASS S (93) · ✅ 28 complete · ☐ 65 incomplete (20 format only)
-Generated: 12/19/2026, 10:54:47 PM
+MAIN STATS — CLASS S (93) · ✅ 29 complete · ☐ 64 incomplete (19 format only)
+Generated: 12/20/2026, 6:47:03 PM
 
-INCOMPLETE (65)
+INCOMPLETE (64)
 
 Ajlani Drakuma [ajlani_drakuma]
   Path: A-F\A\Ajlani\S\Drakuma
@@ -182,12 +182,6 @@ Koenigsegg Jesko Absolut [koenigsegg_jesko_absolut]
   - stock format: topSpeed 530
   - maxStar format: oneStar topSpeed 531.2, twoStar topSpeed 532.8, threeStar topSpeed 534.5, fourStar topSpeed 536.3, fiveStar topSpeed 538.4, sixStar topSpeed 539
   - gold format: topSpeed 541
-
-Koenigsegg One:1 [koenigsegg_one1]  (new)
-  Path: G-L\K\Koenigsegg\S\OneTo1
-  - stock format: topSpeed 440
-  - maxStar format: oneStar topSpeed 441.8, twoStar topSpeed 444, threeStar topSpeed 446.4, fourStar topSpeed 448.8, fiveStar topSpeed 451.6, sixStar topSpeed 452
-  - gold format: topSpeed 454.8
 
 Koenigsegg Regera [koenigsegg_regera]
   Path: G-L\K\Koenigsegg\S\Regera
@@ -391,7 +385,7 @@ W Motors Lykan Neon Edition [w_motors_lykan_neon_edition]
   - maxStar format: oneStar topSpeed 399.5, twoStar topSpeed 404.8, twoStar acceleration 77.1, threeStar topSpeed 410.4, fourStar topSpeed 416, fourStar nitro 54.6, fiveStar topSpeed 422.2, fiveStar handling 50.4, sixStar topSpeed 423.3
   - gold format: topSpeed 429.3
 
-COMPLETE (28)
+COMPLETE (29)
   Arash Imperium  (new)
   Aston Martin Valkyrie AMR Pro  (new)
   Audi R18 e-tron quattro 2012  (new)
@@ -409,6 +403,7 @@ COMPLETE (28)
   Hennessey Venom GT  (new)
   Jaguar XJ220S TWR
   Koenigsegg Chimera  (new)
+  Koenigsegg One:1  (new)
   Nilu27 Nilu  (new)
   Raesr Tartarus
   Rimac Nevera Time Attack
