@@ -1,5 +1,5 @@
 MAIN STATS — CLASS D (48) · ✅ 8 complete · ☐ 40 incomplete (5 format only)
-Generated: 12/17/2026, 7:15:13 PM
+Generated: 12/20/2026, 6:57:32 PM
 
 INCOMPLETE (40)
 
@@ -9,7 +9,7 @@ Aston Martin Vantage V12 2022 [aston_martin_vantage_v12_2022]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 331.1, nitro 42.5
 
-Bertone Runabout [bertone_runabout]  (new)
+Bertone Runabout [bertone_runabout]  (new update)
   Path: A-F\B\Bertone\D\Runabout
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
 
@@ -161,7 +161,7 @@ Nissan Leaf Nismo RC [nissan_leaf_nismo_rc]
   - maxStar unfinished: oneStar, twoStar, threeStar
   - gold format: topSpeed 244.5
 
-Peugeot Inception [peugeot_inception]  (new)
+Peugeot Inception [peugeot_inception]  (new update)
   Path: M-S\P\Peugeot\D\Inception
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
 
@@ -219,7 +219,7 @@ Toyota GR Supra 2023 [toyota_gr_supra_2023]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold unfinished: gold
 
-Toyota GR Supra Racing Concept [toyota_gr_supra_racing_concept]  (new)
+Toyota GR Supra Racing Concept [toyota_gr_supra_racing_concept]  (newer)
   Path: T-Z\T\Toyota\D\GRSupraRacingConcept
   - stock format: topSpeed 298, acceleration 63.1
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
@@ -246,9 +246,15 @@ Volkswagen XL Sport Concept [volkswagen_xl_sport_concept]
 COMPLETE (8)
   Alfa Romeo Giulia GTAm
   Bentley Continental GT3
-  BMW M4 GT4 Evo  (new)
+  BMW M4 GT4 Evo  (newer)
   Ford Mustang Mach-E1400
   Kimera Evo 37
-  Lamborghini Huracán Sterrato  (new)
-  Lotus Emeya  (new)
-  Mazda RX-7 Spirit R  (new)
+  Lamborghini Huracán Sterrato  (newer)
+  Lotus Emeya  (newer)
+  Mazda RX-7 Spirit R  (newer)
+
+BY GROUP
+                       Total  Complete  Incomplete  Format only
+Newer (not on MEI)         5         4           1            0
+New update cars            2         0           2            0
+Older cars                41         4          37            5

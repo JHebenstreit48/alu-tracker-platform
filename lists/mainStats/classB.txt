@@ -1,5 +1,5 @@
 MAIN STATS — CLASS B (83) · ✅ 18 complete · ☐ 65 incomplete (12 format only)
-Generated: 12/17/2026, 7:15:13 PM
+Generated: 12/20/2026, 6:57:32 PM
 
 INCOMPLETE (65)
 
@@ -32,7 +32,7 @@ Aston Martin One-77 [aston_martin_one_77]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 363.5, handling 68.7
 
-Aston Martin Valiant [aston_martin_valiant]  (new)
+Aston Martin Valiant [aston_martin_valiant]  (new update)
   Path: A-F\A\AstonMartin\B\Valiant
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
 
@@ -90,7 +90,7 @@ Ferrari Enzo Ferrari [ferrari_enzo_ferrari]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 364.8
 
-Ferrari F12 Berlinetta [ferrari_f12_berlinetta]  (new)
+Ferrari F12 Berlinetta [ferrari_f12_berlinetta]  (newer)
   Path: A-F\F\Ferrari\B\F12Berlinetta
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
@@ -138,7 +138,7 @@ Ford Mustang RTR Spec 5 10th Anniversary [ford_mustang_rtr_spec_5_10th_anniversa
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 335.2
 
-Formula E Gen 3 Evo Championship Edition [formula_e_gen_3_evo_championship_edition]  (new)
+Formula E Gen 3 Evo Championship Edition [formula_e_gen_3_evo_championship_edition]  (newer)
   Path: A-F\F\FormulaE\B\Gen3EvoChampionshipEdition
   - stock format: topSpeed 322
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
@@ -217,7 +217,7 @@ Lamborghini Temerario [lamborghini_temerario]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
   - gold format: topSpeed 359.1, nitro 62.7
 
-LEGO Technic BMW M4 GT3 Evo [lego_technic_bmw_m4_gt3_evo]  (new)
+LEGO Technic BMW M4 GT3 Evo [lego_technic_bmw_m4_gt3_evo]  (newer)
   Path: G-L\L\LegoTechnic\B\BMWM4GT3Evo
   - stock format: topSpeed 320, acceleration 69.4, nitro 55.2
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
@@ -230,7 +230,7 @@ LEGO Technic Chevrolet Corvette Stingray [lego_technic_chevrolet_corvette_stingr
   - maxStar format: oneStar topSpeed 314.1, twoStar topSpeed 316.9, twoStar acceleration 76.2, twoStar handling 61.6
   - gold format: topSpeed 327.7, nitro 70.4
 
-LEGO Technic Lamborghini Revuelto [lego_technic_lamborghini_revuelto]  (new)
+LEGO Technic Lamborghini Revuelto [lego_technic_lamborghini_revuelto]  (newer)
   Path: G-L\L\LegoTechnic\B\LamborghiniRevuelto
   - stock format: topSpeed 350, acceleration 76
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
@@ -260,7 +260,7 @@ McLaren 600LT Spider [mclaren_600lt_spider]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 340.5
 
-McLaren 750S Coupé [mclaren_750s_coupe]  (new)
+McLaren 750S Coupé [mclaren_750s_coupe]  (newer)
   Path: M-S\M\McLaren\B\750SCoupe
   - stock unfinished: stock
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
@@ -322,7 +322,7 @@ Pagani Huayra R [pagani_huayra_r]
   - maxStar format: oneStar topSpeed 362.4, twoStar topSpeed 365, threeStar topSpeed 367.4, fourStar topSpeed 370.9, fourStar acceleration 78.7, fiveStar topSpeed 374.3, fiveStar handling 55.4
   - gold format: topSpeed 376.6
 
-Porsche 718 Cayman Pac-Man Edition [porsche_718_cayman_pac_man_edition]  (new)
+Porsche 718 Cayman Pac-Man Edition [porsche_718_cayman_pac_man_edition]  (newer)
   Path: M-S\P\Porsche\B\718CaymanPacManEdition
   - stock format: topSpeed 336.5, acceleration 73
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
@@ -352,7 +352,7 @@ Porsche 911 Turbo 50 Years [porsche_911_turbo_50_years]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold format: topSpeed 343.5
 
-Porsche 963 [porsche_963]  (new)
+Porsche 963 [porsche_963]  (new update)
   Path: M-S\P\Porsche\B\963
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar, sixStar
 
@@ -398,17 +398,23 @@ COMPLETE (18)
   Apollo N
   Arash AF10
   Arash AF8 Falcon Edition
-  Ares Panther  (new)
+  Ares Panther  (newer)
   Aston Martin DBS Superleggera
-  BMW M Hybrid V8  (new)
+  BMW M Hybrid V8  (newer)
   Chevrolet Corvette Grand Sport
-  Ferrari 12 Cilindri  (new)
-  Ferrari 296 GT3 Evo  (new)
-  Ginetta Akula  (new)
+  Ferrari 12 Cilindri  (newer)
+  Ferrari 296 GT3 Evo  (newer)
+  Ginetta Akula  (newer)
   Lamborghini Asterion
   Lamborghini Huracán STO
   Lamborghini Revuelto
   Lamborghini SC63
-  Porsche 911 GT3 RS (2023)  (new)
-  Porsche 917 Living Legend  (new)
-  Toyota Supra RZ Mark IV  (new)
+  Porsche 911 GT3 RS (2023)  (newer)
+  Porsche 917 Living Legend  (newer)
+  Toyota Supra RZ Mark IV  (newer)
+
+BY GROUP
+                       Total  Complete  Incomplete  Format only
+Newer (not on MEI)        14         8           6            0
+New update cars            2         0           2            0
+Older cars                67        10          57           12

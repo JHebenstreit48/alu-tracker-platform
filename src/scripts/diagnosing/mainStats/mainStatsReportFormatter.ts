@@ -1,5 +1,5 @@
 import { isFormatOnly } from '@/scripts/diagnosing/mainStats/mainStatsChecks';
-import { CAR_CLASSES, isComplete, type MainStatsCar } from '@/scripts/diagnosing/mainStats/mainStatsCars';
+import { CAR_CLASSES, LATEST_UPDATE_FROM, isComplete, type MainStatsCar } from '@/scripts/diagnosing/mainStats/mainStatsCars';
 
 interface Counts {
   total: number;
@@ -7,6 +7,14 @@ interface Counts {
   incomplete: number;
   formatOnly: number;
 }
+
+type CarTest = (car: MainStatsCar) => boolean;
+
+const GROUPS: [string, CarTest][] = [
+  ['Newer (not on MEI)', (car) => car.isNew && !car.isLatestUpdate],
+  ['New update cars', (car) => car.isLatestUpdate],
+  ['Older cars', (car) => !car.isNew && !car.isLatestUpdate],
+];
 
 function countCars(cars: MainStatsCar[]): Counts {
   const incomplete = cars.filter((car) => !isComplete(car));
@@ -20,12 +28,19 @@ function countCars(cars: MainStatsCar[]): Counts {
 
 const pad = (value: string | number, width: number): string => String(value).padStart(width);
 
+const header = `${''.padEnd(22)}${pad('Total', 6)}${pad('Complete', 10)}${pad('Incomplete', 12)}${pad('Format only', 13)}`;
+
 const row = (label: string, c: Counts): string =>
   `${label.padEnd(22)}${pad(c.total, 6)}${pad(c.complete, 10)}${pad(c.incomplete, 12)}${pad(c.formatOnly, 13)}`;
 
+const groupRows = (cars: MainStatsCar[]): string[] =>
+  GROUPS.map(([label, test]) => row(label, countCars(cars.filter(test))));
+
+const marker = (car: MainStatsCar): string => (car.isLatestUpdate ? '  (new update)' : car.isNew ? '  (newer)' : '');
+
 function carEntry(car: MainStatsCar): string {
   return [
-    `${car.name} [${car.key ?? 'no normalizedKey'}]${car.isNew ? '  (new)' : ''}`,
+    `${car.name} [${car.key ?? 'no normalizedKey'}]${marker(car)}`,
     `  Path: ${car.folder}`,
     ...car.result.details.map((detail) => `  - ${detail}`),
   ].join('\n');
@@ -36,10 +51,9 @@ export function formatSummary(generated: string, cars: MainStatsCar[], unmatched
     'MAIN STATS — SUMMARY',
     `Generated: ${generated}`,
     '',
-    `${''.padEnd(22)}${pad('Total', 6)}${pad('Complete', 10)}${pad('Incomplete', 12)}${pad('Format only', 13)}`,
+    header,
     row('All cars', countCars(cars)),
-    row('Newer (not on MEI)', countCars(cars.filter((car) => car.isNew))),
-    row('Older cars', countCars(cars.filter((car) => !car.isNew))),
+    ...groupRows(cars),
     '',
     ...CAR_CLASSES.map((carClass) => row(`Class ${carClass}`, countCars(cars.filter((car) => car.carClass === carClass)))),
     '',
@@ -47,7 +61,9 @@ export function formatSummary(generated: string, cars: MainStatsCar[], unmatched
     '',
     'NOTES',
     'Each class has its own file (classD.txt to classS.txt).',
-    '"(new)" marks cars not on MEI. "Format only" cars only need number formatting.',
+    `"(new update)" marks cars with an addedDate on or after ${LATEST_UPDATE_FROM}.`,
+    '"(newer)" marks other cars not on MEI. Older cars have no marker.',
+    '"Format only" cars only need number formatting.',
   ].join('\n');
 }
 
@@ -64,6 +80,10 @@ export function formatClassFile(carClass: string, generated: string, cars: MainS
     incomplete.length ? incomplete.map(carEntry).join('\n\n') : 'None',
     '',
     `COMPLETE (${complete.length})`,
-    ...(complete.length ? complete.map((car) => `  ${car.name}${car.isNew ? '  (new)' : ''}`) : ['None']),
+    ...(complete.length ? complete.map((car) => `  ${car.name}${marker(car)}`) : ['None']),
+    '',
+    'BY GROUP',
+    header,
+    ...groupRows(cars),
   ].join('\n');
 }

@@ -5,6 +5,8 @@ import { checkCarStats, readJson, type CheckResult } from '@/scripts/diagnosing/
 
 export const CAR_CLASSES = ['D', 'C', 'B', 'A', 'S'] as const;
 
+export const LATEST_UPDATE_FROM = '2026-12-01';
+
 const NEW_KEYS = new Set<string>(NOT_ON_MEI);
 
 export interface MainStatsCar {
@@ -13,7 +15,14 @@ export interface MainStatsCar {
   carClass: string;
   folder: string;
   isNew: boolean;
+  isLatestUpdate: boolean;
   result: CheckResult;
+}
+
+function toIsoDate(value: unknown): string | null {
+  if (typeof value !== 'string') return null;
+  const match = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(value.trim());
+  return match ? `${match[3]}-${match[2]}-${match[1]}` : null;
 }
 
 function findCarFolders(dir: string): string[] {
@@ -28,12 +37,14 @@ function readCar(folder: string, seedsDir: string): MainStatsCar | null {
   if (!car) return null;
   const key = typeof car.normalizedKey === 'string' ? car.normalizedKey : null;
   const stars = typeof car.stars === 'number' ? car.stars : 0;
+  const added = toIsoDate(car.addedDate);
   return {
     key,
     name: [car.brand, car.model].filter(Boolean).join(' ') || 'Unknown car',
     carClass: typeof car.class === 'string' ? car.class : '?',
     folder: path.relative(seedsDir, folder),
     isNew: key !== null && NEW_KEYS.has(key),
+    isLatestUpdate: added !== null && added >= LATEST_UPDATE_FROM,
     result: checkCarStats(folder, stars),
   };
 }
