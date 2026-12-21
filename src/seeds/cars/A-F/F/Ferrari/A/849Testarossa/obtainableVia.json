@@ -1,12 +1,36 @@
 {
   "obtainableVia": [
     {
+      "status": "upcoming",
+      "methods": [
+        {
+          "area": "Daily Events",
+          "section": "TLE",
+          "name": "Festive Countdown TLE (Shell and Snow Season - rewards to confirm)",
+          "start": "2026-12-24",
+          "end": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "status": "current",
+      "methods": [
+        {
+          "area": "Special Events",
+          "section": "Seasonal Revving",
+          "name": "Seasonal Revving (Shell and Snow Season - rewards to confirm)",
+          "start": "2026-12-10",
+          "end": "2027-01-07"
+        }
+      ]
+    },
+    {
       "status": "original",
       "methods": [
         {
           "area": "Special Events",
           "section": "Special Event",
-          "name": "Ferrari 849 Testarossa (Ferrari Season)",
+          "name": "Ferrari 849 Testarossa (Ferrari Season - 75 blueprints; 9 EIPs plus up to 2 in Stage 9 plus 1-3 on the Stage 10 leaderboard)",
           "start": "2026-11-11",
           "end": "2026-11-26"
         },

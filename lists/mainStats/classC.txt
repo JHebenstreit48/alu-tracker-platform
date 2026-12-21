@@ -1,23 +1,13 @@
-MAIN STATS — CLASS C (65) · ✅ 13 complete · ☐ 52 incomplete (6 format only)
-Generated: 12/17/2026, 7:15:13 PM
+MAIN STATS — CLASS C (65) · ✅ 15 complete · 🟡 4 format only · ❌ 46 missing data
+Generated: 12/20/2026, 7:16:19 PM
 
-INCOMPLETE (52)
+INCOMPLETE (50)
 
 Arrinera Hussarya 33 [arrinera_hussarya_33]
   Path: A-F\A\Arrinera\C\Hussarya33
   - stock format: topSpeed 340, acceleration 71.2, handling 44.4
   - maxStar format: oneStar topSpeed 341.5, twoStar topSpeed 344, threeStar topSpeed 346, fourStar topSpeed 347.8, fiveStar topSpeed 351.1
   - gold format: topSpeed 352.1
-
-Art Machines by Jannarelly Aella-60 [art_machines_by_jannarelly_aella_60]  (new)
-  Path: A-F\A\ArtMachinesByJannarelly\C\Aella60
-  - stock format: topSpeed 310
-  - maxStar format: twoStar topSpeed 314.1, threeStar topSpeed 316.1, fourStar topSpeed 318, fiveStar topSpeed 321.3
-  - gold format: topSpeed 322.5
-
-Aston Martin DBS 770 Ultimate [aston_martin_dbs_770_ultimate]  (new)
-  Path: A-F\A\AstonMartin\C\DBS770Ultimate
-  - stock format: topSpeed 340
 
 Aston Martin V12 Speedster [aston_martin_v12_speedster]
   Path: A-F\A\AstonMartin\C\V12Speedster
@@ -102,7 +92,7 @@ Ferrari 599XX Evo [ferrari_599xx_evo]
   - maxStar format: oneStar topSpeed 307.3, twoStar topSpeed 310.6, fourStar topSpeed 316, fiveStar topSpeed 320.4
   - gold format: topSpeed 322
 
-Ferrari Amalfi [ferrari_amalfi]  (new)
+Ferrari Amalfi [ferrari_amalfi]  (new update)
   Path: A-F\F\Ferrari\C\Amalfi
   - maxStar unfinished: threeStar, fourStar, fiveStar
 
@@ -172,7 +162,7 @@ Lamborghini Miura Concept [lamborghini_miura_concept]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 346.2
 
-Lexus LFA Nürburgring Package [lexus_lfa_nurburgring_package]  (new)
+Lexus LFA Nürburgring Package [lexus_lfa_nurburgring_package]  (newer)
   Path: G-L\L\Lexus\C\LFANurburgringPackage
   - stock format: topSpeed 325, acceleration 67.6, handling 43
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
@@ -220,20 +210,20 @@ Mercedes-Benz AMG GT S [mercedes_benz_amg_gt_s]
   - maxStar unfinished: oneStar, twoStar, threeStar
   - gold format: topSpeed 329.4
 
-Mercedes-Benz C 63 AMG DTM [mercedes_benz_c_63_amg_dtm]  (new)
+Mercedes-Benz C 63 AMG DTM [mercedes_benz_c_63_amg_dtm]  (newer)
   Path: M-S\M\MercedesBenz\C\C63AMGDTM
   - stock format: topSpeed 306.0
   - maxStar unfinished: twoStar, threeStar, fourStar, fiveStar
   - maxStar format: oneStar topSpeed 308.1
   - gold unfinished: gold
 
-Mitsubishi Lancer Evolution X Tekken Edition [mitsubishi_lancer_evolution_x_tekken_edition]  (new)
+Mitsubishi Lancer Evolution X Tekken Edition [mitsubishi_lancer_evolution_x_tekken_edition]  (newer)
   Path: M-S\M\Mitsubishi\C\LancerEvolutionXTekkenEdition
   - stock format: topSpeed 327.5
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 337.5
 
-Nissan Z GT4 [nissan_z_gt4]  (new)
+Nissan Z GT4 [nissan_z_gt4]  (newer)
   Path: M-S\N\Nissan\C\ZGT4
   - stock format: topSpeed 335, acceleration 73
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
@@ -257,7 +247,7 @@ Porsche 911 50 Years Porsche Design [porsche_911_50_years_porsche_design]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar
   - gold unfinished: gold
 
-Porsche 911 GT3 R Rennsport [porsche_911_gt3_r_rennsport]  (new)
+Porsche 911 GT3 R Rennsport [porsche_911_gt3_r_rennsport]  (newer)
   Path: M-S\P\Porsche\C\911GT3RRennsport
   - stock format: topSpeed 310, acceleration 73
   - maxStar unfinished: twoStar, threeStar, fourStar, fiveStar
@@ -312,17 +302,25 @@ Vencer Sarthe [vencer_sarthe]
   - maxStar unfinished: oneStar, twoStar, threeStar, fourStar, fiveStar
   - gold format: topSpeed 350.5
 
-COMPLETE (13)
+COMPLETE (15)
   Acura 2017 NSX
   Acura NSX GT3 Evo
   Ares S1
+  Art Machines by Jannarelly Aella-60  (newer)
   Artega Scalo Superelletra
-  Audi R8 Coupé V10 Performance Quattro  (new)
+  Aston Martin DBS 770 Ultimate  (newer)
+  Audi R8 Coupé V10 Performance Quattro  (newer)
   Bentley Mulliner Bacalar
   Brabham BT62
-  Citroën DS Survolt  (new)
-  Dodge Charger SRT® Hellcat Redeye Widebody  (new)
-  Lucid Air Sapphire  (new)
+  Citroën DS Survolt  (newer)
+  Dodge Charger SRT® Hellcat Redeye Widebody  (newer)
+  Lucid Air Sapphire  (newer)
   Mercedes-Benz AMG GT Black Series
   Mercedes-Benz CLK-GTR
   Praga Bohema
+
+BY GROUP
+                       Total  Complete  Incomplete  Format only  Missing data
+Newer (not on MEI)        11         6           5            0             5
+New update cars            1         0           1            0             1
+Older cars                53         9          44            4            40
