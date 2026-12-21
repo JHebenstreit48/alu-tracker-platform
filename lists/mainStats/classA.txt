@@ -1,5 +1,5 @@
-MAIN STATS — CLASS A (75) · ✅ 18 complete · ☐ 57 incomplete (7 format only)
-Generated: 12/20/2026, 6:57:32 PM
+MAIN STATS — CLASS A (75) · ✅ 18 complete · 🟡 7 format only · ❌ 50 missing data
+Generated: 12/20/2026, 7:16:19 PM
 
 INCOMPLETE (57)
 
@@ -363,7 +363,7 @@ COMPLETE (18)
   Zenvo Aurora Agil  (newer)
 
 BY GROUP
-                       Total  Complete  Incomplete  Format only
-Newer (not on MEI)        17         9           8            1
-New update cars            2         0           2            0
-Older cars                56         9          47            6
+                       Total  Complete  Incomplete  Format only  Missing data
+Newer (not on MEI)        17         9           8            1             7
+New update cars            2         0           2            0             2
+Older cars                56         9          47            6            41

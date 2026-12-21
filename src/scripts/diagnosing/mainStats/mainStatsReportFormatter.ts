@@ -6,6 +6,7 @@ interface Counts {
   complete: number;
   incomplete: number;
   formatOnly: number;
+  missing: number;
 }
 
 type CarTest = (car: MainStatsCar) => boolean;
@@ -18,20 +19,22 @@ const GROUPS: [string, CarTest][] = [
 
 function countCars(cars: MainStatsCar[]): Counts {
   const incomplete = cars.filter((car) => !isComplete(car));
+  const formatOnly = incomplete.filter((car) => isFormatOnly(car.result)).length;
   return {
     total: cars.length,
     complete: cars.length - incomplete.length,
     incomplete: incomplete.length,
-    formatOnly: incomplete.filter((car) => isFormatOnly(car.result)).length,
+    formatOnly,
+    missing: incomplete.length - formatOnly,
   };
 }
 
 const pad = (value: string | number, width: number): string => String(value).padStart(width);
 
-const header = `${''.padEnd(22)}${pad('Total', 6)}${pad('Complete', 10)}${pad('Incomplete', 12)}${pad('Format only', 13)}`;
+const header = `${''.padEnd(22)}${pad('Total', 6)}${pad('Complete', 10)}${pad('Incomplete', 12)}${pad('Format only', 13)}${pad('Missing data', 14)}`;
 
 const row = (label: string, c: Counts): string =>
-  `${label.padEnd(22)}${pad(c.total, 6)}${pad(c.complete, 10)}${pad(c.incomplete, 12)}${pad(c.formatOnly, 13)}`;
+  `${label.padEnd(22)}${pad(c.total, 6)}${pad(c.complete, 10)}${pad(c.incomplete, 12)}${pad(c.formatOnly, 13)}${pad(c.missing, 14)}`;
 
 const groupRows = (cars: MainStatsCar[]): string[] =>
   GROUPS.map(([label, test]) => row(label, countCars(cars.filter(test))));
@@ -63,7 +66,7 @@ export function formatSummary(generated: string, cars: MainStatsCar[], unmatched
     'Each class has its own file (classD.txt to classS.txt).',
     `"(new update)" marks cars with an addedDate on or after ${LATEST_UPDATE_FROM}.`,
     '"(newer)" marks other cars not on MEI. Older cars have no marker.',
-    '"Format only" cars only need number formatting.',
+    'Incomplete = Format only (🟡) + Missing data (❌).',
   ].join('\n');
 }
 
@@ -72,7 +75,7 @@ export function formatClassFile(carClass: string, generated: string, cars: MainS
   const incomplete = cars.filter((car) => !isComplete(car));
   const complete = cars.filter(isComplete);
   return [
-    `MAIN STATS — CLASS ${carClass} (${c.total}) · ✅ ${c.complete} complete · ☐ ${c.incomplete} incomplete (${c.formatOnly} format only)`,
+    `MAIN STATS — CLASS ${carClass} (${c.total}) · ✅ ${c.complete} complete · 🟡 ${c.formatOnly} format only · ❌ ${c.missing} missing data`,
     `Generated: ${generated}`,
     '',
     `INCOMPLETE (${incomplete.length})`,

@@ -1,5 +1,5 @@
-MAIN STATS — CLASS B (83) · ✅ 18 complete · ☐ 65 incomplete (12 format only)
-Generated: 12/20/2026, 6:57:32 PM
+MAIN STATS — CLASS B (83) · ✅ 18 complete · 🟡 12 format only · ❌ 53 missing data
+Generated: 12/20/2026, 7:16:19 PM
 
 INCOMPLETE (65)
 
@@ -414,7 +414,7 @@ COMPLETE (18)
   Toyota Supra RZ Mark IV  (newer)
 
 BY GROUP
-                       Total  Complete  Incomplete  Format only
-Newer (not on MEI)        14         8           6            0
-New update cars            2         0           2            0
-Older cars                67        10          57           12
+                       Total  Complete  Incomplete  Format only  Missing data
+Newer (not on MEI)        14         8           6            0             6
+New update cars            2         0           2            0             2
+Older cars                67        10          57           12            45

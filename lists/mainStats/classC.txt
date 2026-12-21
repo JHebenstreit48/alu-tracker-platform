@@ -1,5 +1,5 @@
-MAIN STATS — CLASS C (65) · ✅ 15 complete · ☐ 50 incomplete (4 format only)
-Generated: 12/20/2026, 6:57:32 PM
+MAIN STATS — CLASS C (65) · ✅ 15 complete · 🟡 4 format only · ❌ 46 missing data
+Generated: 12/20/2026, 7:16:19 PM
 
 INCOMPLETE (50)
 
@@ -320,7 +320,7 @@ COMPLETE (15)
   Praga Bohema
 
 BY GROUP
-                       Total  Complete  Incomplete  Format only
-Newer (not on MEI)        11         6           5            0
-New update cars            1         0           1            0
-Older cars                53         9          44            4
+                       Total  Complete  Incomplete  Format only  Missing data
+Newer (not on MEI)        11         6           5            0             5
+New update cars            1         0           1            0             1
+Older cars                53         9          44            4            40

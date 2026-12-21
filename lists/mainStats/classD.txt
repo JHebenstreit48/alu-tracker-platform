@@ -1,5 +1,5 @@
-MAIN STATS — CLASS D (48) · ✅ 8 complete · ☐ 40 incomplete (5 format only)
-Generated: 12/20/2026, 6:57:32 PM
+MAIN STATS — CLASS D (48) · ✅ 8 complete · 🟡 5 format only · ❌ 35 missing data
+Generated: 12/20/2026, 7:16:19 PM
 
 INCOMPLETE (40)
 
@@ -254,7 +254,7 @@ COMPLETE (8)
   Mazda RX-7 Spirit R  (newer)
 
 BY GROUP
-                       Total  Complete  Incomplete  Format only
-Newer (not on MEI)         5         4           1            0
-New update cars            2         0           2            0
-Older cars                41         4          37            5
+                       Total  Complete  Incomplete  Format only  Missing data
+Newer (not on MEI)         5         4           1            0             1
+New update cars            2         0           2            0             2
+Older cars                41         4          37            5            32

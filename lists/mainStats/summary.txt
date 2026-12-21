@@ -1,17 +1,17 @@
 MAIN STATS — SUMMARY
-Generated: 12/20/2026, 6:57:32 PM
+Generated: 12/20/2026, 7:16:19 PM
 
-                       Total  Complete  Incomplete  Format only
-All cars                 364        88         276           47
-Newer (not on MEI)        70        41          29            3
-New update cars            8         0           8            0
-Older cars               286        47         239           44
+                       Total  Complete  Incomplete  Format only  Missing data
+All cars                 364        89         275           47           228
+Newer (not on MEI)        70        41          29            3            26
+New update cars            8         0           8            0             8
+Older cars               286        48         238           44           194
 
-Class D                   48         8          40            5
-Class C                   65        15          50            4
-Class B                   83        18          65           12
-Class A                   75        18          57            7
-Class S                   93        29          64           19
+Class D                   48         8          40            5            35
+Class C                   65        15          50            4            46
+Class B                   83        18          65           12            53
+Class A                   75        18          57            7            50
+Class S                   93        30          63           19            44
 
 Unmatched notOnMei keys: none
 
@@ -19,4 +19,4 @@ NOTES
 Each class has its own file (classD.txt to classS.txt).
 "(new update)" marks cars with an addedDate on or after 2026-12-01.
 "(newer)" marks other cars not on MEI. Older cars have no marker.
-"Format only" cars only need number formatting.
+Incomplete = Format only (🟡) + Missing data (❌).

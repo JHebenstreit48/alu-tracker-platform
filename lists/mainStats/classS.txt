@@ -1,7 +1,7 @@
-MAIN STATS — CLASS S (93) · ✅ 29 complete · ☐ 64 incomplete (19 format only)
-Generated: 12/20/2026, 6:57:32 PM
+MAIN STATS — CLASS S (93) · ✅ 30 complete · 🟡 19 format only · ❌ 44 missing data
+Generated: 12/20/2026, 7:16:19 PM
 
-INCOMPLETE (64)
+INCOMPLETE (63)
 
 Ajlani Drakuma [ajlani_drakuma]
   Path: A-F\A\Ajlani\S\Drakuma
@@ -37,12 +37,6 @@ Bugatti Centodieci [bugatti_centodieci]
 Bugatti Chiron [bugatti_chiron]
   Path: A-F\B\Bugatti\S\Chiron
   - stock format: topSpeed 420
-
-Bugatti Chiron Pur Sport [bugatti_chiron_pur_sport]
-  Path: A-F\B\Bugatti\S\ChironPurSport
-  - stock unfinished: stock
-  - maxStar format: oneStar topSpeed 382.4, oneStar acceleration 80.3, threeStar topSpeed 388.1, fourStar topSpeed 390.0, fourStar acceleration 84.1, fiveStar topSpeed 394.1
-  - gold format: topSpeed 397.8
 
 Bugatti Chiron Super Sport 300+ [bugatti_chiron_super_sport_300_plus]
   Path: A-F\B\Bugatti\S\ChironSuperSport300Plus
@@ -385,13 +379,14 @@ W Motors Lykan Neon Edition [w_motors_lykan_neon_edition]
   - maxStar format: oneStar topSpeed 399.5, twoStar topSpeed 404.8, twoStar acceleration 77.1, threeStar topSpeed 410.4, fourStar topSpeed 416, fourStar nitro 54.6, fiveStar topSpeed 422.2, fiveStar handling 50.4, sixStar topSpeed 423.3
   - gold format: topSpeed 429.3
 
-COMPLETE (29)
+COMPLETE (30)
   Arash Imperium  (newer)
   Aston Martin Valkyrie AMR Pro  (newer)
   Audi R18 e-tron quattro 2012  (newer)
   Audi R8 LMP1 2000  (newer)
   Automobili Pininfarina Battista
   Bugatti Bolide
+  Bugatti Chiron Pur Sport
   Bugatti Divo
   Bugatti La Voiture Noire
   Bugatti Tourbillon  (newer)
@@ -417,7 +412,7 @@ COMPLETE (29)
   Zenvo TS1 GT Anniversary Edition
 
 BY GROUP
-                       Total  Complete  Incomplete  Format only
-Newer (not on MEI)        23        14           9            2
-New update cars            1         0           1            0
-Older cars                69        15          54           17
+                       Total  Complete  Incomplete  Format only  Missing data
+Newer (not on MEI)        23        14           9            2             7
+New update cars            1         0           1            0             1
+Older cars                69        16          53           17            36
